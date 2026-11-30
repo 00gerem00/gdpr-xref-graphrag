@@ -99,6 +99,7 @@ python src/validate_text.py
 python src/check_corrigendum.py
 python src/profile_graph.py
 ```
+`validate_text.py` ends with FAIL by design. Against the consolidated text (the default), 746 of the 762 blocks of the provisions are found; the other 16 belong to the provisions replaced by the corrigendum of 23 May 2018. Against the text of 4 May 2016 (`python src/validate_text.py --html dataset/raw/eurlex/32016R0679.html`), all 762 are found. The thesis reports the provisions only: the consolidated text does not include the recitals, and against the text of 2016 one recital (71) is not found.
 
 **Extraction of cross-references.**
 
