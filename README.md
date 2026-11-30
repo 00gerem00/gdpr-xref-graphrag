@@ -43,7 +43,13 @@ gdpr-xref-graphrag/
 │   ├── retrievers.py             first ranking (vector, full-text, hybrid) and graph expansion
 │   ├── retrievers_rerank.py      ranking reordered by Qwen3-Reranker-4B (retrieval_rr)
 │   ├── rerank_scores.py          reranker scores of every chunk for every question
-│   ├── rr_variants.py            variants on the reranker ranking; writes V-rr15 and G-rr15
+│   ├── rr_variants.py            variants on the reranker ranking, the 72 of the thesis among them;
+│   │                             writes V-rr15 and G-rr15
+│   ├── expansion_funnel.py       where the expansion stops, per gold provision
+│   ├── displacement.py           position of the places of the expansion (bases 5 to 25)
+│   ├── variant_gains.py          provisions gained and lost by three variants of G-rr15
+│   ├── equal_text.py             G-rr15 against V with at least as much text
+│   ├── equal_text_reverse.py     G with a reduced base, no longer than V-rr15
 │   ├── evaluate_retrieval.py     retrieval measures and paired tests
 │   ├── generate.py               generation with Gemma 4 E4B
 │   ├── generate_final.py         final configuration: prompt, 15 chunks, 4,096 tokens
@@ -51,6 +57,8 @@ gdpr-xref-graphrag/
 │   └── requirements-colab.txt    packages for the Colab runtime
 ├── outputs/
 │   ├── chunks_v1/                chunks, embeddings and manifest
+│   ├── retrieval_rr/             reranker ranking (first 50 chunks) and contexts at 5, 10, 20 chunks
+│   ├── rerank_scores_v1/         reranker score of every chunk for every question
 │   ├── retrieval_final/          contexts of V-rr15 and G-rr15 for the 39 questions
 │   ├── generation_final_on/      the 117 answers (closed-book, V-rr15, G-rr15)
 │   ├── blind_final/              hand grading: parts (pass 1), erroneous claims (pass 2), key
@@ -64,12 +72,13 @@ gdpr-xref-graphrag/
 | Goal | Where | Needs |
 |---|---|---|
 | Recompute the results on the final configuration from the hand grading | `experiments/hand_results.py` | Python only |
+| Recompute the analyses of the retrieval (Sections 4.4.2, 4.5.2 and 4.5.3 of the thesis) | `experiments/` | Python only; Hugging Face token for `equal_text.py` and `equal_text_reverse.py` |
 | Rebuild the graph and run its checks | `src/` | Python only |
 | Measure the extraction of cross-references against the manual annotation | `annotation/annotation_report.py`, `src/test_references.py` | Python only |
 | Reproduce the retrieval of the final configuration | `experiments/` | Neo4j, GPU, Hugging Face token |
 | Generate the answers again | `experiments/generate_final.py` | GPU, Hugging Face token |
 
-The outputs of the final configuration (chunks, contexts, answers, grading) are included in `outputs/`, so the results can be checked without running the pipeline; the intermediate outputs of the reranker (`retrieval_rr`, `rerank_scores_v1`) are not included: step 3 below recreates them and step 4 uses them.
+The outputs of the final configuration (chunks, contexts, answers, grading) and those of the reranker (`retrieval_rr`, `rerank_scores_v1`) are included in `outputs/`, so the results and the analyses of the retrieval can be checked without a GPU.
 
 The LLM judge considered in the thesis was validated and discarded. Its code is not included.
 
@@ -89,7 +98,7 @@ python -m pip install -r requirements.txt
 python experiments/hand_results.py --sheets outputs/blind_final --key outputs/blind_final/final_key.csv --questions questions/questions.yaml --parts questions/reference_parts.yaml --retrieval outputs/retrieval_final --chunks outputs/chunks_v1 --graph dataset/processed/gdpr_graph.json --link-parts questions/link_parts.yaml --answers outputs/generation_final_on --out outputs/hand_results_check.md
 ```
 
-**Graph.** Each script describes its checks in its opening comment. Comments in `src/` and `annotation/` label the defects found while building the graph with codes from R1 to R11; each code is explained where it is used.
+**Graph.** Each script describes its checks in its opening comment. Comments in `src/` and `annotation/` label the defects found while building the graph with codes from R1 to R11. Each code is explained where it is used.
 
 ```
 python src/extract_headings.py
@@ -109,6 +118,23 @@ python annotation/annotation_report.py --csv annotation/references_heldout.csv
 python src/test_references.py
 python src/draw_heldout.py --check
 ```
+
+**Analyses of the retrieval.** On the included outputs, no GPU: the stages of the expansion (Section 4.5.2), the position of the places of the expansion and three variants of G-rr15 (Section 4.4.2). Each script stops if its output file already exists.
+
+```
+python experiments/expansion_funnel.py --retrieval outputs/retrieval_final --rerank-scores outputs/rerank_scores_v1 --chunks outputs/chunks_v1 --questions questions/questions.yaml --graph dataset/processed/gdpr_graph.json --out outputs/expansion_funnel.md
+python experiments/displacement.py --retrieval-rr outputs/retrieval_rr --retrieval-final outputs/retrieval_final --rerank-scores outputs/rerank_scores_v1 --chunks outputs/chunks_v1 --questions questions/questions.yaml --graph dataset/processed/gdpr_graph.json --out outputs/displacement.md
+python experiments/variant_gains.py --retrieval outputs/retrieval_rr --rerank-scores outputs/rerank_scores_v1 --chunks outputs/chunks_v1 --questions questions/questions.yaml --graph dataset/processed/gdpr_graph.json --out outputs/variant_gains.md
+```
+
+The comparison at the same amount of text (Section 4.5.3) counts tokens with the tokenizer of the generator, downloaded from Hugging Face: it needs `HF_TOKEN`, but no GPU. A warning that PyTorch was not found is expected: only the tokenizer is used.
+
+```
+python experiments/equal_text.py --retrieval outputs/retrieval_final --ranking outputs/retrieval_rr --answers outputs/generation_final_on --chunks outputs/chunks_v1 --questions questions/questions.yaml --graph dataset/processed/gdpr_graph.json --out outputs/equal_text.md
+python experiments/equal_text_reverse.py --retrieval outputs/retrieval_final --ranking outputs/retrieval_rr --rerank-scores outputs/rerank_scores_v1 --answers outputs/generation_final_on --chunks outputs/chunks_v1 --questions questions/questions.yaml --graph dataset/processed/gdpr_graph.json --out outputs/equal_text_reverse.md
+```
+
+The 72 variants of the expansion (Section 4.4.2) are computed by `rr_variants.py`, step 4 below.
 
 ## Pipeline of the experiments
 
@@ -144,14 +170,14 @@ python experiments/load_graph.py --graph dataset/processed/gdpr_graph.json
 python experiments/build_chunks.py --graph dataset/processed/gdpr_graph.json --from outputs/chunks_v1 --revision 57c266a740f537b4dc058e1b0cda161fd15afa75
 ```
 
-**3. Reranker ranking and scores** (GPU, bf16):
+**3. Reranker ranking and scores** (GPU, bf16). The included `retrieval_rr` and `rerank_scores_v1` are those of the thesis; step 4 reads them.
 
 ```
-python experiments/retrievers_rerank.py --questions questions/questions.yaml --chunks outputs/chunks_v1 --revision 57c266a740f537b4dc058e1b0cda161fd15afa75 --out outputs/retrieval_rr
-python experiments/rerank_scores.py --questions questions/questions.yaml --chunks outputs/chunks_v1 --retrieval outputs/retrieval_rr --out outputs/rerank_scores_v1
+python experiments/retrievers_rerank.py --questions questions/questions.yaml --chunks outputs/chunks_v1 --revision 57c266a740f537b4dc058e1b0cda161fd15afa75 --out outputs/retrieval_rr_rerun
+python experiments/rerank_scores.py --questions questions/questions.yaml --chunks outputs/chunks_v1 --retrieval outputs/retrieval_rr_rerun --out outputs/rerank_scores_rerun
 ```
 
-**4. Final retrieval, V-rr15 and G-rr15.** G-rr15 takes the first 10 chunks of the reranker ranking and adds up to 5 chunks reached through the cross-references of the first 5, chosen by the reranker score; places left empty are filled from the ranking. The folder must not exist yet; the included result is in `outputs/retrieval_final`.
+**4. Final retrieval, V-rr15 and G-rr15.** G-rr15 takes the first 10 chunks of the reranker ranking and adds up to 5 chunks reached through the cross-references of the first 5, chosen by the reranker score; places left empty are filled from the ranking. The folder must not exist yet; the included result is in `outputs/retrieval_final`. The report also lists the variants of the expansion, the 72 of Section 4.4.2 among them.
 
 ```
 python experiments/rr_variants.py --retrieval outputs/retrieval_rr --chunks outputs/chunks_v1 --questions questions/questions.yaml --graph dataset/processed/gdpr_graph.json --rerank-scores outputs/rerank_scores_v1 --write-retrieval outputs/retrieval_final_rerun --out outputs/rr_variants.md

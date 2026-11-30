@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-10-30T09:47:57+00:00",
+  "git_commit": "f2d33c177b059d9520be182bee7d9d0eafe66e3c",
+  "questions_sha256": "6c3a0172b141342a0c6a0463fa995da035ed73656034315ccf778f3d75136d99",
+  "chunks_dir": "/content/drive/MyDrive/tesi-graphrag/outputs/chunks_v1",
+  "reranker": "Qwen/Qwen3-Reranker-4B",
+  "reranker_revision": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+  "instruction": "Given a description of facts and a question about data protection compliance, retrieve the provisions of the GDPR needed to answer it.",
+  "reranker_dtype": "torch.bfloat16",
+  "batch_size": 8,
+  "inputs_truncated": 0,
+  "check_against_retrieval_rr": {
+    "questions_order_differs": [],
+    "largest_score_difference_top50": 0.0
+  },
+  "seconds": 1547,
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.18.0",
+    "gpu": "NVIDIA L4"
+  }
+}

@@ -19,15 +19,19 @@ Variants:
     m chunks of the expansion of the first s of them, excluding chunks already taken.
     The expansion never takes a place from the reranker.
 
-Measures, per variant: chunks in the context, recall, strict recall (a unit counts
+Measures, per variant: chunks in the context, recall (partial-match rule), strict recall (a unit counts
 only when every chunk under it is in the context), questions whose context holds every
-gold unit, links covered, gold chunks among the chunks added by the expansion, and
+gold unit, links covered (partial-match rule), gold chunks among the chunks added by the expansion, and
 recall per question against V-rr with a context of the same size.
+
+The variants include the 72 combinations of places, seeds and candidates per citation
+at 15 chunks (GRID) and the rule of G-rr15 after bases of 5 to 25 chunks (SIZES).
 
 Usage, from the project root (no GPU, no Neo4j; HF_TOKEN for the query embeddings):
     python experiments/rr_variants.py --retrieval outputs/retrieval_rr
-        --chunks outputs/chunks_v1 --questions annotation/questions.yaml
-        --graph dataset/processed/gdpr_graph.json --out outputs/rr_variants_v1.md
+        --chunks outputs/chunks_v1 --questions questions/questions.yaml
+        --graph dataset/processed/gdpr_graph.json --rerank-scores outputs/rerank_scores_v1
+        --out outputs/rr_variants.md
 """
 
 import argparse
@@ -44,10 +48,16 @@ import retrievers as R  # noqa: E402
 
 G_RR = {"kind": "G", "ranking": "rerank", "share": 0.5, "per_reference": 1,
         "chapters": True, "directions": ("out", "in")}           # retrievers_rerank.py
-V_SIZES = (10, 15, 20, 25, 30)
+V_SIZES = tuple(range(8, 31)) + (25, 30)
 G_VARIANTS = [(k, p) for k in (10, 20) for p in (1, 2, None)]
-RR_APPENDED = [(10, 5, 5, 1), (10, 5, 10, 1), (15, 5, 15, 1), (20, 10, 20, 1),
-               (10, 5, 10, None), (10, 10, 10, None), (15, 5, 15, None), (20, 10, 20, None)]
+RR_APPENDED = [(10, 5, 5, 1), (10, 5, 5, 2), (10, 5, 5, 3), (10, 5, 5, None),
+               (10, 5, 10, 1), (10, 5, 10, 2), (10, 5, 10, 3), (10, 5, 10, None),
+               (15, 5, 15, 1), (20, 10, 20, 1),
+               (10, 10, 10, None), (15, 5, 15, None), (20, 10, 20, None)]
+GRID = [(15 - m, m, s, p) for m in (3, 4, 5, 6, 7) for s in (3, 5, 7, 10)
+        if s <= 15 - m for p in (1, 2, 3, None)]
+SIZES = ([(n - 5, 5, 5, 1) for n in range(10, 31)] +
+         [(n - n // 3, n // 3, 5, 1) for n in range(9, 22, 3)])
 APPENDED = [(10, 5, 5, 1), (10, 5, 5, 2), (10, 5, 10, 1), (10, 5, 10, 2),
             (10, 10, 10, 1), (10, 10, 10, 2),
             (15, 5, 15, 1), (15, 5, 15, 2),
@@ -100,15 +110,23 @@ def rows_for(index, seeds, q, emb, scores=None):
     return rows
 
 
-def appended(ranking, k, m, s, p, index, q, emb, scores=None):
-    """First k of the ranking, then up to m expansion chunks of its first s, no place lost."""
+def appended(ranking, k, m, s, p, index, q, emb, scores=None, fill=False):
+    """First k of the ranking, then up to m expansion chunks of its first s, no place lost;
+    with fill, places left empty are filled with the next chunks of the ranking."""
     base = ranking[:k]
     seeds = ranking[:s]
     config = dict(G_RR, per_reference=p)
     exp, _ = R.expand(rows_for(index, seeds, q, emb, scores), seeds, config, 10 ** 6)
     taken = set(base)
     added = [e["chunk"] for e in exp if e["chunk"] not in taken][:m]
-    return base + added, set(added)
+    ctx = base + added
+    if fill:
+        for c in ranking[k:]:
+            if len(ctx) == k + m:
+                break
+            if c not in ctx:
+                ctx.append(c)
+    return ctx, set(added)
 
 
 def measure(question, ctx, added):
@@ -117,7 +135,7 @@ def measure(question, ctx, added):
     strict = {u for u, ch in units.items() if ch <= ctx}
     allg = set().union(*units.values())
     covered = sum(all(u in found for end in l["ends"] for u in end["units"]) for l in links)
-    return {"size": len(ctx), "recall": len(found) / len(units),
+    return {"found": found, "size": len(ctx), "recall": len(found) / len(units),
             "strict": len(strict) / len(units), "complete": len(found) == len(units),
             "complete_strict": len(strict) == len(units),
             "links": covered, "n_links": len(links),
@@ -275,7 +293,7 @@ def main():
             name = f"G-rr@{k}, per reference {per or 'all'}"
             results[name][rec["id"]] = measure(question, {c["chunk"] for c in got}, added)
         for k, m, s, per in APPENDED:
-            ctx, added = appended(ranking, k, m, s, per, index, q, emb)
+            ctx, added = appended(ranking, k, m, s, per, index, q, emb, fill=True)
             name = f"app {k}+{m}, seeds {s}, per reference {per or 'all'}"
             results[name][rec["id"]] = measure(question, set(ctx), added)
         if rr_scores:
@@ -286,8 +304,8 @@ def main():
                 added = {c["chunk"] for c in got if c["origin"] == "expansion"}
                 results[f"G-rr@{k}, candidates by reranker"][rec["id"]] = measure(
                     question, {c["chunk"] for c in got}, added)
-            for k, m, s_, per in RR_APPENDED:
-                ctx, added = appended(ranking, k, m, s_, per, index, q, emb, sc)
+            for k, m, s_, per in dict.fromkeys(RR_APPENDED + GRID + SIZES):
+                ctx, added = appended(ranking, k, m, s_, per, index, q, emb, sc, fill=True)
                 results[f"app {k}+{m}, seeds {s_}, per reference {per or 'all'}, "
                         f"candidates by reranker"][rec["id"]] = measure(question, set(ctx), added)
 
@@ -296,9 +314,9 @@ def main():
              f"{len(ids)} questions; G-rr recomputed offline "
              + ("equals the run of record. " if not mismatches else
                 f"differs from the run of record in {len(mismatches)} selections. ")
-             + "Recall and links as in evaluate_retrieval.py; strict recall counts a unit only when every chunk "
+             + "Recall and links under the partial-match rule; strict recall counts a unit only when every chunk "
              "under it is in the context. Complete: questions whose context holds every gold "
-             "unit; strict: every chunk of every gold unit. Against V-rr: recall per question against V-rr with "
+             "unit (partial-match rule); strict: every chunk of every gold unit. Against V-rr: recall per question against V-rr with "
              "the same number of chunks (better, equal, worse; mean difference in points).\n",
              "| Variant | Chunks | Recall | Strict | Complete | Complete, strict | Links covered | "
              "Added: gold / all | Against V-rr, same size |",
@@ -319,6 +337,45 @@ def main():
             f"{sum(m['complete'] for m in ms)} | {sum(m['complete_strict'] for m in ms)} | "
             f"{100 * sum(m['links'] for m in ms) / sum(m['n_links'] for m in ms):.1f} | "
             f"{sum(m['added_gold'] for m in ms)} / {added} | {versus} |")
+    adopted = "app 10+5, seeds 5, per reference 1, candidates by reranker"
+    best = "app 8+7, seeds 7, per reference 1, candidates by reranker"
+    d = [results[best][i]["recall"] - results[adopted][i]["recall"] for i in ids]
+    lines.append(f"\n{best} against {adopted}: higher {sum(x > 0 for x in d)}, "
+                 f"equal {sum(x == 0 for x in d)}, lower {sum(x < 0 for x in d)}, "
+                 f"mean difference {100 * statistics.mean(d):+.1f} points, "
+                 f"exact permutation p {er.permutation_test(d):.6f}")
+    names = ["app 10+5, seeds 5, per reference 1, candidates by reranker",
+             "app 10+5, seeds 5, per reference 2, candidates by reranker",
+             "app 8+7, seeds 5, per reference 1, candidates by reranker",
+             "app 8+7, seeds 5, per reference 2, candidates by reranker"]
+    lines.append("\nGold units retrieved per question, where the four variants differ: "
+                 + "; ".join(names))
+    for i in ids:
+        r = [results[n][i]["recall"] for n in names]
+        if len(set(r)) > 1:
+            n_units = len(questions[i]["units"])
+            lines.append(f"{i}: " + " / ".join(f"{round(x * n_units)} of {n_units}" for x in r))
+    if rr_scores:
+        lines.append("\nContext size: the rule of the adopted configuration (5 places, 5 seeds, "
+                     "one candidate per citation chosen by the reranker score, places left "
+                     "empty filled from the ranking) after "
+                     "the first b chunks of the ranking, against V-rr with b + 5 chunks. Gold "
+                     "units under the partial-match rule, counted over the questions.\n")
+        lines.append("| Chunks | Base b | Recall V | Recall G | Better / equal / worse | "
+                     "Gained | Lost | Net | Contexts with fewer chunks |")
+        lines.append("|---|---|---|---|---|---|---|---|---|")
+        for n in range(10, 31):
+            g = results[f"app {n - 5}+5, seeds 5, per reference 1, candidates by reranker"]
+            v = results[f"V-rr@{n}"]
+            gained = sum(len(g[i]["found"] - v[i]["found"]) for i in ids)
+            lost = sum(len(v[i]["found"] - g[i]["found"]) for i in ids)
+            d = [g[i]["recall"] - v[i]["recall"] for i in ids]
+            short = sum(g[i]["size"] < n for i in ids)
+            lines.append(
+                f"| {n} | {n - 5} | {100 * statistics.mean(v[i]['recall'] for i in ids):.1f} | "
+                f"{100 * statistics.mean(g[i]['recall'] for i in ids):.1f} | "
+                f"{sum(x > 0 for x in d)} / {sum(x == 0 for x in d)} / {sum(x < 0 for x in d)} | "
+                f"{gained} | {lost} | {gained - lost} | {short} |")
     with open(a.out, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
     print("\n".join(lines[2:]))

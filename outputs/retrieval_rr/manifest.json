@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-10-17T13:23:46+00:00",
+  "git_commit": "a19dc907b054db835f6fbed6095c548804970b17",
+  "questions_file": "questions.yaml",
+  "questions_sha256": "6c3a0172b141342a0c6a0463fa995da035ed73656034315ccf778f3d75136d99",
+  "questions": 39,
+  "chunks_dir": "/content/drive/MyDrive/tesi-graphrag/outputs/chunks_v1",
+  "chunks_created_utc": "2026-10-14T12:41:19+00:00",
+  "model": "google/embeddinggemma-300m",
+  "revision": "57c266a740f537b4dc058e1b0cda161fd15afa75",
+  "query_prompt": "task: search result | query: ",
+  "reranker": "Qwen/Qwen3-Reranker-4B",
+  "reranker_revision": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+  "instruction": "Given a description of facts and a question about data protection compliance, retrieve the provisions of the GDPR needed to answer it.",
+  "reranker_dtype": "torch.bfloat16",
+  "max_length": 8192,
+  "inputs_truncated": 0,
+  "rrf_k": 60,
+  "depths": [
+    5,
+    10,
+    20
+  ],
+  "configs": {
+    "V-rr": {
+      "kind": "V",
+      "ranking": "rerank"
+    },
+    "G-rr": {
+      "kind": "G",
+      "ranking": "rerank",
+      "share": 0.5,
+      "per_reference": 1,
+      "chapters": true,
+      "directions": [
+        "out",
+        "in"
+      ]
+    }
+  },
+  "seconds": 1584,
+  "neo4j": "2026.08.1",
+  "versions": {
+    "python": "3.13.15",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.18.0",
+    "sentence_transformers": "6.1.0",
+    "gpu": "NVIDIA L4"
+  }
+}
