@@ -43,8 +43,8 @@ gdpr-xref-graphrag/
 │   ├── retrievers.py             first ranking (vector, full-text, hybrid) and graph expansion
 │   ├── retrievers_rerank.py      ranking reordered by Qwen3-Reranker-4B (retrieval_rr)
 │   ├── rerank_scores.py          reranker scores of every chunk for every question
-│   ├── rr_variants.py            variants on the reranker ranking, the 72 of the thesis among them;
-│   │                             writes V-rr15 and G-rr15
+│   ├── rr_variants.py            variants on the reranker ranking (the 72 of the thesis among them)
+│   │                             and the final retrieval, V-rr15 and G-rr15
 │   ├── expansion_funnel.py       where the expansion stops, per gold provision
 │   ├── displacement.py           position of the places of the expansion (bases 5 to 25)
 │   ├── variant_gains.py          provisions gained and lost by three variants of G-rr15
@@ -72,7 +72,7 @@ gdpr-xref-graphrag/
 | Goal | Where | Needs |
 |---|---|---|
 | Recompute the results on the final configuration from the hand grading | `experiments/hand_results.py` | Python only |
-| Recompute the analyses of the retrieval (Sections 4.4.2, 4.5.2 and 4.5.3 of the thesis) | `experiments/` | Python only; Hugging Face token for `equal_text.py` and `equal_text_reverse.py` |
+| Recompute the analyses of the retrieval (Sections 4.4.2, 4.5.2 and 4.5.3 of the thesis) | `experiments/` | Python only, with a Hugging Face token for `equal_text.py` and `equal_text_reverse.py` |
 | Rebuild the graph and run its checks | `src/` | Python only |
 | Measure the extraction of cross-references against the manual annotation | `annotation/annotation_report.py`, `src/test_references.py` | Python only |
 | Reproduce the retrieval of the final configuration | `experiments/` | Neo4j, GPU, Hugging Face token |
@@ -88,7 +88,7 @@ Python 3.12. From the root of the repository:
 
 ```
 python -m venv .venv
-.venv\Scripts\Activate.ps1          (Windows PowerShell; on Linux or macOS: source .venv/bin/activate)
+.venv\Scripts\Activate.ps1          (Windows PowerShell. On Linux or macOS: source .venv/bin/activate)
 python -m pip install -r requirements.txt
 ```
 
@@ -108,7 +108,7 @@ python src/validate_text.py
 python src/check_corrigendum.py
 python src/profile_graph.py
 ```
-`validate_text.py` ends with FAIL by design. Against the consolidated text (the default), 746 of the 762 blocks of the provisions are found; the other 16 belong to the provisions replaced by the corrigendum of 23 May 2018. Against the text of 4 May 2016 (`python src/validate_text.py --html dataset/raw/eurlex/32016R0679.html`), all 762 are found. The thesis reports the provisions only: the consolidated text does not include the recitals, and against the text of 2016 one recital (71) is not found.
+`validate_text.py` ends with FAIL by design. Against the consolidated text (the default), 746 of the 762 blocks of the provisions are found. The other 16 belong to the provisions replaced by the corrigendum of 23 May 2018. Against the text of 4 May 2016 (`python src/validate_text.py --html dataset/raw/eurlex/32016R0679.html`), all 762 are found. The thesis reports the provisions only: the consolidated text does not include the recitals, and against the text of 2016 one recital (71) is not found.
 
 **Extraction of cross-references.**
 
@@ -163,21 +163,21 @@ neo4j-admin dbms set-initial-password "$NEO4J_PASSWORD"
 neo4j start
 ```
 
-**2. Graph and chunks.** The second command stores the included chunks and embeddings; to compute the embeddings again, use `--out` with a new folder instead of `--from`.
+**2. Graph and chunks.** The second command stores the included chunks and embeddings. To compute the embeddings again, use `--out` with a new folder instead of `--from`.
 
 ```
 python experiments/load_graph.py --graph dataset/processed/gdpr_graph.json
 python experiments/build_chunks.py --graph dataset/processed/gdpr_graph.json --from outputs/chunks_v1 --revision 57c266a740f537b4dc058e1b0cda161fd15afa75
 ```
 
-**3. Reranker ranking and scores** (GPU, bf16). The included `retrieval_rr` and `rerank_scores_v1` are those of the thesis; step 4 reads them.
+**3. Reranker ranking and scores** (GPU, bf16). The included `retrieval_rr` and `rerank_scores_v1` are those of the thesis, and step 4 reads them.
 
 ```
 python experiments/retrievers_rerank.py --questions questions/questions.yaml --chunks outputs/chunks_v1 --revision 57c266a740f537b4dc058e1b0cda161fd15afa75 --out outputs/retrieval_rr_rerun
 python experiments/rerank_scores.py --questions questions/questions.yaml --chunks outputs/chunks_v1 --retrieval outputs/retrieval_rr_rerun --out outputs/rerank_scores_rerun
 ```
 
-**4. Final retrieval, V-rr15 and G-rr15.** G-rr15 takes the first 10 chunks of the reranker ranking and adds up to 5 chunks reached through the cross-references of the first 5, chosen by the reranker score; places left empty are filled from the ranking. The folder must not exist yet; the included result is in `outputs/retrieval_final`. The report also lists the variants of the expansion, the 72 of Section 4.4.2 among them.
+**4. Final retrieval, V-rr15 and G-rr15.** G-rr15 takes the first 10 chunks of the reranker ranking and adds up to 5 chunks reached through the cross-references of the first 5, chosen by the reranker score. Places left empty are filled from the ranking. The folder must not exist yet, and the included result is in `outputs/retrieval_final`. The report also lists the variants of the expansion, the 72 of Section 4.4.2 among them.
 
 ```
 python experiments/rr_variants.py --retrieval outputs/retrieval_rr --chunks outputs/chunks_v1 --questions questions/questions.yaml --graph dataset/processed/gdpr_graph.json --rerank-scores outputs/rerank_scores_v1 --write-retrieval outputs/retrieval_final_rerun --out outputs/rr_variants.md
@@ -189,15 +189,15 @@ python experiments/rr_variants.py --retrieval outputs/retrieval_rr --chunks outp
 python experiments/generate_final.py --questions questions/questions.yaml --retrieval outputs/retrieval_final --chunks outputs/chunks_v1 --conditions closed,V-rr15,G-rr15 --thinking on --revision ee0ef6023621cff504d758262d4e04895a5af4a2 --out outputs/generation_rerun
 ```
 
-The first iteration of the retrieval (V and G on the hybrid ranking, `retrievers.py`) and its measures (`evaluate_retrieval.py`) are run in the same way; their usage is in the opening comment of each script.
+The first iteration of the retrieval (V and G on the hybrid ranking, `retrievers.py`) and its measures (`evaluate_retrieval.py`) are run in the same way, as described in the opening comment of each script.
 
 Computations on GPU may differ in the last digits from one hardware or library version to another, and this can change the order of chunks with very close scores and the text of the answers. The included outputs are those on which the thesis is based.
 
 ## Sources and licences
 
-- **GDPRtEXT** (Harshvardhan J. Pandit et al.), distributed under CC BY 4.0: `dataset/raw/GDPRtEXT/` holds files of that corpus unchanged; the graph in `dataset/processed/` is derived from them, with the additions described in the thesis (cross-references, article headings).
+- **GDPRtEXT** (Harshvardhan J. Pandit et al.), distributed under CC BY 4.0: `dataset/raw/GDPRtEXT/` holds files of that corpus unchanged. The graph in `dataset/processed/` is derived from them, with the additions described in the thesis (cross-references, article headings).
 - **EUR-Lex**: texts of Regulation (EU) 2016/679, © European Union, https://eur-lex.europa.eu. Reuse is authorised provided the source is acknowledged (Commission Decision 2011/833/EU).
-- **This repository**: code under the MIT licence (`LICENSE`); questions, annotations, grading and outputs under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- **This repository**: code under the MIT licence (`LICENSE`). Questions, annotations, grading and outputs under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 ## Citation
 
