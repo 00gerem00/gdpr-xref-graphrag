@@ -240,7 +240,8 @@ def main():
                 stats[1] += 1
                 failures.append((node["id"], block))
 
-    print("FIDELITY vs official EUR-Lex text (consolidated 04.05.2016)")
+    source = os.path.basename(args.html) if args.html else "consolidated text, 02016R0679-20160504"
+    print(f"FIDELITY vs official EUR-Lex text ({source})")
     print(f"  blocks checked:  {checked}")
     print(f"  blocks skipped:  {skipped} (< {MIN_BLOCK_CHARS} chars)")
     print(f"  heading-only:    {heading_only} article nodes, text taken from the "
