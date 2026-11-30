@@ -69,7 +69,7 @@ gdpr-xref-graphrag/
 | Reproduce the retrieval of the final configuration | `experiments/` | Neo4j, GPU, Hugging Face token |
 | Reproduce the answers | `experiments/generate_final.py` | GPU, Hugging Face token |
 
-The outputs of every step are included in `outputs/`, so each step can be checked without running the ones before it.
+The outputs of the final configuration (chunks, contexts, answers, grading) are included in `outputs/`, so the results can be checked without running the pipeline; the intermediate outputs of the reranker (`retrieval_rr`, `rerank_scores_v1`) are not included: step 3 below recreates them and step 4 uses them.
 
 The LLM judge considered in the thesis was validated and discarded. Its code is not included.
 
