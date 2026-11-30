@@ -2,9 +2,9 @@
 
 Code, data and annotations of the master's thesis *GraphRAG for regulatory compliance: a cross-reference graph of the GDPR for multi-hop question answering* (Università Cattolica del Sacro Cuore, Data Analytics for Business, 2026), by Matteo Gerevini.
 
-The thesis asks whether retrieving provisions of the GDPR through the graph of its cross-references helps a language model answer compliance questions that require combining several provisions. A text retriever (V-rr15) and a retriever that also expands through the graph (G-rr15) are compared with the same generator, Gemma 4 E4B, and the same number of chunks (15), on 39 questions whose reference answers come from professional sources (decisions of supervisory authorities, judgments, EDPB guidelines). The answers were graded by hand, blind to the condition.
+The thesis asks whether retrieving provisions of the GDPR through the graph of its cross-references helps a language model answer compliance questions that require combining several provisions. A text retriever (V-rr15) and a retriever that also expands through the graph (G-rr15) are compared with the same generator, Gemma 4 E4B, and the same number of chunks (15), on 39 questions whose reference answers come from professional sources, such as decisions of supervisory authorities, judgments and guidelines. The answers were graded by hand, blind to the condition.
 
-The repository holds everything needed to rebuild the graph, reproduce the retrieval and the generation of the final configuration, and recompute the results of the thesis from the hand grading.
+The repository holds the code and the data to rebuild the graph, rerun the retrieval and the generation of the final configuration, and recompute from the hand grading the results on the final configuration.
 
 ## Structure
 
@@ -63,11 +63,11 @@ gdpr-xref-graphrag/
 
 | Goal | Where | Needs |
 |---|---|---|
-| Recompute the results of the thesis from the hand grading | `experiments/hand_results.py` | Python only |
+| Recompute the results on the final configuration from the hand grading | `experiments/hand_results.py` | Python only |
 | Rebuild the graph and run its checks | `src/` | Python only |
 | Measure the extraction of cross-references against the manual annotation | `annotation/annotation_report.py`, `src/test_references.py` | Python only |
 | Reproduce the retrieval of the final configuration | `experiments/` | Neo4j, GPU, Hugging Face token |
-| Reproduce the answers | `experiments/generate_final.py` | GPU, Hugging Face token |
+| Generate the answers again | `experiments/generate_final.py` | GPU, Hugging Face token |
 
 The outputs of the final configuration (chunks, contexts, answers, grading) are included in `outputs/`, so the results can be checked without running the pipeline; the intermediate outputs of the reranker (`retrieval_rr`, `rerank_scores_v1`) are not included: step 3 below recreates them and step 4 uses them.
 
@@ -150,7 +150,7 @@ python experiments/retrievers_rerank.py --questions questions/questions.yaml --c
 python experiments/rerank_scores.py --questions questions/questions.yaml --chunks outputs/chunks_v1 --retrieval outputs/retrieval_rr --out outputs/rerank_scores_v1
 ```
 
-**4. Final retrieval, V-rr15 and G-rr15.** G-rr15 takes the first 10 chunks of the reranker ranking and adds up to 5 chunks reached through the cross-references of the first 5. The folder must not exist yet; the included result is in `outputs/retrieval_final`.
+**4. Final retrieval, V-rr15 and G-rr15.** G-rr15 takes the first 10 chunks of the reranker ranking and adds up to 5 chunks reached through the cross-references of the first 5, chosen by the reranker score; places left empty are filled from the ranking. The folder must not exist yet; the included result is in `outputs/retrieval_final`.
 
 ```
 python experiments/rr_variants.py --retrieval outputs/retrieval_rr --chunks outputs/chunks_v1 --questions questions/questions.yaml --graph dataset/processed/gdpr_graph.json --rerank-scores outputs/rerank_scores_v1 --write-retrieval outputs/retrieval_final_rerun --out outputs/rr_variants.md
@@ -164,7 +164,7 @@ python experiments/generate_final.py --questions questions/questions.yaml --retr
 
 The first iteration of the retrieval (V and G on the hybrid ranking, `retrievers.py`) and its measures (`evaluate_retrieval.py`) are run in the same way; their usage is in the opening comment of each script.
 
-Computations on GPU may differ in the last digits from one hardware or library version to another, and this can change the order of chunks with very close scores. The included outputs are those on which the thesis is based.
+Computations on GPU may differ in the last digits from one hardware or library version to another, and this can change the order of chunks with very close scores and the text of the answers. The included outputs are those on which the thesis is based.
 
 ## Sources and licences
 
