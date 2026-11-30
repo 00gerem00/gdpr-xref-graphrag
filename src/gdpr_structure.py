@@ -121,8 +121,7 @@ def chapter_of(node_id):
 
 # Clauses replaced by the corrigendum of 23 May 2018 (OJ L 127), identified from
 # the publisher's markers in the English consolidated text, in block form
-# (U+25BC C1) and in-line form (U+25BA C1). The list and the method are in
-# annotation/corrigendum.md; the attribution is checked by
+# (U+25BC C1) and in-line form (U+25BA C1). The attribution is checked by
 # src/check_corrigendum.py.
 CORRIGENDUM_REPLACED = frozenset({
     "article37-1-c", "article41-3", "article41-5", "article42-7",

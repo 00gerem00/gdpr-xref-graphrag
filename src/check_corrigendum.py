@@ -3,7 +3,7 @@
 Reads every corrected segment in both forms used by the publisher: block
 (U+25BC C1 ... U+25BC B) and in-line (U+25BA C1 ... U+25C4). Splits block
 segments into paragraph or point units and attributes each unit to the graph
-clause with the most similar text (check 1 of annotation/corrigendum.md). Then
+clause with the most similar text (check 1). Then
 extracts the reference targets of each clause from the corpus text and from the
 text in force with src/references.py, and compares them (check 2). Both results
 are compared with CORRIGENDUM_REPLACED and CORRIGENDUM_DIVERGENT in
@@ -30,8 +30,7 @@ GRAPH_PATH = "dataset/processed/gdpr_graph.json"
 BLOCK_OPEN, BLOCK_CLOSE = "\u25bcC1", "\u25bcB"
 INLINE_OPEN, INLINE_CLOSE = "\u25baC1", "\u25c4"
 
-# The clauses listed in annotation/corrigendum.md, attributed there by reading,
-# and defined once in gdpr_structure.py.
+# The clauses attributed by reading the text, defined once in gdpr_structure.py.
 EXPECTED = CORRIGENDUM_REPLACED
 
 
@@ -200,7 +199,7 @@ def main():
     print(f"Listed but not found: {sorted(EXPECTED - found) or 'none'}")
     print(f"Found but not listed: {sorted(found - EXPECTED) or 'none'}")
 
-    # Check 2 of annotation/corrigendum.md: reference targets extracted by the
+    # Check 2: reference targets extracted by the
     # project's own extractor from the corpus text and from the text in force.
     with open(GRAPH_PATH, encoding="utf-8") as f:
         nodes = json.load(f)["nodes"]

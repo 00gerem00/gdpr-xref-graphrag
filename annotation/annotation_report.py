@@ -129,7 +129,7 @@ def is_extractable(row):
     """A reference the rules are meant to produce. Excluded: external-instrument
     and whole-instrument references, which cannot be edges between clauses;
     implicit dependencies, which carry no formula and so have no denominator
-    (protocol 2.4); and rows marked OUT, which are references the rules
+    ; and rows marked OUT, which are references the rules
     deliberately do not produce — a citation to the citing clause's own
     container ("within the meaning of this Article") or a self-loop. Counting
     those as losses would penalise correct behaviour."""
@@ -328,7 +328,7 @@ def main():
     parser.add_argument("--out",
                         help="write to this file instead of stdout. Preferred "
                              "over shell redirection: PowerShell's `>` writes "
-                             "UTF-16, which check_consistency.py cannot read.")
+                             "UTF-16.")
     parser.add_argument("--baseline",
                         help="a second graph to compare against: turns the "
                              "markdown block into a before/after table. The "

@@ -4,7 +4,7 @@ Isolated from graph construction so the rules can be tested without rebuilding
 the graph. `build_gdpr_graph.py` calls `citations_in` and `resolve`; everything
 else here is internal.
 
-The rules address four defects recorded in REGISTRO.md, and the order in which
+The rules address four defects found while building the graph, and the order in which
 they are applied is not arbitrary:
 
   R11  references to a provision of another instrument ("Article 25(6) of
@@ -224,8 +224,8 @@ def citations_in(text, source_article, source_paragraph=""):
 
     `source_article` and `source_paragraph` identify the citing clause and are
     used to resolve internal references. Duplicates are removed while preserving
-    order: one row per (clause, target) pair, matching the counting unit fixed in
-    GRAPH_CONSTRUCTION.md §3.
+    order: one row per (clause, target) pair, the unit in which references are
+    counted.
     """
     if not text:
         return []

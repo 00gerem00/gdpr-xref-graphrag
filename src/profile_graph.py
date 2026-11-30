@@ -4,7 +4,7 @@
 Run from the project root:
 
     python src/profile_graph.py
-    python src/profile_graph.py --markdown --out docs/graph_profile.md
+    python src/profile_graph.py --markdown --out graph_profile.md
 
 Everything here is computed from the graph file, nothing is transcribed. The
 purpose is a single reproducible description of the object the experiments will
@@ -90,8 +90,8 @@ def main():
     p("The unit of annotation is the smallest self-contained provision, so the")
     p("graph must model that level. Operative text sits on paragraph and point")
     p("nodes; article nodes carry the article heading, which GDPRtEXT does not")
-    p("contain and which is attached from the consolidated text (see")
-    p("docs/GRAPH_CONSTRUCTION.md, section 8). Before that addition an edge")
+    p("contain and which is attached from the consolidated text")
+    p("(src/extract_headings.py). Before that addition an edge")
     p("landing on an article reached a node with no text at all.")
     p("")
     p("| Level | nodes | of which carrying text |")
@@ -214,8 +214,7 @@ def main():
     p("")
     p(f"- **Recital-to-provision links.** {len(recitals)} recital nodes, "
       f"{rec_to_clause} edges to or from a provision. A recital is unreachable "
-      "from the provision it interprets. Whether a recital layer is added is "
-      "open: see docs/PROJECT_STATE.md.")
+      "from the provision it interprets; no recital layer is added in this work.")
     p("- **Implicit dependencies.** Real in law but carrying no citation, they "
       "cannot be extracted: nothing in the text anchors them. They are recorded "
       "in the annotation and reported as a stratum, never as edges.")
@@ -246,8 +245,8 @@ def main():
     p("")
     p(f"Evaluation questions must not turn on any of the {n_replaced} replaced clauses,")
     p(f"not only on these {n_divergent}: a reworded clause can carry the same references and")
-    p("still yield the opposite answer. The full list and the reason are in")
-    p("`annotation/corrigendum.md`.")
+    p("still yield the opposite answer. The full list is CORRIGENDUM_REPLACED in")
+    p("`src/gdpr_structure.py`.")
     p("")
 
     # --- measured region ---------------------------------------------------
@@ -275,8 +274,8 @@ def main():
     else:
         text = re.sub(r"\|", " ", text)
     if args.out:
-        # newline="\n" and an explicit encoding: the file is read back by
-        # check_consistency.py, and a shell-produced UTF-16 file breaks it.
+        # newline="\n" and an explicit encoding: a shell-produced file
+        # (PowerShell's `>`) would be UTF-16.
         with open(args.out, "w", encoding="utf-8", newline="\n") as fh:
             fh.write(text + "\n")
         print(f"written to {args.out}")

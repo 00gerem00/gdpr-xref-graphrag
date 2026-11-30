@@ -25,7 +25,7 @@ Source of the headings is the consolidated text already cached for
 `validate_text.py`, so no new dependency is introduced. Note that the
 consolidated text is post-corrigendum while the corpus is not: headings are
 unaffected by the corrigendum, which replaced operative provisions (see
-`annotation/corrigendum.md`), but the provenance is stated here rather than
+`src/check_corrigendum.py`), but the provenance is stated here rather than
 left implicit.
 """
 

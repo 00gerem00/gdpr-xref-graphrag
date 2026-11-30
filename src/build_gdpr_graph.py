@@ -4,14 +4,13 @@
 #
 # Builds a multi-layer GDPR knowledge graph for GraphRAG multi-hop retrieval.
 #
-# PROJECT LAYOUT (run from the project root "Tesi Magistrale"):
-#   dataset/raw/GDPRtEXT/   cloned GDPRtEXT repo (input)
+# PROJECT LAYOUT (run from the root of the repository):
+#   dataset/raw/GDPRtEXT/   files of the GDPRtEXT corpus (input)
 #   dataset/processed/      generated graph (output)
 #   src/build_gdpr_graph.py this file
 #
-# PREREQUISITES (from the project root, venv active):
+# PREREQUISITES (from the root of the repository, venv active):
 #   pip install -r requirements.txt
-#   git clone https://github.com/coolharsh55/GDPRtEXT.git dataset/raw/GDPRtEXT
 #
 # RUN:
 #   python src/build_gdpr_graph.py
@@ -42,7 +41,7 @@ HIERARCHY_PREDICATES = {
 }
 
 # GDPRtEXT ontology layer (concept nodes, isDefinedBy and involves edges).
-# Excluded: no stated linking criterion and no validation. See docs/GRAPH_CONSTRUCTION.md.
+# Excluded: no stated linking criterion and no validation.
 INCLUDE_CONCEPTS = False
 
 def normalise_id(uri):
@@ -89,7 +88,7 @@ def _normalise_text(value):
 
     Line endings are normalised because a git checkout on Windows may convert
     LF to CRLF, which would otherwise make the exported graph differ between
-    environments for the same source revision (see methodology, defect R7).
+    environments for the same source revision (defect R7).
     """
     return str(value).replace("\r\n", "\n").replace("\r", "\n").strip()
 
@@ -114,7 +113,7 @@ def _load_article_headings():
 def _load_text_layout(repo_dir):
     """Return {match_key: (owner_node_id, position)} taken from GDPRtEXT's gdpr.json.
 
-    Two source defects are addressed here (see methodology, defect R6):
+    Two source defects are addressed here (defect R6):
 
     1. Some clause nodes in gdpr.ttl carry more than one eli:description literal:
        the numbered paragraph plus an unnumbered closing subparagraph. RDF is

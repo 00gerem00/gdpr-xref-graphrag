@@ -200,7 +200,7 @@ def main():
     untraceable = []
     def is_heading_only(node):
         """Article headings are absent from GDPRtEXT and are attached from the
-        consolidated text (docs/GRAPH_CONSTRUCTION.md, section 8). Checking them against the source
+        consolidated text (src/extract_headings.py). Checking them against the source
         would report a fixed set of false alarms on every run and train the
         reader to skip this section, which is the section that caught R6."""
         return node["text"].strip() == (node.get("heading") or "").strip()

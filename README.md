@@ -89,7 +89,7 @@ python -m pip install -r requirements.txt
 python experiments/hand_results.py --sheets outputs/blind_final --key outputs/blind_final/final_key.csv --questions questions/questions.yaml --parts questions/reference_parts.yaml --retrieval outputs/retrieval_final --chunks outputs/chunks_v1 --graph dataset/processed/gdpr_graph.json --link-parts questions/link_parts.yaml --answers outputs/generation_final_on --out outputs/hand_results_check.md
 ```
 
-**Graph.** Each script describes its checks in its opening comment.
+**Graph.** Each script describes its checks in its opening comment. Comments in `src/` and `annotation/` label the defects found while building the graph with codes from R1 to R11; each code is explained where it is used.
 
 ```
 python src/extract_headings.py

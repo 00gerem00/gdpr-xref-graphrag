@@ -3,7 +3,7 @@
 The manual record is the oracle: it was built by reading the official text
 independently of any extractor, so it can measure this one. Run:
 
-    python test_references.py --graph ../gdpr_graph.json --csv references.csv
+    python src/test_references.py
 """
 
 import argparse
