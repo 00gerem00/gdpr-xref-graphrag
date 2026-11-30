@@ -1,0 +1,51 @@
+{
+  "model": "google/embeddinggemma-300m",
+  "revision": "57c266a740f537b4dc058e1b0cda161fd15afa75",
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "dimension": 768,
+  "max_seq_length": 2048,
+  "prompts": {
+    "query": "task: search result | query: ",
+    "document": "title: none | text: ",
+    "BitextMining": "task: search result | query: ",
+    "Clustering": "task: clustering | query: ",
+    "Classification": "task: classification | query: ",
+    "InstructionRetrieval": "task: code retrieval | query: ",
+    "MultilabelClassification": "task: classification | query: ",
+    "PairClassification": "task: sentence similarity | query: ",
+    "Reranking": "task: search result | query: ",
+    "Retrieval": "task: search result | query: ",
+    "Retrieval-query": "task: search result | query: ",
+    "Retrieval-document": "title: none | text: ",
+    "STS": "task: sentence similarity | query: ",
+    "Summarization": "task: summarization | query: "
+  },
+  "normalized": true,
+  "tokens": {
+    "max": 371,
+    "median": 99
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cpu",
+    "transformers": "5.18.0",
+    "sentence_transformers": "6.1.0"
+  },
+  "created_utc": "2026-10-14T12:41:19+00:00",
+  "git_commit": "62fdfe4d959dee3afd725313933fcf5df1a9272d",
+  "graph_sha256": "f9571ab7c5a7861db19846af6a3f34b86973aab399dc78282c7902a991e6e086",
+  "chunks": {
+    "paragraph": 327,
+    "point": 363,
+    "definition": 23
+  },
+  "closing": [
+    "article12-5",
+    "article28-3",
+    "article49-1",
+    "article6-1",
+    "article6-3"
+  ],
+  "order": "embeddings.npy rows follow chunks.jsonl lines"
+}

@@ -1,0 +1,1774 @@
+- id: Q001
+  question: |
+    A media company offering free trials of an online service retains a unique
+    identifier derived from each subscriber's payment instrument, in order to detect
+    people signing up for repeated free trials. A subscriber asks the company to stop
+    this use of their data and to delete the information already held. May the
+    company refuse, and if so, what must it show?
+  source: "Swedish Authority for Privacy Protection (IMY), final decision of 24 March 2021, DI-2020-10541, IMI no. 75661, Spotify AB, unofficial English translation. Pages 1-2 for the facts; pages 3-4, 'Has the company had the right to continue processing the complainant's data after the complainant objected to the processing?', for the holding. Found through the EDPB SPE thematic OSS case digest, Right to object and right to erasure (A. Mantelero, updated 26 May 2026), section IV.4, page 18"
+  gold_units:
+    - "Art. 17(1)(c)"
+    - "Art. 21(1)"
+    - "Art. 6(1)(f)"
+  dependency_chain:
+    - from: "Art. 17(1)(c)"
+      to: "Art. 21(1)"
+      type: explicit
+      direction: forward
+    - from: "Art. 21(1)"
+      to: "Art. 6(1)(f)"
+      type: explicit
+      direction: forward
+  hop_count: 3
+  answer: |
+    The company may refuse. Its processing rests on a legitimate interest in
+    counteracting fraud regarding free trial periods, is necessary for that interest,
+    and is not outweighed by the subscriber's interests. The company must demonstrate
+    compelling legitimate grounds for the processing that outweigh the interests,
+    rights and freedoms of the data subject. Here it has done so, so it may continue
+    the processing after the objection, and the subscriber is not entitled to erasure.
+  excluded_units:
+    - unit: "Art. 6(1)(e)"
+      reason: "Art. 21(1) cites both (e) and (f); the source paraphrases Art. 21(1) naming only (f) (page 3), and the controller is a private company pursuing its own interest"
+    - unit: "Art. 21(2)"
+      reason: "alternative limb of Art. 17(1)(c), covering objection to direct marketing; the scenario does not involve marketing"
+    - unit: "Art. 12(1), Art. 12(3), Art. 12(4)"
+      reason: "the second issue of the decision and the ground of the reprimand: the refusal was not adequately reasoned; the question does not ask how the refusal must be communicated"
+  notes: |
+    The complainant framed his request as a withdrawal of consent; the authority reads
+    it as an objection under Art. 21(1) (page 3).
+    The authority decides the balance of interests of Art. 6(1)(f) and the compelling
+    legitimate grounds of Art. 21(1) in a single assessment (page 4), without treating
+    them as distinct tests.
+    The digest cites the case as EDPBI:SE:OSS:D:2021:196; the match with this decision
+    rests on its content (authority, year, facts), since the PDF carries no EDPBI number.
+
+
+- id: Q002
+  question: |
+    A research body processes data concerning patients' health for a scientific study.
+    The law of the Member State where it operates allows research bodies to restrict
+    some of the rights that the people whose data are used would otherwise have. Does the
+    Regulation let the body rely on such restrictions, and what conditions must its processing
+    meet?
+  source: "EDPB Guidelines 03/2020 on the processing of data concerning health for the purpose of scientific research in the context of the COVID-19 outbreak, Version 1.1 of 30 April 2020, adopted 21 April 2020. Paragraph 55 (page 11) for the derogation, paragraph 57 (page 11) for its limit, paragraph 44 (page 10) for the safeguards of Art. 89(1)"
+  gold_units:
+    - "Art. 89(2)"
+    - "Art. 89(1)"
+  dependency_chain:
+    - from: "Art. 89(2)"
+      to: "Art. 89(1)"
+      type: internal
+      direction: forward
+  hop_count: 2
+  answer: |
+    In principle the rights of data subjects are not suspended, but the Regulation
+    allows the national legislator to restrict some of them. Any restriction must apply 
+    only in so far as it is strictly necessary. Processing for research purposes is 
+    subject to appropriate safeguards, which must ensure that technical and organisational 
+    measures are in place, in particular to ensure respect for the principle of data 
+    minimisation; those measures may include pseudonymisation where the purposes can be
+    fulfilled in that manner.
+  excluded_units:
+    - unit: "Arts. 15, 16, 18 and 21"
+      reason: "Art. 89(2) permits derogations from all four; the source speaks only of '(some) of the data subject's rights', and the question does not single out any of them"
+    - unit: "Art. 15(4), Art. 17(3)(d), Art. 14(5)"
+      reason: "restrictions the source lists at paragraph 56 as based directly on the Regulation; the question asks about restrictions provided by national law"
+  notes: |
+    The source describes no case; the scenario states only what paragraph 55
+    presupposes. The source does not itself make the derogation conditional on the
+    safeguards: paragraph 55 names Art. 89(2), paragraph 44 names Art. 89(1) for
+    research processing in general, and the link is the citation in Art. 89(2).
+    The question asks whether the Regulation permits national law to depart from the
+    rules, not what any national law provides.
+    The answer keeps the source's summary of the conditions of Art. 89(2), "strictly
+    necessary", rather than the wording of the provision.
+
+
+- id: Q003
+  question: |
+    A jewellery chain asks customers making a purchase in store to fill in a form with
+    their contact details. The form refers them to a document on the company's website
+    for more information on how their details are used for promotion. That document
+    does not say why their details are used for promotion, nor what entitles the
+    company to do so. The company sends these customers promotional texts and emails.
+    Is that document enough, and if not, what must the company tell them and in what
+    form?
+  source: "CNIL, formal notice decision of 25 April 2024 (redacted, jewellery group), English version published in the EDPB register, EDPBI:FR:OSS:D:2024:1275. Section II.3 (pages 5-6) for the finding on Arts. 12 and 13, section III (page 7) for the order"
+  gold_units:
+    - "Art. 12(1)"
+    - "Art. 13(1)(c)"
+  dependency_chain:
+    - from: "Art. 12(1)"
+      to: "Art. 13"
+      type: explicit
+      direction: forward
+      reaches:
+        - "Art. 13(1)(c)"
+  hop_count: 2
+  answer: |
+    No. The company must provide all the mandatory information required when data are
+    collected directly, and in particular the purpose of commercial canvassing and the
+    corresponding legal basis. The information must be provided in a concise,
+    transparent, intelligible and easily accessible form, using clear and plain
+    language.
+  excluded_units:
+    - unit: "Art. 13(1)(d) and Art. 6(1)(f)"
+      reason: "not named by the source; the order in section III lists processing based on legitimate interests separately from commercial prospecting, and never states the legal basis of the canvassing"
+    - unit: "Art. 14"
+      reason: "cited by Art. 12(1) alongside Art. 13, but applies where data are not obtained from the data subject; here they are collected directly in store"
+    - unit: "Arts. 15 to 22 and 34"
+      reason: "also cited by Art. 12(1), but concern communications on the exercise of data subject rights and breach notification; the scenario involves neither"
+  notes: |
+    Art. 12(1) cites Art. 13 as a whole, not any of its points; the gold unit is
+    reached by reading it rather than by a further citation. The source finds a
+    failure of content, not of form: the form required is the wording of Art. 12(1)
+    as the source quotes it. The source says only that the document lacks the purpose
+    and the legal basis, not what it contains; the question describes it accordingly.
+    The EDPBI identifier is redacted in the scan and cannot be checked on the document.
+
+
+- id: Q005
+  question: |
+    A credit reference company rates a person as not creditworthy through an
+    automated assessment, and on that basis a mobile phone operator refuses
+    her a contract. She asks the company to explain how the rating was arrived at.
+    What must the company give her?
+  source: "Judgment of the Court (First Chamber) of 27 February 2025, CK v Dun & Bradstreet Austria GmbH and Magistrat der Stadt Wien, C-203/22, ECLI:EU:C:2025:117. Paragraphs 16-20 for the facts; paragraphs 48-50 for Art. 12(1); paragraphs 58-59, 66 and the first point of the operative part for what the controller must provide"
+  gold_units:
+    - "Art. 15(1)(h)"
+    - "Art. 22(1)"
+    - "Art. 12(1)"
+  dependency_chain:
+    - from: "Art. 15(1)(h)"
+      to: "Art. 22(1)"
+      type: explicit
+      direction: forward
+    - from: "Art. 15"
+      to: "Art. 12(1)"
+      type: explicit
+      direction: reverse
+      reaches:
+        - "Art. 15(1)(h)"
+  hop_count: 3
+  answer: |
+    Where the rating results from automated decision-making, including profiling, of
+    the kind that produces legal effects concerning her or similarly significantly
+    affects her, she may require the company to explain, by means of relevant
+    information and in a concise, transparent, intelligible and easily accessible
+    form, the procedure and principles actually applied in order to use, by automated
+    means, her personal data to obtain the rating. The mere communication of a
+    complex mathematical formula, such as an algorithm, or a detailed description of
+    all the steps in the automated decision-making, does not satisfy that
+    requirement.
+  excluded_units:
+    - unit: "Art. 22(4)"
+      reason: "the other target of the citation in Art. 15(1)(h); it concerns special categories of data, which the scenario does not involve"
+    - unit: "Art. 22(3)"
+      reason: "the Court names it as the purpose the access right serves (paragraphs 55 and 58), not as part of what must be provided; it also presupposes a decision under Art. 22(2)(a) or (c), which the facts do not establish"
+    - unit: "Art. 15(4) and Art. 23(1)(i)"
+      reason: "relied on at paragraphs 70-71 for the second point of the operative part, on third-party data and trade secrets, which answers a separate question referred"
+    - unit: "Art. 13, Art. 14, Arts. 16 to 22 and Art. 34"
+      reason: "cited by Art. 12(1) alongside Art. 15; the facts concern a request for access, so Art. 15 is the member in issue"
+  notes: |
+    The second point of the operative part answers a separate question referred; the
+    facts of this question raise no trade secret or third-party data, so its exception
+    is not part of the answer.
+
+
+- id: Q006
+  question: |
+    A person has one intake interview with a psychiatric nurse at a mental health
+    service, and then decides not to start treatment. She asks the service to delete
+    her records. The service deletes them but keeps a note recording that she asked 
+    for deletion. She asks for that note to be removed too. Does the Regulation allow 
+    the service to refuse, and on what conditions?
+  source: "Raad van State (Afdeling bestuursrechtspraak), judgment of 6 August 2025, 202204928/1/A3, ECLI:NL:RVS:2025:3682, Dutch original. Overweging 2 for the facts; overwegingen 6.1-6.3 and 6.7 for the holding. Found through the EDPB SPE thematic OSS case digest, Right to object and right to erasure (A. Mantelero, updated 26 May 2026), section IV.4, page 18, footnote 69"
+  gold_units:
+    - "Art. 17(3)(c)"
+    - "Art. 9(2)(h)"
+    - "Art. 6(1)(f)"
+  dependency_chain:
+    - from: "Art. 17(3)(c)"
+      to: "Art. 9(2)(h)"
+      type: explicit
+      direction: forward
+    - from: "Art. 9(2)(h)"
+      to: "Art. 6(1)(f)"
+      type: implicit
+      direction: none
+  hop_count: 3
+  answer: |
+    Yes. The right to erasure does not apply where processing is necessary for
+    reasons of public interest in the area of public health in accordance with the
+    exception for health care. The service may keep the note where keeping it is
+    necessary for the management of its health care services, and where the basis
+    for that processing is laid down in Union or Member State law. Keeping the note
+    is then not contrary to the exception for health care read together with the
+    legitimate-interest basis for processing, so the processing is not unlawful and
+    the service is not obliged to grant the request for erasure.
+  excluded_units:
+    - unit: "Art. 9(3)"
+      reason: "cited both by Art. 17(3)(c) and by Art. 9(2)(h); the court quotes the latter (overweging 6.1) but never applies paragraph 3"
+    - unit: "Art. 9(1)"
+      reason: "the court notes at overweging 6.2 that the note is a special category of data, which was not in dispute and which the facts take as given"
+    - unit: "Art. 9(2)(i)"
+      reason: "cited by Art. 17(3)(c) alongside (h); the court does not consider it"
+    - unit: "Art. 5(1)(c)"
+      reason: "relied on at overweging 6.6 for the limit that retention must remain necessary; the court finds that it does, so the limit does not bear on the answer"
+  notes: |
+    The implicit link is stated by the source: the court reads Art. 9(2)(h) "in
+    samenhang met" Art. 6(1)(f) (overweging 6.7), without examining the conditions of
+    Art. 6(1)(f). Art. 17(3)(c) is stated by the court as the governing rule
+    (overweging 6.1) and was the ground of the first-instance judgment the court
+    upholds; the final sentence of overweging 6.7, however, reasons from the
+    lawfulness of the processing. Whether the national record-keeping duty applies is
+    decided under Dutch law (overwegingen 6.4-6.5); the question asks only whether the
+    Regulation permits the refusal.
+
+
+- id: Q007
+  question: |
+    An estate agency installs software on the computers of its staff to track their
+    activity while they work from home. The staff handbook, the IT charter and a
+    clause in the employment contracts describe the software and tell the staff how
+    to see, correct or delete the data collected, but say nothing about any other
+    rights they have regarding those data. The staff are also told about the
+    software orally when they are handed their computers. Is that enough, and if
+    not what more is required?
+  source: "CNIL, Restricted Committee, Deliberation SAN-2024-021 of 19 December 2024 (published without naming the company), French original. Paragraphs 1-3 and 64 for the facts; paragraphs 60, 65-66 for the missing items; paragraphs 67-70 for the holding"
+  gold_units:
+    - "Art. 12(1)"
+    - "Art. 13(2)(b)"
+    - "Art. 13(2)(d)"
+  dependency_chain:
+    - from: "Art. 12(1)"
+      to: "Art. 13"
+      type: explicit
+      direction: forward
+      reaches:
+        - "Art. 13(2)(b)"
+        - "Art. 13(2)(d)"
+  hop_count: 3
+  answer: |
+    No. The written information is not complete, because it does not give the
+    information on the rights of the data subjects: the right to restriction of
+    processing or to object, the right to data portability and the right to lodge a
+    complaint with a supervisory authority, which are necessary here for the
+    processing to be fair. Oral information does not make up for this: it may be
+    given orally only where the data subject has asked for it; without a written
+    trace its completeness cannot be established; and oral information, even when
+    complete, does not remain accessible to employees who wish to refer to it later.
+    The company must provide complete, transparent and easily accessible information.
+  excluded_units:
+    - unit: "Art. 13(2)(a)"
+      reason: "the retention period is missing from the handbook (paragraph 65) but is not listed among the items missing from the contracts (paragraph 66), and the holding at paragraph 67 rests only on the information on rights"
+    - unit: "Art. 14"
+      reason: "cited by Art. 12(1) alongside Art. 13, but applies where data are not obtained from the data subject"
+    - unit: "Arts. 15 to 22 and 34"
+      reason: "also cited by Art. 12(1), but concern communications on the exercise of rights and breach notification"
+  notes: |
+    Paragraph 66 makes the finding that Art. 13(2) requires: that the missing items
+    were necessary here for the processing to be fair. The rights of access,
+    rectification and erasure are missing from the handbook but not from the
+    contracts, so the answer does not include them. The contracts of apprentices,
+    who were most of the staff (paragraph 2), contained none of the items; the
+    question refers to employment contracts. Paragraphs 61 and 69 rely on WP260
+    rev.01 for the need to keep a written trace of oral information.
+
+
+- id: Q008
+  question: |
+    A cyber-attack leaves a hospital unable to reach its patients' medical records
+    for thirty hours. The hospital has to tell the patients whose records were
+    affected. What must it tell them?
+  source: "EDPB Guidelines 9/2022 on personal data breach notification under GDPR, Version 2.0, adopted 28 March 2023. Annex B, example viii (page 33), for the facts and for the finding that the affected individuals must be told; section III.B, paragraphs 85-86 (page 20), for what the communication must contain"
+  gold_units:
+    - "Art. 34(2)"
+    - "Art. 33(3)(b)"
+    - "Art. 33(3)(c)"
+    - "Art. 33(3)(d)"
+  dependency_chain:
+    - from: "Art. 34(2)"
+      to: "Art. 33(3)(b)"
+      type: explicit
+      direction: forward
+    - from: "Art. 34(2)"
+      to: "Art. 33(3)(c)"
+      type: explicit
+      direction: forward
+    - from: "Art. 34(2)"
+      to: "Art. 33(3)(d)"
+      type: explicit
+      direction: forward
+  hop_count: 4
+  answer: |
+    The communication must describe in clear and plain language the nature of the
+    breach, and must contain at least the name and contact details of the data
+    protection officer or other contact point, a description of the likely
+    consequences of the breach, and a description of the measures taken or proposed
+    to be taken by the hospital to address the breach, including, where appropriate,
+    measures to mitigate its possible adverse effects.
+  excluded_units:
+    - unit: "Art. 33(3)(a)"
+      reason: "Art. 34(2) cites points (b), (c) and (d) of Art. 33(3); point (a) is left out by the text itself"
+    - unit: "Art. 34(1)"
+      reason: "states when the communication is owed; the question asks what it must contain, and that content does not depend on it"
+    - unit: "Art. 34(3)"
+      reason: "lists the cases where no communication is required; the source finds that here it is"
+    - unit: "Art. 33(1)"
+      reason: "the same facts also oblige the hospital to notify the supervisory authority, but that is a different communication from the one the question asks about"
+  notes: |
+    Art. 34(2) is a gold unit twice over: it carries the reference, and it also holds
+    content of its own, requiring the nature of the breach to be described in clear
+    and plain language.
+    Annex B, example viii, establishes that the communication is owed but names no
+    provision; paragraphs 85-86 state what any communication must contain. Paragraph
+    87 recommends specific advice on how individuals can protect themselves, where
+    appropriate; it is a recommendation, not required content, and is not in the
+    answer.
+
+
+- id: Q009
+  question: |
+    A building's video surveillance system records anyone who passes through, and
+    the operator has no need to know who those people are. Someone asks for the
+    footage of themselves, giving the day and the time at which they were there.
+    Must the operator act on that request?
+  source: "EDPB Guidelines 01/2022 on data subject rights, Right of access, Version 2.1, adopted 28 March 2023. Example 10 (pages 24-25) and paragraphs 59-61 (page 24)"
+  gold_units:
+    - "Art. 12(2)"
+    - "Art. 11(2)"
+    - "Art. 11(1)"
+  dependency_chain:
+    - from: "Art. 12(2)"
+      to: "Art. 11(2)"
+      type: explicit
+      direction: forward
+    - from: "Art. 11(2)"
+      to: "Art. 11(1)"
+      type: internal
+      direction: forward
+  hop_count: 3
+  answer: |
+    The operator is not obliged to identify everyone its cameras record, since the
+    purpose of the surveillance does not require identification, nor to acquire
+    additional information for the sole purpose of answering the request; but it
+    should not refuse additional information the person provides. Since the person
+    has indicated a particular day and time, it is likely that the operator will be
+    able to provide the data. It may refuse to act only if it demonstrates that it is
+    not in a position to identify the person, for instance where it cannot be certain
+    that the person making the request is in fact the data subject.
+  excluded_units:
+    - unit: "Arts. 15 to 22"
+      reason: "cited by Art. 12(2) as the rights whose exercise must be facilitated; which one is at stake is settled by the facts, not by the citation"
+    - unit: "Arts. 15 to 20"
+      reason: "cited by Art. 11(2) as the rights that cease to apply; same reason"
+    - unit: "Art. 12(6)"
+      reason: "covers additional information requested to confirm identity; here the additional information serves to locate the data subject in the footage, which the source treats as a distinct question"
+  notes: |
+    The source applies Art. 11(1) to the facts of the example: the controller is not
+    obliged to identify all persons recorded, since the purpose does not require it.
+    Of the two examples of impossibility the source gives, the facts
+    rule out a request covering a long period of recordings but leave open whether
+    the controller can be certain of the requester's identity.
+
+
+- id: Q010
+  question: |
+    A bank is setting up an online loan application in which scoring software,
+    running on the information in the application form, decides whether to accept
+    or reject each application without anyone at the bank reviewing the result.
+    What must the bank tell applicants when they apply, and when they apply, and why?
+  source: "Article 29 Working Party, Guidelines on Automated individual decision-making and Profiling (WP251 rev.01), adopted 3 October 2017, revised 6 February 2018, endorsed by the EDPB on 25 May 2018. Page 21 for automatic refusal of an online credit application as a decision with a similarly significant effect; page 25 for what must be provided; example on credit scoring at pages 25-26"
+  gold_units:
+    - "Art. 13(2)(f)"
+    - "Art. 22(1)"
+  dependency_chain:
+    - from: "Art. 13(2)(f)"
+      to: "Art. 22(1)"
+      type: explicit
+      direction: forward
+  hop_count: 2
+  answer: |
+    The automatic refusal of an online credit application is a decision based solely
+    on automated processing with a similarly significant effect on the applicant.
+    Because the bank takes such decisions, it must tell applicants that it engages in
+    this type of activity, provide meaningful information about the logic involved,
+    and explain the significance and envisaged consequences of the processing. The
+    information on the logic need not be a complex explanation of the algorithms used
+    or disclosure of the full algorithm, but should be sufficiently comprehensive for
+    the applicant to understand the reasons for the decision, for instance the main
+    characteristics considered in reaching it, the source of that information and its
+    relevance.
+  excluded_units:
+    - unit: "Art. 22(4)"
+      reason: "the second target of the same citation, by elliptical continuation; no special categories of data are involved"
+    - unit: "Art. 22(3)"
+      reason: "the contact point for reconsideration belongs to the illustrative example; the provision presupposes a decision based on Art. 22(2)(a) or (c), which the facts do not establish"
+    - unit: "Art. 14(2)(f) and Art. 14(2)(g)"
+      reason: "apply where the data are not obtained from the data subject; here the score runs on the application form"
+  notes: |
+    The example at pages 25-26 does not itself state that the decision is solely
+    automated; it sits in the section that presupposes a decision under Art. 22(1),
+    and page 21 gives automatic refusal of an online credit application as a typical
+    case.
+
+
+- id: Q011
+  question: |
+    A person asks a postal company to whom it has passed on their personal data. The
+    company plans to answer by describing the kinds of businesses it deals with, mail
+    order advertisers, IT firms, mailing list providers, charities and political
+    parties, without naming any of them. Is that answer enough, and is there any
+    circumstance in which the company could confine itself to the kinds of business?
+  source: "Judgment of the Court (First Chamber) of 12 January 2023, RW v Österreichische Post AG, C-154/21, ECLI:EU:C:2023:3. Paragraphs 17-20 for the facts; paragraphs 47-51 and the operative part for the holding and its limits; paragraphs 40-41 for Art. 19, relied on as confirmation of an interpretation already reached"
+  gold_units:
+    - "Art. 15(1)(c)"
+    - "Art. 12(5)"
+  dependency_chain:
+    - from: "Art. 15"
+      to: "Art. 12(5)"
+      type: explicit
+      direction: reverse
+      reaches:
+        - "Art. 15(1)(c)"
+  hop_count: 2
+  answer: |
+    No. The company must provide the actual identity of the recipients to whom the
+    data have been disclosed. It may indicate only the categories of recipient where
+    it is impossible to identify those recipients, or where it demonstrates that the
+    request is manifestly unfounded or excessive.
+  excluded_units:
+    - unit: "Art. 19"
+      reason: "the Court invokes its second sentence at paragraphs 40-41 only to confirm an interpretation already grounded on Art. 15(1)(c), and places it within the duty to notify recipients of rectification, erasure or restriction; the holding does not rest on it"
+    - unit: "Art. 5(1)(a) and Art. 5(2)"
+      reason: "relied on at paragraphs 34-35 and 49 as the principles behind Art. 15(1)(c) and Art. 12(5); the answer does not depend on them"
+    - unit: "Art. 13, Art. 14, Arts. 16 to 22 and Art. 34"
+      reason: "cited by Art. 12(5) alongside Art. 15; the facts concern a request for access, so Art. 15 is the member in issue"
+  notes: |
+    Art. 12(5) is relied on at paragraph 49 (point (b), with Art. 5(2)) and applied to
+    the facts at paragraph 50; the operative part cites it at paragraph level.
+    The limit where recipients cannot be identified rests on the Court's reasoning on
+    proportionality (paragraphs 47-48), not on any provision.
+
+
+- id: Q012
+  question: |
+    Someone signs up to an online email service and is given the full set of
+    information about how her data will be handled. Six months later she switches on
+    the messaging feature that comes with it, and gives her mobile number to do so.
+    Nothing she was told when she joined has changed in the meantime. Does the
+    provider have to tell her anything at all about this new processing, and if so what?
+  source: "Article 29 Working Party, Guidelines on transparency under Regulation 2016/679 (WP260 rev.01), adopted 29 November 2017, revised 11 April 2018, endorsed by the EDPB on 25 May 2018. Paragraph 56 (page 27) and the example that follows it (pages 27-28)"
+  gold_units:
+    - "Art. 13(4)"
+    - "Art. 13(1)(c)"
+    - "Art. 13(1)(e)"
+    - "Art. 13(2)(a)"
+  dependency_chain:
+    - from: "Art. 13(4)"
+      to: "Art. 13(1)"
+      type: internal
+      direction: forward
+      reaches:
+        - "Art. 13(1)(c)"
+        - "Art. 13(1)(e)"
+    - from: "Art. 13(4)"
+      to: "Art. 13(2)"
+      type: internal
+      direction: forward
+      reaches:
+        - "Art. 13(2)(a)"
+  hop_count: 4
+  answer: |
+    Yes. The exception applies only where and insofar as she already has the
+    information, so the provider must supplement what she has so that she holds a
+    complete set: it must give her the information on the processing of her telephone
+    number, such as the purposes and legal basis for the processing, the recipients
+    and the retention period. It need not repeat information she already has and
+    which has not changed, such as the identity and contact details of the controller
+    and the data protection officer, her rights and the right to complain. The provider 
+    must be able to demonstrate and document what information she already has, how
+    and when she received it, and that it has not changed.
+  excluded_units:
+    - unit: "Art. 13(1)(a), Art. 13(1)(b), Art. 13(2)(b), Art. 13(2)(d)"
+      reason: "the items the source treats as already held and unchanged; reached by the same citation but not owed again"
+    - unit: "Art. 13(3)"
+      reason: "the third paragraph the exception covers; the facts involve new data, not a new purpose for data already held"
+  notes: |
+    The example lists the items provided with "e.g.": the gold units are the items
+    the source names, and the answer presents them as examples. The chain is forward
+    only because the question puts the exception in doubt; a reader starting from
+    the duty in Art. 13(1) would meet Art. 13(4) by reading on, not by a citation.
+
+
+- id: Q013
+  question: |
+    Historical researchers tracing family lines through surnames indirectly obtain a
+    dataset on 20,000 people. The data were collected 50 years ago, have not been
+    updated since and contain no contact details. Must the researchers inform each of
+    these people about the processing, and if not, what must they do instead?
+  source: "Article 29 Working Party, Guidelines on transparency under Regulation 2016/679 (WP260 rev.01), adopted 29 November 2017, revised 11 April 2018, endorsed by the EDPB on 25 May 2018. Example after paragraph 63 (pages 30-31) for the facts and the finding; paragraph 61 (page 30) for the conditions of Art. 89(1); paragraph 64 (page 31) for the measures required instead"
+  gold_units:
+    - "Art. 14(5)(b)"
+    - "Art. 89(1)"
+  dependency_chain:
+    - from: "Art. 14(5)(b)"
+      to: "Art. 89(1)"
+      type: explicit
+      direction: forward
+  hop_count: 2
+  answer: |
+    No. Given the size of the dataset and, above all, the age of the data, tracing
+    the people individually to inform them would involve a disproportionate effort.
+    Where the purpose is research, the conditions and safeguards laid down for
+    research processing must still be complied with. The researchers should weigh the
+    effort involved against the impact on the people of not being informed, and
+    document that assessment. They must take appropriate measures to protect the
+    people's rights, freedoms and legitimate interests, and must always make the
+    information publicly available, for instance on a website; other measures may
+    include a data protection impact assessment, pseudonymisation, minimising the
+    data and the storage period, and security measures.
+  excluded_units:
+    - unit: "Art. 14(1), Art. 14(2), Art. 14(4)"
+      reason: "the obligations the exception lifts; Art. 14(5)(b) states in words that it lifts them, and the answer does not depend on their content"
+    - unit: "Art. 11(1)"
+      reason: "named at paragraph 64 as possibly relevant where the data are pseudonymised; the facts do not involve pseudonymised data"
+  notes: |
+    The example names Art. 14(5)(b) through "Article 14 information" and the
+    disproportionate effort; the conditions of Art. 89(1) are stated at paragraph 61
+    for research purposes generally, and the example is a case of historical research.
+    The answer keeps the source's modal verbs: the balancing exercise "should" be
+    carried out and documented, publication of the information "must" always be done,
+    other measures "may" be taken.
+
+
+- id: Q014
+  question: |
+    A military command has been in dispute with one of its officers for years. He
+    has complained to the data protection authority about another matter, and the
+    authority is also examining whether his many complaints are excessive. In
+    preparing its reply, the command wants to enclose a letter he wrote months
+    earlier, in which he said his health had suffered. May the command enclose the
+    letter, and on what basis?
+  source: "Bundesverwaltungsgericht (Austria), judgment of 30 June 2026, W292 2292202-1/5E, German original. Points 1.3-1.4 for the facts; point 3.2.5 (pages 16-17) and the paragraphs following point 3.1.3.4 (pages 17-18) for the holding"
+  gold_units:
+    - "Art. 9(2)(f)"
+    - "Art. 6(1)(f)"
+  dependency_chain:
+    - from: "Art. 9(2)(f)"
+      to: "Art. 6(1)(f)"
+      type: implicit
+      direction: none
+  hop_count: 2
+  answer: |
+    Yes. The exception for the establishment, exercise or defence of legal claims,
+    which are understood broadly, can cover the use of health data as evidence in
+    proceedings where this is suitable and necessary; necessity is lacking only
+    where sensitive data unconnected with the dispute are disclosed arbitrarily and
+    deliberately. Viewed in advance, the letter is at least conceivably suitable to
+    support the command's position, since the proceedings also concern whether his
+    complaints are excessive. He produced and disclosed the information himself,
+    which reduces the protection it deserves, so the command's interest in
+    defending its legal position clearly outweighs his interest in secrecy.
+    Enclosing the letter is therefore lawful under the legitimate-interest basis in
+    conjunction with the exception for legal claims.
+  excluded_units:
+    - unit: "Art. 9(1)"
+      reason: "the court confirms at point 3.2.3 that the passage is health data, agreeing with the authority on a point not really in dispute; the facts of the question take it as given"
+    - unit: "Art. 4(15)"
+      reason: "the definition of health data, used at point 3.2.3; the answer does not turn on the definition"
+    - unit: "Art. 5(1)"
+      reason: "named in the operative part and at page 18 among the principles not infringed; the court applies no specific principle"
+    - unit: "Art. 9(2)(g) and Art. 6(1)(e)"
+      reason: "at pages 18-19 the court decides a second transfer, to the ministry's data protection office, on that pair; the question covers only the transfer to the authority"
+  notes: |
+    The implicit link is stated by the source: the court calls Art. 9(2)(f) a special
+    case ("Sonderfall") of the legitimate-interest basis in Art. 6(1)(f) (point 3.2.5)
+    and concludes on both "i.V.m." after a balancing of interests (page 18). The first
+    sentence of point 3.2.5 reads "Art. 9 Abs. 1 lit. f", which does not exist; the
+    context shows Art. 9(2)(f) is meant. The numbering of the judgment jumps from
+    3.2.5 to 3.1.3.4; the holding is cited by page. The source assesses a transfer
+    already made; the question is put from the controller's side before it acts, which
+    matches the court's ex ante assessment of relevance. The answer is a translation
+    close to the German wording, not a quotation.
+
+
+- id: Q015
+  question: |
+    A shopping mall films everyone who comes through its entrance and keeps the
+    recordings. One visitor asks for a copy of the footage in which she appears, and
+    says within about an hour when she passed the entrance. Other visitors who can be
+    identified appear in the same footage. What must the mall give her?
+  source: "EDPB Guidelines 3/2019 on processing of personal data through video devices, Version 2.1 of 26 February 2020, adopted 29 January 2020. Example at paragraph 97 (page 23) for the facts and the finding; paragraphs 93-94 (page 22) for Art. 15(4) and Art. 15(3)"
+  gold_units:
+    - "Art. 15(3)"
+    - "Art. 15(4)"
+  dependency_chain:
+    - from: "Art. 15(3)"
+      to: "Art. 15(4)"
+      type: internal
+      direction: reverse
+  hop_count: 2
+  answer: |
+    The mall should give her a copy of the footage in which she appears. Because other
+    people who can be identified appear in the same footage, and handing it over as it
+    is could adversely affect their rights and freedoms, that part of the material
+    should be anonymised, for example by blurring the copy or parts of it, before the
+    copy is given to her. The protection of the rights of others must not be used as
+    an excuse to refuse her access.
+  excluded_units:
+    - unit: "Art. 11(2)"
+      reason: "the second limitation the source lists (paragraphs 95-96); the visitor states within about an hour when she passed, which is what the source requires for the controller to find her, so identification is not in issue"
+    - unit: "Art. 12(5)"
+      reason: "the third limitation (paragraph 98); nothing in the facts suggests the request is excessive or manifestly unfounded"
+    - unit: "Art. 12(3)"
+      reason: "paragraph 94 relieves the controller of technical measures where it can otherwise respond within the time limit of Art. 12(3); the finding of the example does not rely on it, and the question does not ask about the deadline"
+  notes: |
+    The example sits under the limitation of Art. 11(2) and treats identification and
+    the rights of others together; the question gives the time of passage, so that
+    only the second is in issue. The facts state that the recordings are kept, which
+    settles the source's condition "if the controller still processes the material".
+    In the PDF the paragraph number 97 is printed after the example. The answer keeps
+    the source's "should".
+
+
+- id: Q016
+  question: |
+    A hotel wants to install cameras at its entrance that recognise the faces of its
+    VIP guests and alert the manager as soon as one of them arrives. The VIPs have
+    signed up for the service and agreed to have their faces registered for it. To
+    spot them, the cameras scan the face of every guest who walks in and check it
+    against the list. Does the hotel need anything more than the VIPs' sign-up before
+    switching the system on?
+  source: "EDPB Guidelines 3/2019 on processing of personal data through video devices, Version 2.1 of 26 February 2020, adopted 29 January 2020. Example 6 after paragraph 84 (page 20) for the facts and the finding; paragraph 84 (page 20) for the rule it applies; paragraphs 74-76 (page 18) for when biometric data fall under Art. 9"
+  gold_units:
+    - "Art. 9(1)"
+    - "Art. 9(2)(a)"
+  dependency_chain:
+    - from: "Art. 9(1)"
+      to: "Art. 9(2)(a)"
+      type: internal
+      direction: reverse
+  hop_count: 2
+  answer: |
+    Yes. The system captures the faces of everyone who passes in front of the cameras
+    and creates biometric templates of them to compare with the database. Since its
+    purpose is to uniquely identify natural persons, this is processing of biometric
+    data for the purpose of uniquely identifying a person, and an exception is needed
+    for everyone captured by the cameras, not only for the VIPs. The system would be
+    unlawful unless all the other guests monitored have also given their explicit
+    consent.
+  excluded_units:
+    - unit: "Art. 4(14)"
+      reason: "the definition of biometric data, used at paragraphs 74-76 to set out the general criteria; the finding on the hotel turns on the purpose of unique identification, which is the wording of Art. 9(1)"
+    - unit: "Art. 6"
+      reason: "paragraph 68 states that an Art. 9 exception and an Art. 6 legal basis are both needed, but as a general rule not applied to the example, and at article level"
+    - unit: "Art. 7"
+      reason: "paragraph 86 refers to the conditions for consent at article level, in general and not in relation to the example"
+  notes: |
+    The source names Art. 9 at article level when it says that processing "falls
+    under Article 9", but at paragraph 75 it quotes the wording of Art. 9(1), "for
+    the purpose of uniquely identifying a natural person", which fixes the level.
+    The link runs against the citation: Art. 9(2)(a) refers to "the prohibition
+    referred to in paragraph 1", while the reasoning starts from the prohibition.
+
+
+- id: Q017
+  question: |
+    A business advertises an open position and receives tens of thousands of
+    applications. It wants software to sift out the irrelevant applications
+    automatically, with no one looking at them, and draw up a short list of
+    candidates for its recruiters. May it do so, and on what condition?
+  source: "Article 29 Working Party, Guidelines on Automated individual decision-making and Profiling (WP251 rev.01), adopted 3 October 2017, revised 6 February 2018, endorsed by the EDPB on 25 May 2018. Example in section IV.C.1 (page 23) for the facts and the finding; pages 22-23 for the prohibition and the necessity test; page 21 for e-recruiting without human intervention as a decision with a similarly significant effect"
+  gold_units:
+    - "Art. 22(1)"
+    - "Art. 22(2)(a)"
+  dependency_chain:
+    - from: "Art. 22(1)"
+      to: "Art. 22(2)"
+      type: internal
+      direction: reverse
+      reaches:
+        - "Art. 22(2)(a)"
+  hop_count: 2
+  answer: |
+    Rejecting applications by fully automated means, without any human involvement,
+    is a decision based solely on automated processing with a similarly significant
+    effect, which is prohibited unless an exception applies. Here automated sifting
+    may be necessary for entering into a contract: given the exceptionally high volume
+    of applications, it may not be practically possible to identify fitting candidates
+    without first sifting out irrelevant applications by fully automated means. The
+    business must be able to show that the processing is necessary, taking into
+    account whether a less privacy-intrusive method could be adopted; if other
+    effective and less intrusive means to achieve the same goal exist, it is not
+    necessary.
+  excluded_units:
+    - unit: "Art. 22(3)"
+      reason: "the safeguards that apply to decisions based on Art. 22(2)(a); the source does not connect them to the example"
+    - unit: "Art. 22(2)(b) and Art. 22(2)(c)"
+      reason: "the other exceptions, set out alongside (a); the example rests on the necessity for entering into a contract"
+    - unit: "Art. 22(4)"
+      reason: "concerns special categories of data, which the facts do not involve"
+  notes: |
+    The example does not name the provisions; it sits in the section on the exception
+    for the performance of or entering into a contract (section IV.C.1), whose text
+    names Art. 22(1) and point (a) of Art. 22(2). The source's finding is permissive
+    ("may be necessary"); the answer keeps it as a condition to be shown, not as a
+    settled outcome. The citation of paragraph 1 is made by the opening words of
+    Art. 22(2); point (a) is reached through them.
+    Art. 22(1) is worded as a right not to be subject to such a decision; the answer
+    follows the source in reading it as a general prohibition (page 22).
+
+
+- id: Q018
+  question: |
+    A public authority outside the Union orders a company established in the Union to
+    hand over customer data. The order rests on an agreement between that country
+    and the Union which allows that country's authorities to require companies in the
+    Union to hand over data directly. The agreement, however, says nothing about how
+    the data will be protected once they leave the Union. Can the company comply, and
+    on what condition?
+  source: "EDPB Guidelines 02/2024 on Article 48 GDPR, Version 2.1 of 20 June 2025, adopted 4 June 2025. Paragraph 36, second indent (page 12), and Annex, step 4 (page 13), for the holding; paragraph 33 (page 11) for why Art. 48 is not itself a ground for transfer; paragraph 37 (page 12) for the derogations"
+  gold_units:
+    - "Art. 48"
+    - "Art. 46(2)(a)"
+  dependency_chain:
+    - from: "Art. 48"
+      to: "Chapter V"
+      type: explicit
+      direction: forward
+      reaches:
+        - "Art. 46(2)(a)"
+  hop_count: 2
+  answer: |
+    Only if it identifies another ground for the transfer. The rule on foreign
+    judgments and decisions is not itself a ground for transfer; it applies without
+    prejudice to the other grounds for transfer in the chapter on transfers. The agreement may give the company a legal
+    basis for the processing, but since it does not contain the appropriate
+    safeguards required of a legally binding and enforceable instrument between
+    public authorities, it cannot serve as the ground for transfer.
+  excluded_units:
+    - unit: "Art. 44"
+      reason: "paragraphs 16 and 31 read Art. 48 in conjunction with it as the general principle, but it states the two-step test rather than answering the question"
+    - unit: "Art. 6(1)(c) and Art. 6(3)"
+      reason: "paragraph 21 identifies them as the legal basis where an applicable agreement exists; the facts establish that the agreement provides for direct requests, and the question asks about the ground for transfer"
+    - unit: "Art. 45 and Art. 49"
+      reason: "the other grounds for transfer the source mentions (paragraphs 32 and 37); the facts do not settle which, if any, applies"
+  notes: |
+    Art. 48 cites "other grounds for transfer pursuant to this Chapter", a reference
+    to Chapter V without its number. The citation is literal; its expansion into the
+    articles of the chapter follows from the structure of the Regulation. The facts
+    state that the agreement provides for direct requests to companies, which is
+    what the source calls an applicable agreement (footnote to step 2 of the Annex);
+    under an agreement providing only for cooperation between authorities, the
+    source would have the company refer the request to the national authority
+    (paragraph 22).
+
+
+- id: Q019
+  question: |
+    A chain of phone shops buys lists of contact details from data brokers and calls
+    the people on them to advertise its products. During the call the company tells
+    them only that the conversation is being recorded and that they can register on
+    the national opt-out list for sales calls. Is that enough, and if not, what else
+    must the company tell them?
+  source: "CNIL, Restricted Committee, Deliberation SAN-2024-004 of 4 April 2024, EDPBI:FR:OSS:D:2024:1257, French original. Paragraphs 2 and 93 for the facts; paragraphs 91-92 and 95-99 for the holding"
+  gold_units:
+    - "Art. 14(1)"
+    - "Art. 14(2)"
+  dependency_chain:
+    - from: "Art. 14(1)"
+      to: "Art. 14(2)"
+      type: internal
+      direction: reverse
+  hop_count: 2
+  answer: |
+    No. Since the contact details were obtained from data brokers and not from the
+    people themselves, the company must give them the information required where
+    data are not obtained from the data subject: among other things the purposes of
+    the processing and its legal basis, and, in addition, the information needed to
+    ensure fair and transparent processing, such as their rights, the retention
+    period, the source of the data and the right to lodge a complaint with a
+    supervisory authority.
+  excluded_units:
+    - unit: "Art. 12(1)"
+      reason: "would reach Art. 14 from outside, but the decision does not rest the transparency finding on it"
+    - unit: "Art. 6(1)(f) and Art. 6(1)(a)"
+      reason: "section D finds the processing unlawful for want of a legal basis, which is a separate breach from the failure to inform"
+  notes: |
+    The gold units sit at paragraph level because the source applies the two
+    paragraphs as a whole: it finds that all the information other than the recording
+    and the opt-out list was missing (paragraph 93) and lists the items with
+    "notamment". At paragraph 92 the authority quotes the referring words of Art.
+    14(2) itself. The EDPBI identifier is not stated in the text of the deliberation; it is the
+    identifier of the EDPB register entry under which the English version is
+    published.
+
+
+- id: Q020
+  question: |
+    An online shop uses its customers' details to process and deliver their orders
+    and, with their consent, also to send them marketing emails. One customer
+    withdraws her consent to the marketing emails and asks the shop to delete all
+    the data it holds on her. What must the shop do?
+  source: "EDPB Guidelines 05/2020 on consent under Regulation 2016/679, Version 1.1, adopted 4 May 2020. Paragraphs 117-118 (page 24) and 119 (page 25), with footnote 55, for the holding; paragraphs 113 and 116 (pages 23-24) for Art. 7(3)"
+  gold_units:
+    - "Art. 7(3)"
+    - "Art. 17(1)(b)"
+    - "Art. 6(1)(b)"
+  dependency_chain:
+    - from: "Art. 7(3)"
+      to: "Art. 17(1)(b)"
+      type: implicit
+      direction: none
+    - from: "Art. 17(1)(b)"
+      to: "Art. 6(1)(b)"
+      type: implicit
+      direction: none
+  hop_count: 3
+  answer: |
+    The shop must stop sending her marketing emails; the processing it carried out on
+    the basis of her consent before the withdrawal remains lawful. The data processed
+    for marketing on the basis of her consent must be deleted, unless another lawful
+    basis justifies keeping them. The withdrawal does not oblige the shop to erase the
+    data it processes to perform its contract with her, such as processing and
+    delivering her orders; as for her request to erase those data too, the shop must
+    assess whether their continued processing is appropriate.
+  excluded_units:
+    - unit: "Art. 6(1)(a)"
+      reason: "cited by Art. 17(1)(b), which already states consent in words; the answer does not depend on it"
+    - unit: "Art. 9(2)(a)"
+      reason: "the other target of the citation in Art. 17(1)(b); no special categories of data are involved"
+    - unit: "Art. 17(3)"
+      reason: "cited in footnote 55 alongside Art. 17(1)(b), but not applied"
+    - unit: "Art. 13 and Art. 14"
+      reason: "paragraph 120 requires a change of lawful basis to be notified under them; the facts do not say the shop wishes to continue the processing on another basis"
+  notes: |
+    The source describes no concrete case; the scenario follows paragraph 118,
+    "customer data may be based on contract and consent". Both links are stated by
+    the source: footnote 55 attaches Art. 17(1)(b) to the deletion that follows a
+    withdrawal, and paragraph 119 names Art. 6(1)(b) as another lawful basis. The
+    second link is the dependency that Art. 17(1)(b) expresses as "no other legal
+    ground for the processing", without a citation.
+
+
+- id: Q021
+  question: |
+    A web hosting company runs the websites of several client businesses. It finds a
+    flaw in its code that lets any user of those websites see the account details of
+    other users. What must the hosting company do, and from when must each client
+    business act on the breach?
+  source: "EDPB Guidelines 9/2022 on personal data breach notification under GDPR, Version 2.0, adopted 28 March 2023. Annex B, example vii (pages 32-33), for the facts and the finding; paragraphs 44-47 (pages 13-14) for the processor's duty and the controller's awareness"
+  gold_units:
+    - "Art. 33(2)"
+    - "Art. 33(1)"
+  dependency_chain:
+    - from: "Art. 33(2)"
+      to: "Art. 33(1)"
+      type: implicit
+      direction: none
+  hop_count: 2
+  answer: |
+    As processor, the hosting company must notify each affected client without undue
+    delay. It does not need first to assess the likelihood of risk, only to establish
+    whether a breach has occurred. Each client is in principle aware of the breach once
+    the hosting company has informed it; from then it must assess the breach and, if it
+    has suffered a notifiable breach, notify the supervisory authority without undue delay
+    and, where feasible, within 72 hours. If there is no evidence that the flaw has been
+    exploited on a client's website, a notifiable breach may not have occurred for that client.
+  excluded_units:
+    - unit: "Art. 28(3)(f)"
+      reason: "paragraph 43 names it as the contractual basis of the processor's assistance; the answer rests on the processor's direct duty"
+    - unit: "Art. 34(1)"
+      reason: "paragraph 44 names it among the controller's decisions, and the example finds that individuals need not be told absent a likely high risk; the question does not ask about them"
+    - unit: "Art. 33(4)"
+      reason: "provides for information in phases in the controller's notification to the supervisory authority; the source's advice on phased information from the processor is a recommendation (paragraph 45)"
+    - unit: "Art. 33(5) and Art. 32"
+      reason: "the example's notes mention recording and security non-compliance for the case where the flaw has not been exploited; the answer states the condition without depending on their content"
+  notes: |
+    The implicit link is stated by the source: the processor's notice under
+    Art. 33(2) is what makes the controller "aware" for the purposes of Art. 33(1)
+    (paragraph 44, and example vii). Neither paragraph cites the other. The facts
+    leave open whether the flaw has been exploited; the answer keeps the source's
+    condition.
+
+
+- id: Q022
+  question: |
+    A streaming service keeps an identifier derived from customers' payment cards to
+    stop people taking repeated free trials. A customer emails asking the service to
+    stop using his card details and to delete them. The service intends to refuse
+    and to reply that it does not store card details, only a reference showing that
+    the card has already been used, which it cannot delete. What must its reply
+    contain?
+  source: "Swedish Authority for Privacy Protection (IMY), final decision of 24 March 2021, DI-2020-10541, IMI no. 75661, Spotify AB, unofficial English translation. Pages 1-3 for the facts; pages 4-5, 'Has the company handled the complainant's requests in a formally correct manner under the GDPR?', for the holding"
+  gold_units:
+    - "Art. 21(1)"
+    - "Art. 12(4)"
+  dependency_chain:
+    - from: "Art. 21(1)"
+      to: "Art. 12(4)"
+      type: implicit
+      direction: none
+  hop_count: 2
+  answer: |
+    The customer's email must be treated as an objection to the processing, which
+    calls for an individual decision under the Regulation. Since the service does
+    not take the action requested, its reply must give the reasons: it must state
+    clearly what personal data it processes, that the processing rests on a legitimate
+    interest and what that interest is. It must also inform him of the possibility of
+    lodging a complaint with a supervisory authority and of seeking a judicial remedy,
+    without delay and at the latest within one month of receiving the request. Referring him
+    to the privacy policy is not enough, because the matter concerns an individual
+    decision.
+  excluded_units:
+    - unit: "Art. 17(1)(c) and Art. 6(1)(f)"
+      reason: "decide the substance of the objection, on the first issue of the decision; the question asks what the reply must contain"
+    - unit: "Art. 12(1) and Art. 12(3)"
+      reason: "set out by the authority with Art. 12(4); the finding rests on Art. 12(4), which itself contains the one-month limit"
+  notes: |
+    The implicit link is stated by the source: the request "must also be perceived as
+    an objection pursuant to Article 21", which entailed an individualised decision
+    and so the duty under Art. 12(4) (page 5). Same decision and facts as Q001, which
+    concerns the substance of the objection; the gold units differ except Art. 21(1).
+    The company's reply at issue was sent on 8 June 2018, to the complainant's
+    request of 24 May 2018; the question is put before the reply is sent.
+
+
+- id: Q023
+  question: |
+    A car dealer records its customer service calls. A customer who bought a
+    car from the dealer asks for a copy of the recordings of his calls. The
+    dealer is reluctant to provide copies because the voices of its employees
+    are on the recordings, and is considering offering instead to let the
+    customer listen to them at its premises. Can the dealer respond to the
+    request in this way?
+  source: "EDPB SPE, OSS Case Digest on the right of access (H. M. Motzfeldt, November 2024), section 3.5.2, page 14, on decision OSS 2021:254. The lead supervisory authority held that Art. 15(4) did not apply and, reading Art. 12(1) in conjunction with Art. 15(3), that the data subject was entitled to a copy and the offer to listen was insufficient"
+  gold_units:
+    - "Art. 15(3)"
+    - "Art. 15(4)"
+    - "Art. 12(1)"
+  dependency_chain:
+    - from: "Art. 15(3)"
+      to: "Art. 15(4)"
+      type: internal
+      direction: reverse
+    - from: "Art. 15"
+      to: "Art. 12(1)"
+      type: explicit
+      direction: reverse
+      reaches:
+        - "Art. 15(3)"
+  hop_count: 3
+  answer: |
+    No. The limitation protecting the rights and freedoms of others does not
+    apply, since the recording of a person doing a job for the controller
+    cannot be considered to adversely affect the rights and freedoms of the
+    employee. The customer has the right to a copy of the recordings, and the
+    offer to listen to them at the dealer's premises is insufficient.
+  excluded_units:
+    - unit: "Art. 13, Art. 14, Arts. 16 to 22 and Art. 34"
+      reason: "cited by Art. 12(1) alongside Art. 15; the facts concern a request for access, so Art. 15 is the member in issue"
+  notes: |
+    The source is the digest's summary; the original decision could not be
+    retrieved from the EDPB register. The digest does not state why Art. 12(1)
+    is read with Art. 15(3); its relevance lies in the rule that information
+    may be provided orally only when requested by the data subject. The authority
+    also relied on Art. 8(2) of the Charter, which is not part of the Regulation.
+    EDPB Guidelines 01/2022, Example 35, reaches the same result on similar facts
+    and is not used as a source.
+
+
+- id: Q024
+  question: |
+    An online shop sends advertising emails to people on its mailing list. One of them
+    replies that she does not want to receive any more advertising, without asking for
+    her data to be deleted. Does the shop have to delete her data, and how quickly?
+  source: "EDPB SPE thematic OSS case digest, Right to object and right to erasure (A. Mantelero, updated 26 May 2026). Section III.1, footnote 12, page 8, quoting decision EDPBI:DEBE:OSS:D:2018:9, for the holding; section IV.2, pages 14-15, on decision EDPBI:DEBE:OSS:D:2021:229, for erasure without a specific request"
+  gold_units:
+    - "Art. 21(2)"
+    - "Art. 17(1)(c)"
+  dependency_chain:
+    - from: "Art. 21(2)"
+      to: "Art. 17(1)(c)"
+      type: explicit
+      direction: reverse
+  hop_count: 2
+  answer: |
+    Yes. Her reply is to be understood as an objection to processing for direct
+    marketing, and such an objection leads to an obligation to delete the data. The
+    obligation arises regardless of whether she asked for erasure. The Regulation
+    requires erasure without undue delay; the authority holds that the deletion is
+    to take place immediately.
+  excluded_units:
+    - unit: "Art. 21(1)"
+      reason: "first limb of Art. 17(1)(c), subject to overriding legitimate grounds; the objection concerns direct marketing"
+    - unit: "Art. 21(3)"
+      reason: "governs further processing for marketing; the question asks only about deletion, and the source draws the deletion obligation from Art. 17(1)(c)"
+    - unit: "Art. 12(3)"
+      reason: "the source sets the timeframe as 'immediately' without relying on the time limits of Art. 12(3)"
+  notes: |
+    The answer combines two decisions reported by the same digest: the holding and the
+    timeframe from EDPBI:DEBE:OSS:D:2018:9, whose facts the digest reports only in a
+    footnote; the absence of any need for a specific request from EDPBI:DEBE:OSS:D:2021:229.
+    The digest also cites EDPB Opinion 39/2021, paragraph 22 (footnote 54), in support
+    of the second point; it is not used as a source.
+    The facts do not state the legal basis of the marketing. The source treats the
+    reply as an objection under Art. 21(2), which applies to processing for direct
+    marketing whatever its basis. Were the marketing based on consent, the reply could
+    also be read as a withdrawal leading to erasure under Art. 17(1)(b); the source
+    does not consider that route, and it is not gold.
+
+
+- id: Q025
+  question: |
+    An online deals platform lets people open an account with only a name, an email
+    address and a password. Its procedure for requests to delete personal data requires a
+    copy of a national identity card in every case, to prevent fraud and to avoid deleting
+    someone else's account. A user asks for his data to be deleted and refuses to send
+    the copy. Can the platform make the deletion conditional on receiving it?
+  source: "Data Protection Commission (Ireland), decision of 16 December 2020 on a complaint against Groupon International Limited. Paragraphs 2.1-2.5 for the facts; paragraphs 4.7, 6.4-6.6, 10.8, 10.10, 12.1 and 12.2 for the holding. Found through the EDPB SPE thematic OSS case digest, Right to object and right to erasure (A. Mantelero, updated 26 May 2026), section IV.2, pages 13-14 and footnotes 46-47"
+  gold_units:
+    - "Art. 12(6)"
+    - "Art. 5(1)(c)"
+  dependency_chain:
+    - from: "Art. 12(6)"
+      to: "Art. 5(1)(c)"
+      type: implicit
+      direction: none
+  hop_count: 2
+  answer: |
+    No. The platform may request additional information to confirm the user's identity
+    only where it has reasonable doubts concerning his identity, and a request made as a
+    result of its policy, not on foot of any specific doubt, does not meet that
+    condition. Requiring a copy of a national identity card where none was required to
+    open the account also infringes the principle of data minimisation, since a less
+    data-driven means of verification, such as confirmation of the email address, is
+    available.
+  excluded_units:
+    - unit: "Art. 12(2)"
+      reason: "the decision records the unjustified request as an infringement of Art. 12(2) (paragraphs 6.5 and 12.2), but the condition that settles the answer is stated in Art. 12(6); Art. 12(2) adds nothing the answer needs"
+    - unit: "Arts. 15 to 21"
+      reason: "cited by Art. 12(6) as the requests it covers; which one is at stake is settled by the facts, not by the citation"
+    - unit: "Art. 11"
+      reason: "Art. 12(6) applies 'without prejudice to Article 11'; the decision does not apply it"
+    - unit: "Art. 12(3), Art. 12(4)"
+      reason: "the decision finds no infringement of Art. 12(3) and treats the controller's communication as timely under Art. 12(4) (paragraphs 9.6-9.7); the question does not ask about time limits"
+    - unit: "Art. 32, Art. 25, Art. 24, Art. 5(1)(e), Art. 5(1)(f)"
+      reason: "raised by concerned authorities and held outside the scope of the complaint (paragraphs 9.15-9.26)"
+  notes: |
+    The link is implicit and made explicit by the decision: paragraphs 4.7 and 6.6 tie
+    the request for identification to the relevance and proportionality of the document
+    asked for, and paragraph 6.4 finds the infringement of Art. 5(1)(c). Paragraph 4.7
+    holds the copy of an identity card inappropriate even where reasonable doubts
+    existed, since the platform held nothing to compare it with; Art. 5(1)(c) therefore
+    carries content that Art. 12(6) does not.
+    The decision carries no EDPBI number; the match with EDPBI:IE:OSS:D:2020:166 rests on
+    paragraph 10.10, quoted verbatim in the digest's footnote 46.
+    Q026 is drawn from the same decision and the same facts.
+
+
+- id: Q026
+  question: |
+    An online deals platform lets people open an account with only a name, an email
+    address and a password, and processes their data to run the account. A user asks
+    for his data to be deleted because he no longer wants to use the service, but
+    refuses to send the copy of his national identity card that the platform requires
+    before acting on such requests. The platform plans to keep his account and data
+    until he sends it, on the ground that it still needs them to perform the contract.
+    Can it do so?
+  source: "Data Protection Commission (Ireland), decision of 16 December 2020 on a complaint against Groupon International Limited. Paragraphs 2.1-2.5 for the facts; paragraphs 9.9-9.14, 10.12, 10.14, 12.3 and 12.4 for the holding. Found through the EDPB SPE thematic OSS case digest, Right to object and right to erasure (A. Mantelero, updated 26 May 2026), section IV.2, pages 13-14 and footnote 47"
+  gold_units:
+    - "Art. 17(1)(a)"
+    - "Art. 5(1)(c)"
+    - "Art. 6(1)(b)"
+  dependency_chain:
+    - from: "Art. 17(1)(a)"
+      to: "Art. 5(1)(c)"
+      type: implicit
+      direction: none
+    - from: "Art. 17(1)(a)"
+      to: "Art. 6(1)(b)"
+      type: implicit
+      direction: none
+  hop_count: 3
+  answer: |
+    No. His request for erasure is valid: by asking for deletion he has signalled his
+    intention to discontinue the contract, for whose performance the data were processed.
+    The identity card requirement is inconsistent with the principle of data
+    minimisation, so the platform cannot rely on it as a basis for not complying with the
+    request. The request should be complied with when received, subject to verifying
+    that he owns the account. Once the processing is no longer necessary for the
+    performance of the contract, that basis ceases, and continuing to process his data
+    after receiving the request is processing without a lawful basis.
+  excluded_units:
+    - unit: "Art. 12(6), Art. 12(2)"
+      reason: "the decision grounds the invalidity of the requirement, for the findings on Art. 17(1)(a) and Art. 6(1), on Art. 5(1)(c) alone (paragraphs 9.11 and 9.14)"
+    - unit: "Art. 6(1)(a), Art. 6(1)(c) to Art. 6(1)(f)"
+      reason: "not examined by the decision; the platform relied on Art. 6(1)(b) alone (paragraph 9.13)"
+    - unit: "Art. 17(1)(b), Art. 7(3)"
+      reason: "rejected by the decision: the processing was not based on consent (paragraphs 9.19-9.20)"
+    - unit: "Art. 12(3)"
+      reason: "the decision finds no infringement (paragraphs 9.6-9.7)"
+  notes: |
+    Both links are implicit and made explicit by the decision: paragraph 9.11 holds that
+    the requirement, inconsistent with Art. 5(1)(c), could not justify the failure to
+    erase under Art. 17(1)(a); paragraph 9.14 holds that processing after a valid request
+    lacked a lawful basis, accepting the concerned authorities' reasoning that the basis
+    ceased when the necessity for the original purposes ceased.
+    The decision records the infringement as one of Art. 6(1) without naming the point
+    (paragraph 12.4). The gold unit is Art. 6(1)(b) because the decision identifies the
+    purpose as the performance of the contract (paragraph 9.9) and rejects the platform's
+    reliance on Art. 6(1)(b) (paragraphs 9.13-9.14).
+    Paragraph 9.9 states that the data 'may have been' no longer necessary; the finding
+    of infringement in paragraph 12.3 is unqualified. Q025 is drawn from the same decision
+    and the same facts.
+
+
+- id: Q027
+  question: |
+    A public ethics authority must, under national law, publish on its website, open to
+    anyone, the declarations of interests that heads of publicly funded bodies lodge
+    with it, so as to prevent conflicts of interest and corruption. The declarations
+    name the declarant's partner and relatives or acquaintances who may give rise to a
+    conflict of interests, and list transactions over EUR 3,000. The authority is about
+    to put them online. May it publish these data?
+  source: "Judgment of the Court (Grand Chamber) of 1 August 2022, OT v Vyriausioji tarnybinės etikos komisija, C-184/20, ECLI:EU:C:2022:601. Paragraphs 35-43 for the facts; paragraphs 68-75, 96-97, 100-105 and 112 and the first point of the operative part for the holding"
+  gold_units:
+    - "Art. 6(1)(c)"
+    - "Art. 6(3)"
+  dependency_chain:
+    - from: "Art. 6(1)(c)"
+      to: "Art. 6(3)"
+      type: internal
+      direction: reverse
+  hop_count: 2
+  answer: |
+    No, in so far as the publication concerns name-specific data on the declarant's
+    spouse, cohabitee or partner, or on close relatives or acquaintances liable to give
+    rise to a conflict of interests, or transactions of more than EUR 3,000. Publication
+    required by national law is processing necessary for compliance with a legal
+    obligation, but that law must meet an objective of public interest and be
+    proportionate to the legitimate aim pursued. Preventing conflicts of interest and
+    corruption is such an objective, but publishing those data online goes beyond what
+    is strictly necessary.
+  excluded_units:
+    - unit: "Art. 6(1)(e)"
+      reason: "the other point cited by Art. 6(3); the Court finds it unnecessary to determine whether the processing also falls under it (paragraph 71)"
+    - unit: "Art. 5(1)(c)"
+      reason: "invoked 'in any event' at paragraph 93, and at paragraph 115 as a proviso for the data that may be published; the operative part rests on Art. 6(1)(c) and Art. 6(3), and the data the question asks about fail the test of strict necessity (paragraphs 96-97)"
+    - unit: "Art. 9(1)"
+      reason: "answers the second question referred (paragraph 128); the Court does not go on to apply Art. 9(2), and the answer to this question does not depend on it"
+  notes: |
+    The data the question asks about are those the first point of the operative part
+    covers; the data the Court treats as publishable (paragraphs 114-115) are left out,
+    since their publication is subject to the data minimisation proviso.
+    The names of a partner may reveal sexual orientation, and the second point of the
+    operative part holds such publication to be processing of special categories;
+    the Court does not take a route through Art. 9 for this question, and it is not gold.
+    The Court answers under both Directive 95/46 and the Regulation, the dispute
+    straddling 25 May 2018 (paragraphs 55-59). The Charter provisions it relies on, Articles 7,
+    8 and 52(1), are not part of the Regulation.
+
+
+- id: Q028
+  question: |
+    A public road safety body keeps a register of the penalty points imposed on drivers
+    for traffic offences, which national law treats as administrative offences. To
+    improve road safety, the law requires the body to disclose a driver's points to
+    anyone who asks, without having to show any particular interest. The body has
+    received such a request. May it disclose the data?
+  source: "Judgment of the Court (Grand Chamber) of 22 June 2021, B v Latvijas Republikas Saeima, C-439/19, ECLI:EU:C:2021:504. Paragraphs 31-38 for the facts; paragraphs 74-94 and the first point of the operative part for the application of Art. 10; paragraphs 99-101, 106-115 and the second point of the operative part for the holding"
+  gold_units:
+    - "Art. 10"
+    - "Art. 6(1)(e)"
+  dependency_chain:
+    - from: "Art. 10"
+      to: "Art. 6(1)"
+      type: explicit
+      direction: forward
+      reaches:
+        - "Art. 6(1)(e)"
+  hop_count: 2
+  answer: |
+    No. Penalty points for road traffic offences are data relating to criminal offences,
+    whatever their classification in national law, so their processing is subject to
+    additional restrictions: once disclosed, the data are no longer processed under the
+    control of official authority, and the law authorising the disclosure must provide
+    appropriate safeguards for the rights and freedoms of the drivers. Improving road
+    safety is a task carried out in the public interest, but disclosure to anyone who
+    asks is not shown to be necessary for it.
+  excluded_units:
+    - unit: "Art. 5(1)(c)"
+      reason: "named in the frame of the assessment (paragraph 102) and, at paragraph level, in the operative part; the assessment of the facts is carried out under Art. 6(1)(e) and Art. 10 (paragraphs 106-118), and paragraph 104 holds that data minimisation imposes no prohibition of its own"
+    - unit: "Art. 5(1)(f)"
+      reason: "named by the referring court; the Court reframes the question around proportionality (paragraphs 97-98) and does not apply it"
+    - unit: "Art. 86, Art. 85"
+      reason: "rejected as justifications for the disclosure (paragraphs 119-121); the question does not state that the register is an official document"
+    - unit: "Art. 2(2)(a), Art. 2(2)(d)"
+      reason: "the Court finds that the disclosure falls within the material scope of the Regulation (paragraphs 61-72); the answer does not depend on their content"
+  notes: |
+    Art. 10 cites Art. 6(1) at paragraph level; the point is fixed by the Court, which
+    places the processing under Art. 6(1)(e) (paragraphs 99 and 108) and names that point
+    in the operative part.
+    The third point of the operative part extends the same holding, for the same reasons,
+    to disclosure to economic operators for re-use (paragraph 126); the question does
+    not cover it.
+    The requirement that applicants give the driver's national identification number
+    (paragraphs 117-118) is left out of the question: the Court holds that it does not
+    alter the conclusion. The Charter provisions the Court relies on, Articles 7, 8 and 52(1),
+    are not part of the Regulation.
+
+
+- id: Q029
+  question: |
+    A company with no establishment in the Union collects photographs of faces
+    published anywhere online, including of people in the Union. A customer who
+    uploads a photograph of a person receives every image of that person the
+    company holds, with the pages where each appears. Does the company have to
+    appoint someone in the Union to act on its behalf, and why?
+  source: "Hellenic Data Protection Authority, Decision 35/2022 of 13 July 2022 (ref. no. 1809), Clearview AI Inc., anonymised English version published by the authority. Pages 2-4 for the facts; points 1 and 11-12 (pages 5 and 11-12) for the monitoring of behaviour; points 6 and 14 (pages 7-8 and 13) and point 18(A) (page 15) for the holding"
+  gold_units:
+    - "Art. 3(2)(b)"
+    - "Art. 27(1)"
+  dependency_chain:
+    - from: "Art. 3(2)"
+      to: "Art. 27(1)"
+      type: explicit
+      direction: reverse
+      reaches:
+        - "Art. 3(2)(b)"
+  hop_count: 2
+  answer: |
+    Yes. The search result gathers the images of a person and the pages where
+    they appear, creating a profile from which the person's online behaviour can
+    be determined; this amounts to monitoring their behaviour on the internet. A
+    controller not established in the Union whose processing relates to
+    monitoring the behaviour of people in the Union falls within the scope of the
+    Regulation, and must therefore designate in writing a representative in the
+    Union.
+  excluded_units:
+    - unit: "Art. 27(2)"
+      reason: "the source names the exceptions only in stating the rule (point 6) and does not examine whether any applies"
+    - unit: "Art. 3(2)(a)"
+      reason: "the other limb of Art. 3(2); the source applies only point (b)"
+    - unit: "Art. 27(3), Art. 27(4)"
+      reason: "where the representative must be established and what it is mandated to do, set out at point 6 in stating the rule; the holding concerns only whether the obligation arises"
+    - unit: "Art. 4(4)"
+      reason: "the definition of profiling, relied on at points 3 and 12 to find monitoring; Art. 3(2)(b) does not refer to it, and the answer does not turn on the definition itself"
+    - unit: "Arts. 5(1)(a), 6, 9, 12, 14 and 15"
+      reason: "the other infringements found at point 18(B)-(D); the question covers only the representative"
+    - unit: "Art. 55(1), Art. 56(1)"
+      reason: "relied on at points 5 and 13 for the competence of each national authority, a separate issue"
+  notes: |
+    The source names Art. 27 at article level (points 14 and 18(A), operative part
+    A); point 6 restates the wording of paragraph 1, "designate in writing a
+    representative", which fixes the level.
+    The company contested the application of Art. 3(2), stating that it serves only
+    law enforcement authorities outside the Union and that its results are instant
+    projections without continuous observation (pages 2-3). The authority does not
+    answer these arguments separately; the question leaves them out.
+
+
+- id: Q030
+  question: |
+    An authority of a country outside the Union, investigating terrorism, asks a
+    company in the Union to send it personal data it holds. Union law does not
+    recognise that country as ensuring adequate protection, and no safeguards have
+    been put in place for the transfer. Combating terrorism is also an aim of Union
+    law and of the law of the company's Member State. Can the company send the data
+    on that basis, and under what condition?
+  source: "EDPB Guidelines 2/2018 on derogations of Article 49 under Regulation 2016/679, adopted 25 May 2018. Section 2.4, page 10, for the example and the finding; page 11 for reliance on the derogation by private entities"
+  gold_units:
+    - "Art. 49(1)(d)"
+    - "Art. 49(4)"
+  dependency_chain:
+    - from: "Art. 49(1)(d)"
+      to: "Art. 49(4)"
+      type: internal
+      direction: reverse
+  hop_count: 2
+  answer: |
+    No. The mere existence of Union or Member State legislation also aimed at
+    combating terrorism is not in itself sufficient: the public interest must be
+    recognised in Union law or in the law of the Member State to which the company
+    is subject. The transfer may take place only where it can also be deduced from
+    that law that such transfers are allowed for important public interest
+    purposes, including in the spirit of reciprocity for international
+    cooperation.
+  excluded_units:
+    - unit: "Art. 48"
+      reason: "discussed separately at page 5 and not relied on in the example; the question describes a request, not a judgment or decision requiring the transfer"
+    - unit: "Art. 45(3), Art. 46"
+      reason: "cited by the opening words of Art. 49(1) as the grounds whose absence the derogation presupposes; the facts state that neither is available. The encouragement at page 11 to use Art. 46 safeguards concerns transfers in the usual course of business, which the facts do not describe"
+    - unit: "Art. 44, Art. 6"
+      reason: "the two-step test at page 3, stated in general and not applied to the example"
+  notes: |
+    The example does not say who the exporter is; page 11 states that private
+    entities may also rely on the derogation, which the facts use.
+    The source speaks of a transfer "requested" by a third-country authority, and
+    in the example of an authority that "requires" it; the question says "asks",
+    so that no judgment or decision requiring the transfer (Art. 48) is in issue.
+    Page 11 adds, in general terms, that the derogation must meet a strict
+    necessity test and cannot support large-scale, systematic transfers; it is not
+    applied to the example and is not in the answer.
+    The source adds that an international agreement or convention recognising the
+    objective, to which the Union or the Member States are a party, can be an
+    indicator of such a public interest; it is a means of establishing the
+    condition, not a condition, and is not in the answer.
+
+
+- id: Q031
+  question: |
+    A municipality has obtained residents' personal data from two other public
+    bodies to check who is eligible for a support payment, and the data protection
+    authority has found that processing unlawful. Many eligible residents never
+    applied, and none of them has asked for their data to be erased. Must the
+    municipality erase their data all the same, can the authority require it to,
+    and does it matter that the data did not come from the residents themselves?
+  source: "Judgment of the Court (Fifth Chamber) of 14 March 2024, Budapest Főváros IV. Kerület Újpest Önkormányzat Polgármesteri Hivatala v Nemzeti Adatvédelmi és Információszabadság Hatóság, C-46/23. Paragraphs 13-17 for the facts; paragraphs 35-38, 42 and 46 and the first point of the operative part for the power to order erasure without a request; paragraphs 47-51 and the second point of the operative part for the origin of the data"
+  gold_units:
+    - "Art. 58(2)(g)"
+    - "Art. 17(1)(d)"
+  dependency_chain:
+    - from: "Art. 58(2)(g)"
+      to: "Art. 17"
+      type: explicit
+      direction: forward
+      reaches:
+        - "Art. 17(1)(d)"
+  hop_count: 2
+  answer: |
+    Yes, and the authority may require it. The controller has a standalone obligation to
+    erase unlawfully processed personal data, irrespective of any request. The
+    authority may therefore order the erasure of its own motion, where this is
+    necessary to carry out its task. It makes no difference whether the data were
+    collected from the persons concerned or obtained from another source.
+  excluded_units:
+    - unit: "Art. 58(2)(d)"
+      reason: "alternative to point (g) as the ground of the power (paragraph 46); see notes"
+    - unit: "Art. 58(2)(c)"
+      reason: "contrasted at paragraphs 35-36 as the power that presupposes a request; it does not apply to the facts"
+    - unit: "Art. 5(1)(a), Art. 5(2), Art. 57(1)(a)"
+      reason: "relied on at paragraphs 31-33 and 39 in support of the interpretation; the answer does not depend on their content"
+    - unit: "Art. 12(1), Art. 14"
+      reason: "the infringements found by the authority (paragraph 16), not in issue before the Court"
+    - unit: "Art. 13(2)(b), Art. 14(2)(c)"
+      reason: "raised by the referring court (paragraph 23); the Court answers the second question without relying on them"
+  notes: |
+    The authority based its order on Art. 58(2)(d) (paragraph 17); the Court holds
+    that points (d) and (g) both allow erasure of the authority's own motion
+    (paragraph 46). As alternatives, neither is necessary on its own: point (g) is
+    kept as the gold unit because it is the power concerning erasure
+    specifically, and point (d) is excluded.
+    Art. 58(2)(g) cites Art. 17 as a whole; the Court applies point (d) together
+    with the controller's obligation to erase stated in the opening words of
+    Art. 17(1) (paragraphs 37-38).
+    The Court does not examine whether the processing was unlawful; the facts take
+    the authority's finding as given.
+
+
+- id: Q032
+  question: |
+    A company selling train tickets online requires buyers to tick "Mr" or "Ms",
+    so that it can address them accordingly in its commercial communications.
+    Buyers are not asked for their consent, no law requires the title, and
+    ticking the wrong one has no effect on the ticket or the journey. Can the
+    company require it, and on what does that depend?
+  source: "Judgment of the Court (First Chamber) of 9 January 2025, Mousse v CNIL and SNCF Connect, C-394/23. Paragraphs 13, 31, 36 and 40 for the facts; paragraphs 45-46 and 52 for the information of the legitimate interest at collection; paragraphs 48-49 and 55 for strict necessity; paragraphs 50 and 58-61 for the balancing; paragraph 63 and the first point of the operative part for the holding"
+  gold_units:
+    - "Art. 6(1)(f)"
+    - "Art. 13(1)(d)"
+  dependency_chain:
+    - from: "Art. 6(1)(f)"
+      to: "Art. 13(1)(d)"
+      type: explicit
+      direction: reverse
+  hop_count: 2
+  answer: |
+    Only on the basis of its legitimate interest in personalising its
+    communications, and only if customers were informed of that interest when
+    the data were collected, the processing is limited to what is strictly
+    necessary for it, and customers' rights and freedoms do not override it, as
+    they may in particular where there is a risk of discrimination on grounds of
+    gender identity.
+  excluded_units:
+    - unit: "Art. 6(1)(b)"
+      reason: "rejected by the Court as a basis (paragraphs 39-43); the facts state, as at paragraph 40, that a wrong title does not affect the service"
+    - unit: "Art. 5(1)(c)"
+      reason: "read in conjunction with Art. 6(1)(f) for the condition of necessity (paragraph 49, operative part); the condition is stated in Art. 6(1)(f) itself and the answer does not depend on the content of Art. 5(1)(c)"
+    - unit: "Art. 6(1)(a), Art. 6(1)(c)"
+      reason: "excluded by the premises of the reference (paragraph 31), which the facts state"
+    - unit: "Art. 13(1)(c)"
+      reason: "recalled at paragraph 29 as a general obligation, not applied to the facts"
+    - unit: "Art. 21"
+      reason: "held irrelevant to the assessment of necessity (paragraphs 65-70, second point of the operative part)"
+  notes: |
+    The Court leaves the assessment of the three conditions to the referring court
+    (paragraphs 48, 50-52); the answer gives the conditions, not the outcome. It
+    indicates that personalisation could be limited to surname and forename
+    (paragraph 55), subject to verification.
+    The second purpose raised at the hearing, night-train carriages and assistance
+    to disabled passengers (paragraphs 41-42), is left out of the facts.
+
+
+- id: Q033
+  question: |
+    A credit reference agency keeps data on a person that it received from its
+    business partners or compiled itself, and calculates a credit score from them.
+    The person asks the agency to send his data and his current score directly to
+    two banks. Must the agency do so?
+  source: "Landgericht Wiesbaden, judgment of 15 January 2025, 2 O 49/24, ECLI:DE:LGWIESB:2025:0115.2O49.24.00. Facts section for the agency's database and the request; Reasons I.1.a for the holding"
+  gold_units:
+    - "Art. 20(2)"
+    - "Art. 20(1)"
+  dependency_chain:
+    - from: "Art. 20(2)"
+      to: "Art. 20(1)"
+      type: internal
+      direction: forward
+  hop_count: 2
+  answer: |
+    No. The right to have data transmitted directly from one controller to
+    another exists only in exercising the right to data portability, which covers
+    only the personal data the person has himself provided to the controller. Data
+    the agency received from its business partners or compiled itself are not
+    covered.
+  excluded_units:
+    - unit: "Art. 20(1)(a), Art. 6(1)(a), Art. 6(1)(f)"
+      reason: "the legal basis of the agency's processing was argued by the parties but not decided; the court rules on the requirement that the data were provided"
+    - unit: "Arts. 16, 17 and 19"
+      reason: "listed in Reasons I.1.a as the only other rights allowing a data subject to require processing; not applicable to the facts"
+    - unit: "Art. 82(1)"
+      reason: "the damages claim, which fails for lack of an infringement; the question concerns the underlying obligation"
+  notes: |
+    The court also rejects the claim on contributory negligence and on a contract
+    under German law (Reasons I.1.b, I.2); both rest on national law and are left
+    out.
+    The question omits the agency's temporary suspension of disclosures and the
+    related criminal complaint, which do not bear on the holding.
+
+
+- id: Q034
+  question: |
+    A public medical service assesses, for health insurance funds, whether
+    insured persons are fit for work. It is asked to assess one of its own
+    employees. Some of its IT staff can access the archive where such reports are
+    kept. Does it matter that the service is his employer, and what must it
+    ensure as to who processes his health data?
+  source: "Judgment of the Court (Third Chamber) of 21 December 2023, ZQ v Medizinischer Dienst der Krankenversicherung Nordrhein, C-667/21. Paragraphs 19-22 for the facts; paragraphs 43-48 and 57-58 and the first point of the operative part on Art. 9(2)(h); paragraphs 61-63 and 70 and the second point of the operative part on Art. 9(3)"
+  gold_units:
+    - "Art. 9(2)(h)"
+    - "Art. 9(3)"
+  dependency_chain:
+    - from: "Art. 9(2)(h)"
+      to: "Art. 9(3)"
+      type: internal
+      direction: forward
+  hop_count: 2
+  answer: |
+    It does not matter, provided the service acts as a medical service and not as
+    employer, and the processing is necessary to assess his working capacity on a
+    basis in law. The data must be processed by or under the responsibility of a
+    professional subject to professional secrecy, or by another person under an
+    obligation of secrecy. These provisions do not require the service to ensure
+    that no colleague can access the data.
+  excluded_units:
+    - unit: "Art. 9(1)"
+      reason: "the prohibition the exception lifts; the facts concern health data and the answer does not depend on its content"
+    - unit: "Art. 9(2)(b)"
+      reason: "excluded by the referring court (paragraph 29); not examined by the Court"
+    - unit: "Art. 9(4), Art. 5(1)(f), Art. 32(1)(a) and (b)"
+      reason: "named as other possible sources of a requirement to exclude colleagues (paragraphs 65-70); the assessment under Art. 32(1) is left to the referring court (paragraph 69)"
+    - unit: "Art. 6(1)"
+      reason: "the third question, on the cumulative need for a condition of lawfulness; the question does not ask whether the processing is lawful as a whole"
+    - unit: "Art. 82"
+      reason: "the fourth and fifth questions, on compensation"
+  notes: |
+    The answer states only what Arts. 9(2)(h) and 9(3) require, not what other
+    provisions may require as to colleagues’ access to the data.
+    Art. 9(3) also cites point (h) of paragraph 2; the chain is recorded in the
+    order of the Court's reasoning (paragraphs 43-44), from point (h) to paragraph 3.
+
+
+- id: Q035
+  question: |
+    An organisation with no establishment in the Union runs a website on which
+    anyone can search, free of charge, for the name and address of people they
+    have lost touch with, including people living in the Union. It keeps and
+    regularly updates these data, and offers the service in several Member
+    States. Must the organisation appoint someone in the Union to act on its
+    behalf, and does any exemption apply?
+  source: "Autoriteit Persoonsgegevens, decision imposing an administrative fine and an order subject to a penalty, 10 December 2020, Locatefamily.com, published 12 May 2021, Dutch original. Pages 4 and 9 for the facts; section 3.1 (pages 7-8) and 3.3 (pages 9-10) for the holding"
+  gold_units:
+    - "Art. 3(2)(a)"
+    - "Art. 27(1)"
+    - "Art. 27(2)(a)"
+  dependency_chain:
+    - from: "Art. 3(2)"
+      to: "Art. 27(1)"
+      type: explicit
+      direction: reverse
+      reaches:
+        - "Art. 3(2)(a)"
+    - from: "Art. 27(1)"
+      to: "Art. 27(2)"
+      type: internal
+      direction: reverse
+      reaches:
+        - "Art. 27(2)(a)"
+  hop_count: 3
+  answer: |
+    Yes. Making the contact details of people in the Union searchable, as a
+    service offered in several Member States, is processing related to offering
+    services to people in the Union, so the Regulation applies and the
+    organisation must designate in writing a representative in the Union. No
+    exemption applies, since the processing is not occasional.
+  excluded_units:
+    - unit: "Art. 27(2)(b)"
+      reason: "applied by the source (page 10), but the facts describe a private organisation and the point adds nothing to the answer"
+    - unit: "Art. 4(1), Art. 4(7), Art. 4(17)"
+      reason: "definitions applied in sections 3.1-3.2 to establish personal data and the controller; not in issue in the question"
+    - unit: "Art. 58(2)(d), Art. 58(2)(i), Art. 83(4)(a)"
+      reason: "the fine and the order (sections 4-5); the question concerns the obligation"
+  notes: |
+    The source names Art. 3(2) at paragraph level and applies the wording of point
+    (a), "het aanbieden van goederen of diensten aan deze betrokkenen in de Unie"
+    (pages 8-9). The citation of paragraph 1 is made by the opening words of
+    Art. 27(2); point (a) is reached through them. The source finds
+    only that the processing is not occasional, one of the cumulative conditions of
+    Art. 27(2)(a).
+
+
+- id: Q036
+  question: |
+    A company relies on written instructions to its staff to ensure that clients
+    who have objected to marketing receive no advertising. If an employee
+    disregarded those instructions and sent advertising leaflets to such a client,
+    who then claimed compensation, could the company avoid liability by showing
+    that it had given the instructions and the employee failed to follow them?
+  source: "Judgment of the Court (Third Chamber) of 11 April 2024, GP v juris GmbH, C-741/21, ECLI:EU:C:2024:288. Paragraphs 17-22 for the facts; paragraphs 44-47 and 52-54 and the second point of the operative part for the holding"
+  gold_units:
+    - "Art. 82(2)"
+    - "Art. 82(3)"
+    - "Art. 29"
+  dependency_chain:
+    - from: "Art. 82(2)"
+      to: "Art. 82(3)"
+      type: internal
+      direction: reverse
+    - from: "Art. 82(3)"
+      to: "Art. 29"
+      type: implicit
+      direction: none
+  hop_count: 3
+  answer: |
+    No. A controller involved in processing is liable for the damage caused by
+    processing which infringes the Regulation, and is exempt from that liability
+    only if it proves that it is not in any way responsible for the event giving
+    rise to the damage. Persons acting under its authority, such as its employees,
+    may process the data only on its instructions. It is therefore not sufficient
+    for the company to show that it had given instructions to its employees and
+    that one of them failed to follow them.
+  excluded_units:
+    - unit: "Art. 32(4)"
+      reason: "relied on at paragraph 48 alongside Art. 29, as a second and parallel ground for the controller's duty to ensure its instructions are followed (paragraph 49); the operative part reads Art. 82(3) with Art. 29 alone"
+    - unit: "Art. 5, Art. 24, Art. 32"
+      reason: "paragraph 51 adds that the controller may be exempted only by proving no causal link between a breach of its obligations under them and the damage; applied jointly with Art. 82(3), as in C-340/21, and not needed to answer whether the employee's failure suffices"
+    - unit: "Art. 82(1)"
+      reason: "the first question, on the concept of non-material damage, and the third and fourth, on the amount of compensation; the question asks only about exemption"
+    - unit: "Art. 83(2), Art. 83(5)"
+      reason: "the third question: the criteria for fines do not apply to compensation (paragraphs 56-62)"
+    - unit: "Art. 21(3)"
+      reason: "the obligation the client claims was infringed, part of the facts; the Court does not decide whether it was"
+    - unit: "Art. 79(1)"
+      reason: "relied on at paragraphs 38-39 for the first question"
+  notes: |
+    The link to Art. 29 is stated by the Court: the second point of the operative
+    part reads Art. 82(3) with Art. 29, and paragraph 47 applies its content. The
+    Court decides neither whether the objection was infringed nor whether there was
+    damage; the answer therefore addresses only the ground of exemption. The source
+    assesses conduct that has already occurred; the question is put before it, from
+    the side of the company organising its compliance.
+
+
+- id: Q037
+  question: |
+    A bank finds that, over two years, one of its employees consulted the account
+    and card data of some 3,500 customers, much of it without any apparent work
+    reason. It has no evidence that the data were extracted. Its internal audit has
+    identified the customers concerned, whose contact details it holds. The bank
+    considers that the risk to them is not high and is thinking of sending a
+    general message about the incident to all of its 13 million customers instead
+    of contacting them. What must it do as regards the customers concerned, and
+    would the general message be enough?
+  source: "Garante per la protezione dei dati personali, provvedimento del 2 novembre 2024, registro dei provvedimenti n. 659, doc. web n. 10070521, Intesa Sanpaolo S.p.A., Italian original. Premessa for the facts; the reasoning that follows it for the holding; operative part, point 1"
+  gold_units:
+    - "Art. 34(1)"
+    - "Art. 34(3)(c)"
+  dependency_chain:
+    - from: "Art. 34(1)"
+      to: "Art. 34(3)"
+      type: internal
+      direction: reverse
+      reaches:
+        - "Art. 34(3)(c)"
+  hop_count: 2
+  answer: |
+    It must inform each of the customers concerned of the breach without undue
+    delay; the general message is not enough. The breach is likely to result in a
+    high risk to them, given its nature, the financial data involved and the
+    possible consequences, such as disclosure of their financial position or damage
+    to their reputation. The exception for disproportionate effort does not apply:
+    the bank knows who the customers are and how to contact them, and their number
+    is small compared with its clientele. A message to all customers would serve
+    different purposes from the communication owed to those whose data were
+    accessed.
+  excluded_units:
+    - unit: "Art. 34(2), Art. 33(3)(b), Art. 33(3)(c), Art. 33(3)(d)"
+      reason: "the content of the communication, required in the operative part; the question asks whether and to whom it is owed"
+    - unit: "Art. 34(4), Art. 58(2)(e)"
+      reason: "the Garante's power to order the communication; the question is put by the bank before any order"
+    - unit: "Art. 34(3)(a), Art. 34(3)(b)"
+      reason: "the other conditions of Art. 34(3), not examined"
+    - unit: "Art. 24, Art. 25, Art. 33"
+      reason: "reserved to the investigation still under way"
+  notes: |
+    The Garante finds that the bank "non ha comprovato in alcun modo la
+    sussistenza della condizione" of Art. 34(3)(c), since the customers "sono
+    certamente noti alla Banca così come sono noti i recapiti di ciascuno di
+    essi". The citation of paragraph 1 is made by the opening words of Art. 34(3);
+    point (c) is reached through them. One factor of the risk
+    assessment, that the conduct may be an offence under Art. 615-ter of the
+    Italian Criminal Code, rests on national law and is left out.
+
+
+- id: Q038
+  question: |
+    Ransomware has encrypted a hospital's information system, including the
+    records of all patients treated there. The data were restored from backups
+    within two working days, but in the meantime operations had to be cancelled or
+    postponed for the patients due at the hospital. Some of the other patients
+    whose records were encrypted have not been there for more than twenty years.
+    What must the hospital now do as regards its patients?
+  source: "EDPB Guidelines 01/2021 on Examples regarding Personal Data Breach Notification, Version 2.0, adopted 14 December 2021. Case No. 03, paragraphs 36-40 (pages 12-13)"
+  gold_units:
+    - "Art. 34(1)"
+    - "Art. 34(3)(c)"
+  dependency_chain:
+    - from: "Art. 34(1)"
+      to: "Art. 34(3)"
+      type: internal
+      direction: reverse
+      reaches:
+        - "Art. 34(3)(c)"
+  hop_count: 2
+  answer: |
+    It must tell the patients who were due to be treated while the system was
+    unavailable about the breach directly, since the impact on their care makes it
+    likely to result in a high risk to them. For the other patients, some of whom
+    have not been at the hospital for more than twenty years, direct communication
+    may not be required, as it would involve disproportionate effort; the hospital
+    must instead make the attack and its effects public, so that they are informed
+    in an equally effective manner.
+  excluded_units:
+    - unit: "Art. 33(1), Art. 33(5)"
+      reason: "notification to the supervisory authority and documentation, required by the source alongside the communication (paragraph 40); parallel obligations, and the question asks only about the patients"
+    - unit: "Art. 34(2), Art. 33(3)(b), Art. 33(3)(c), Art. 33(3)(d)"
+      reason: "the content of the communication, which the question does not ask about"
+    - unit: "Art. 9(1)"
+      reason: "special categories of data are a factor in the risk assessment (paragraph 39); the answer does not turn on the definition"
+  notes: |
+    The citation of paragraph 1 is made by the opening words of Art. 34(3); point
+    (c) is reached through them. Q037 traverses the same link with the exception refused;
+    here it applies.
+
+
+- id: Q039
+  question: |
+    A small company with 40 employees uses its staff's data every month to pay
+    their salaries. Its managers think that a business of its size does not need
+    to keep a record of its processing activities. Are they right?
+  source: "Article 29 Working Party, Position Paper on the derogations from the obligation to maintain records of processing activities pursuant to Article 30(5) GDPR, dated 19 April 2018 in the EDPB register (the document itself carries no date), endorsed by the EDPB on 25 May 2018 (Endorsement 1/2018, item 9). Page 2 for the example of a small organisation processing data about its employees, and footnote 1"
+  gold_units:
+    - "Art. 30(1)"
+    - "Art. 30(5)"
+  dependency_chain:
+    - from: "Art. 30(1)"
+      to: "Art. 30(5)"
+      type: internal
+      direction: reverse
+  hop_count: 2
+  answer: |
+    No. The exemption for organisations with fewer than 250 employees does not
+    apply to processing that is not occasional, and the regular processing of data
+    about its employees cannot be considered occasional, so it must be included in
+    the record. The company need only keep a record of the processing to which the
+    exemption does not apply: processing that is in fact occasional need not be
+    included, provided it is unlikely to result in a risk to the rights and
+    freedoms of data subjects and does not involve special categories of data or
+    data relating to criminal convictions and offences.
+  excluded_units:
+    - unit: "Art. 30(2)"
+      reason: "the processor's record, also cited by Art. 30(5); the company processes its staff data as controller"
+    - unit: "Art. 9(1), Art. 10"
+      reason: "cited by Art. 30(5) for the third case excluding the derogation; the finding rests on the processing not being occasional, and the answer only states the condition"
+  notes: |
+    The source describes no case; the scenario follows its example of a small
+    organisation that regularly processes data about its employees, with payroll
+    as an instance of that regular processing. The source speaks of the obligation
+    under Article 30 for controllers and processors; for a controller the
+    obligation the derogation lifts is that of Art. 30(1). Footnote 1 defines
+    occasional processing as processing not carried out regularly and outside the
+    regular course of business, by reference to WP262.
+
+
+- id: Q040
+  question: |
+    A company runs an online marketplace with customers in several Member States;
+    its only establishment in the Union is in Ireland. It has just discovered that
+    attackers broke into the marketplace and published online its customers'
+    usernames, passwords and purchase history. Must the company notify a
+    supervisory authority, and if so which one?
+  source: "EDPB Guidelines 9/2022 on personal data breach notification under GDPR, Version 2.0, adopted 28 March 2023. Annex B, example vi (page 32), for the facts and the finding; section II.C.1, paragraphs 66-69 (page 17), for the authority to be notified in the case of cross-border processing"
+  gold_units:
+    - "Art. 33(1)"
+    - "Art. 55(1)"
+    - "Art. 56(1)"
+  dependency_chain:
+    - from: "Art. 33(1)"
+      to: "Art. 55"
+      type: explicit
+      direction: forward
+      reaches:
+        - "Art. 55(1)"
+    - from: "Art. 55"
+      to: "Art. 56(1)"
+      type: explicit
+      direction: reverse
+      reaches:
+        - "Art. 55(1)"
+  hop_count: 3
+  answer: |
+    Yes. Provided the processing is cross-border, the company must notify the lead
+    supervisory authority, which is the authority of its single establishment in
+    the Union, and not necessarily the authority of the Member States where the
+    affected customers are located.
+  excluded_units:
+    - unit: "Art. 56(6)"
+      reason: "relied on at paragraph 68 for the lead supervisory authority being the sole interlocutor; the answer does not turn on that exclusivity"
+    - unit: "Art. 34(1)"
+      reason: "example vi also finds that the individuals must be told; the question does not ask about them"
+    - unit: "Art. 4(23)"
+      reason: "the definition of cross-border processing, referred to in footnote 30; the source does not say whether the processing in the example is cross-border, and the answer keeps that condition"
+    - unit: "Art. 60"
+      reason: "cited by Art. 56(1) for the procedure the lead authority follows; it does not bear on which authority the company must notify"
+    - unit: "Art. 3(2), Art. 27"
+      reason: "paragraphs 70-73, on controllers not established in the Union; the company in the question is established in the Union"
+  notes: |
+    Art. 55 is cited at article level both by Art. 33(1) and by Art. 56(1);
+    paragraph 66 reproduces paragraph 1 alone, which fixes the level.
+    The facts add the company's single establishment in Ireland, which the
+    example does not state, so that the lead authority can be identified.

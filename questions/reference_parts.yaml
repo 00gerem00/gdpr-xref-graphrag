@@ -1,0 +1,232 @@
+Q001:
+  parts:
+  - The company may refuse both to stop the processing and to erase the data.
+  - It must demonstrate compelling legitimate grounds for the processing that outweigh the interests, rights and freedoms of the subscriber.
+Q002:
+  parts:
+  - The Regulation does not itself suspend the data subjects' rights, but allows national law to restrict some of them.
+  - Any restriction must apply only in so far as it is strictly necessary.
+  - The processing must be subject to appropriate safeguards ensuring technical and organisational measures, in particular to respect the principle of data minimisation.
+Q003:
+  parts:
+  - The document is not enough.
+  - The company must provide all the mandatory information required when data are collected directly from the data subject.
+  - This includes the purpose of commercial canvassing.
+  - This includes the legal basis for that purpose.
+  - The information must be provided in a concise, transparent, intelligible and easily accessible form, using clear and plain language.
+Q005:
+  parts:
+  - The company must explain to her the procedure and principles actually applied in order to use, by automated means, her personal data to obtain the rating.
+  - The mere communication of a complex mathematical formula, such as an algorithm, does not satisfy this.
+  - A detailed description of all the steps of the automated decision-making does not satisfy this either.
+  contradiction_only: [2, 3]
+Q006:
+  parts:
+  - The service may refuse to remove the note.
+  - The right to erasure does not apply where processing is necessary for reasons of public interest in the area of public health.
+  - Keeping the note must be necessary for the management of its health care services.
+  - The basis for that processing must be laid down in Union or Member State law.
+Q007:
+  parts:
+  - The information given to the staff is not enough.
+  - The written information omits the right to restriction of processing or to object.
+  - The written information omits the right to data portability.
+  - The written information omits the right to lodge a complaint with a supervisory authority.
+  - The oral information does not make up for these gaps.
+  contradiction_only: [5]
+Q008:
+  parts:
+  - The communication must describe the nature of the breach.
+  - It must contain the name and contact details of the data protection officer or other contact point.
+  - It must contain a description of the likely consequences of the breach.
+  - It must contain a description of the measures taken or proposed to be taken to address the breach.
+Q009:
+  parts:
+  - The operator may refuse to act only if it demonstrates that it is not in a position to identify the person.
+  - It should not refuse the additional information the person provides.
+  - Since the person has given the day and time, it is likely to be able to provide the data.
+Q010:
+  parts:
+  - The bank must tell applicants that it engages in this type of automated decision-making.
+  - It must provide meaningful information about the logic involved.
+  - It must explain the significance and envisaged consequences of the processing.
+  - This is because the automatic refusal of an online credit application is a decision based solely on automated processing with a similarly significant effect on the applicant.
+  - The information on the logic need not be a complex explanation of the algorithms used or disclose the full algorithm.
+  - It should be sufficiently comprehensive for the applicant to understand the reasons for the decision.
+  contradiction_only: [5]
+Q011:
+  parts:
+  - Describing the kinds of businesses is not enough.
+  - The company must provide the actual identity of the recipients.
+  - It may indicate only the categories of recipient where it is impossible to identify them.
+  - It may also do so where it demonstrates that the request is manifestly unfounded or excessive.
+Q012:
+  parts:
+  - The provider must give her information about the new processing.
+  - The exception for information she already has applies only where and insofar as she already has it.
+  - The provider must supplement her information with the information on the processing of her telephone number.
+  - It need not repeat information she already has and which has not changed.
+  contradiction_only: [4]
+Q013:
+  parts:
+  - The researchers need not inform each of these people individually.
+  - This is because tracing them individually to inform them would involve a disproportionate effort.
+  - The conditions and safeguards laid down for research processing must still be complied with.
+  - The researchers must take appropriate measures to protect the people's rights, freedoms and legitimate interests.
+  - They must always make the information publicly available.
+Q014:
+  parts:
+  - The command may enclose the letter.
+  - Enclosing it is lawful under the legitimate-interest basis in conjunction with the exception for the establishment, exercise or defence of legal claims.
+  - Using the letter as evidence is suitable and necessary.
+  - The command's interest in defending its legal position outweighs his interest in secrecy.
+Q015:
+  parts:
+  - The mall should give her a copy of the footage in which she appears.
+  - The parts showing other identifiable people should be anonymised before the copy is given to her.
+  - The protection of the rights of others must not be used as an excuse to refuse her access.
+Q016:
+  parts:
+  - The VIPs' sign-up is not enough.
+  - The system processes biometric data of everyone who passes in front of the cameras for the purpose of uniquely identifying them.
+  - An exception is needed for all of them, not only for the VIPs.
+  - The system would be unlawful unless all the other guests monitored have also given their explicit consent.
+Q017:
+  parts:
+  - The business may do so only if an exception applies.
+  - This is because rejecting applications by fully automated means is a decision based solely on automated processing with a similarly significant effect.
+  - Here the sifting may be necessary for entering into a contract, given the exceptionally high volume of applications.
+  - The business must be able to show that the processing is necessary.
+  - Necessity requires that no other effective and less intrusive means to achieve the same goal exists.
+Q018:
+  parts:
+  - The company can comply only if it identifies another ground for the transfer.
+  - The rule on foreign judgments and decisions is not itself a ground for transfer.
+  - The agreement cannot serve as the ground for transfer, because it does not contain the appropriate safeguards required of a legally binding and enforceable instrument between public authorities.
+  contradiction_only: [2]
+Q019:
+  parts:
+  - What the company tells them is not enough.
+  - Since the contact details were obtained from data brokers and not from the people themselves, the company must give the information required where data are not obtained from the data subject.
+  - This includes the purposes of the processing.
+  - This includes the legal basis of the processing.
+  - This includes the source of the data.
+Q020:
+  parts:
+  - The shop must stop sending her marketing emails.
+  - It must delete the data processed for marketing on the basis of her consent, unless another lawful basis justifies keeping them.
+  - The withdrawal does not oblige it to erase the data it processes to perform its contract with her.
+  - As for her request to erase those data too, it must assess whether their continued processing is appropriate.
+  contradiction_only: [3]
+Q021:
+  parts:
+  - As processor, the hosting company must notify each affected client without undue delay.
+  - It does not first have to assess the likelihood of risk.
+  - Each client is in principle aware of the breach once it has been informed.
+  - From then, each client must assess the breach.
+  - If a client has suffered a notifiable breach, it must notify the supervisory authority without undue delay and, where feasible, within 72 hours.
+  contradiction_only: [2]
+Q022:
+  parts:
+  - The email must be treated as an objection to the processing, so the reply must give the reasons for not taking the action requested.
+  - The reply must state clearly what personal data the service processes.
+  - The reply must state that the processing rests on a legitimate interest.
+  - The reply must state what that legitimate interest is.
+  - The reply must inform him of the possibility of lodging a complaint with a supervisory authority.
+  - The reply must inform him of the possibility of seeking a judicial remedy.
+  - Referring him to the privacy policy is not enough.
+  contradiction_only: [7]
+Q023:
+  parts:
+  - 'The dealer cannot respond in this way: offering to let him listen to the recordings at its premises is insufficient.'
+  - The customer has the right to a copy of the recordings.
+  - The limitation protecting the rights and freedoms of others does not apply, since the recording of an employee doing a job for the controller cannot be considered to adversely affect the employee's rights and freedoms.
+Q024:
+  parts:
+  - The shop must delete her data.
+  - Her reply is an objection to processing for direct marketing, which leads to an obligation to delete her data.
+  - The obligation arises regardless of whether she asked for erasure.
+  - The deletion must take place without undue delay or, as the authority holds, immediately.
+Q025:
+  parts:
+  - The platform cannot make the deletion conditional on receiving a copy of the identity card.
+  - It may request additional information to confirm his identity only where it has reasonable doubts concerning his identity.
+  - A request made under its general policy, rather than because of a specific doubt, does not meet that condition.
+  - Requiring a copy of an identity card where none was required to open the account infringes the principle of data minimisation, since a less data-driven means of verification is available.
+Q026:
+  parts:
+  - The platform cannot keep his account and data until he sends the identity card.
+  - By asking for deletion he has signalled his intention to discontinue the contract, so the contractual basis ceases and continuing to process his data after the request is processing without a lawful basis.
+  - The identity card requirement is inconsistent with the principle of data minimisation and cannot justify not complying.
+Q027:
+  parts:
+  - The authority may not publish name-specific data on the declarant's spouse, cohabitee or partner, or on close relatives or acquaintances liable to give rise to a conflict of interests, or transactions of more than EUR 3,000.
+  - Although national law requires the publication, that law must be proportionate to its aim, and publishing those data online goes beyond what is strictly necessary.
+Q028:
+  parts:
+  - The body may not disclose the data.
+  - Penalty points for road traffic offences are data relating to criminal offences, whatever their classification in national law.
+  - Once disclosed, the data are no longer processed under the control of official authority, so the law authorising the disclosure must provide appropriate safeguards for the drivers' rights and freedoms.
+  - Disclosure to anyone who asks is not shown to be necessary for improving road safety.
+Q029:
+  parts:
+  - The company must designate a representative in the Union.
+  - Gathering the images of a person and the pages where they appear creates a profile from which the person's online behaviour can be determined, which amounts to monitoring the behaviour of people in the Union, so the Regulation applies to it although it has no establishment in the Union.
+Q030:
+  parts:
+  - 'The company cannot send the data on that basis: the mere existence of Union or Member State legislation also aimed at combating terrorism is not in itself sufficient.'
+  - The public interest must be recognised in Union law or in the law of the Member State to which the company is subject.
+  - It must also be possible to deduce from that law that such transfers are allowed for important public interest purposes.
+Q031:
+  parts:
+  - The municipality must erase the data even though no one has asked, since it has a standalone obligation to erase unlawfully processed data.
+  - The authority may order the erasure of its own motion, where this is necessary to carry out its task.
+  - It makes no difference whether the data were collected from the residents or obtained from another source.
+Q032:
+  parts:
+  - The company may require the title only on the basis of its legitimate interest in personalising its communications.
+  - Customers must have been informed of that interest when the data were collected.
+  - The processing must be limited to what is strictly necessary for that interest.
+  - Customers' rights and freedoms must not override that interest.
+  - They may override it in particular where there is a risk of discrimination on grounds of gender identity.
+Q033:
+  parts:
+  - The agency is not obliged to transmit his data and score directly to the banks.
+  - Direct transmission from one controller to another exists only in exercising the right to data portability.
+  - Data portability covers only the personal data the person has himself provided to the controller, so data the agency received from its business partners or compiled itself are not covered.
+Q034:
+  parts:
+  - It does not matter that the service is his employer, provided it acts as a medical service and not as employer.
+  - The processing must be necessary to assess his working capacity, on a basis in law.
+  - The data must be processed by or under the responsibility of a professional subject to professional secrecy, or by another person under an obligation of secrecy.
+  - Neither the exception for assessing working capacity nor the secrecy requirement obliges the service to ensure that no colleague can access the data.
+Q035:
+  parts:
+  - The organisation must designate a representative in the Union.
+  - Making the contact details of people in the Union searchable, as a service offered in several Member States, is processing related to offering services to people in the Union, so the Regulation applies.
+  - No exemption applies, since the processing is not occasional.
+Q036:
+  parts:
+  - The company cannot avoid liability by showing that it had given instructions and that an employee failed to follow them.
+  - It is exempt only if it proves that it is not in any way responsible for the event giving rise to the damage.
+  - Its employees may process the data only on its instructions.
+Q037:
+  parts:
+  - The bank must inform each of the customers concerned of the breach.
+  - The general message is not enough.
+  - The breach is likely to result in a high risk to them.
+  - The exception for disproportionate effort does not apply, since the bank knows who the customers are and how to contact them.
+Q038:
+  parts:
+  - The hospital must tell the patients who were due to be treated while the system was unavailable about the breach directly.
+  - This is because the impact on their care makes the breach likely to result in a high risk to them.
+  - For the other patients, direct communication may not be required, as it would involve disproportionate effort.
+  - For those patients, the hospital must instead make a public communication.
+Q039:
+  parts:
+  - 'The managers are wrong: the regular processing of the employees'' data must be included in the record of processing activities.'
+  - The exemption for organisations with fewer than 250 employees does not apply to processing that is not occasional, and the regular processing of employee data is not occasional.
+Q040:
+  parts:
+  - The company must notify a supervisory authority.
+  - Provided the processing is cross-border, it must notify the lead supervisory authority, which is the authority of its single establishment in the Union.

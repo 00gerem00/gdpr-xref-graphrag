@@ -1,0 +1,247 @@
+id,article,source_clause,formula_en,formula_id,target_cited,target_node_expected,dep_type,enum_size,source_of_row,status,notes
+17-01,17,17(1)(b),according to point (a) of Article 6(1),17-01,6(1)(a),article6-1-a,explicit,2,msg,,
+17-02,17,17(1)(b),point (a) of Article 9(2),17-01,9(2)(a),article9-2-a,explicit,2,msg,,
+17-03,17,17(1)(c),pursuant to Article 21(1),17-03,21(1),article21-1,explicit,1,msg,,the parser merges 21(1) and 21(2) into one edge
+17-04,17,17(1)(c),pursuant to Article 21(2),17-04,21(2),article21-2,explicit,1,msg,,"R9: second target of the clause (""or pursuant to Article 21(2)""), not extracted"
+17-05,17,17(1)(f),referred to in Article 8(1),17-05,8(1),article8-1,explicit,1,msg,,
+17-06,17,17(2),pursuant to paragraph 1,17-06,17(1),article17-1,internal,1,msg,,R5
+17-07,17,17(3),Paragraphs 1 and 2 shall not apply,17-07,17(1),article17-1,internal,2,msg,,R5
+17-08,17,17(3),Paragraphs 1 and 2 shall not apply,17-07,17(2),article17-2,internal,2,msg,,R5
+17-09,17,17(3)(c),in accordance with points (h) and (i) of Article 9(2),17-09,9(2)(h),article9-2-h,explicit,2,msg,,one edge for three targets
+17-10,17,17(3)(c),points (h) and (i) of Article 9(2),17-09,9(2)(i),article9-2-i,explicit,2,msg,,"R9 elliptical continuation: ""points (h) and (i) of Article 9(2)"""
+17-11,17,17(3)(c),as well as Article 9(3),17-11,9(3),article9-3,explicit,1,msg,,"R9: third target of the same clause (""as well as Article 9(3)"")"
+17-12,17,17(3)(d),in accordance with Article 89(1),17-12,89(1),article89-1,explicit,1,msg,,
+17-13,17,17(3)(d),the right referred to in paragraph 1,17-13,17(1),article17-1,internal,1,msg,,R5
+21-01,21,21(1),which is based on point (e) or (f) of Article 6(1),21-01,6(1)(e),article6-1-e,explicit,2,msg,,one edge for two targets; credited to the first by convention
+21-02,21,21(1),point (e) or (f) of Article 6(1),21-01,6(1)(f),article6-1-f,explicit,2,msg,,R9
+21-03,21,21(4),the right referred to in paragraphs 1 and 2,21-03,21(1),article21-1,internal,2,msg,,R5
+21-04,21,21(4),the right referred to in paragraphs 1 and 2,21-03,21(2),article21-2,internal,2,msg,,R5
+21-05,21,21(5),notwithstanding Directive 2002/58/EC,21-05,Directive 2002/58/EC,,external,1,msg,OUT,"instrument outside the Regulation: cannot be a node, excluded from the metrics"
+21-06,21,21(6),pursuant to Article 89(1),21-06,89(1),article89-1,explicit,1,msg,,
+6-01,6,6(1) closing subpara,Point (f) of the first subparagraph shall not apply,6-01,6(1)(f),article6-1-f,internal,1,msg,,R5
+6-02,6,6(2),for compliance with points (c) and (e) of paragraph 1,6-02,6(1)(c),article6-1-c,internal,2,msg,,R5
+6-03,6,6(2),points (c) and (e) of paragraph 1,6-02,6(1)(e),article6-1-e,internal,2,msg,,R5
+6-04,6,6(2),as provided for in Chapter IX,6-04,Chapter IX,,chapter,1,msg,,"chapter reference, counted as one reference since 28 September 2026; expanded to Arts 85-91 (cites_chapter)"
+6-05,6,6(3),the processing referred to in point (c) and (e) of paragraph 1,6-05,6(1)(c),article6-1-c,internal,2,msg,,R5
+6-06,6,6(3),point (c) and (e) of paragraph 1,6-05,6(1)(e),article6-1-e,internal,2,msg,,"R5; the paragraph cites 6(1)(e) twice, single row by convention"
+6-07,6,6(3),as provided for in Chapter IX,6-07,Chapter IX,,chapter,1,msg,,"chapter reference, counted as one reference since 28 September 2026; expanded to Arts 85-91 (cites_chapter)"
+6-08,6,6(4),the objectives referred to in Article 23(1),6-08,23(1),article23-1,explicit,1,msg,,
+6-09,6,6(4)(c),"special categories of personal data are processed, pursuant to Article 9",6-09,9,article9,explicit,1,msg,,the text cites the whole article: no granularity to lose
+6-10,6,6(4)(c),"criminal convictions and offences are processed, pursuant to Article 10",6-10,10,article10,explicit,1,msg,,the text cites the whole article
+9-01,9,9(2) chapeau,Paragraph 1 shall not apply if one of the following applies,9-01,9(1),article9-1,internal,1,msg,,R5
+9-02,9,9(2)(a),the prohibition referred to in paragraph 1 may not be lifted,9-02,9(1),article9-1,internal,1,msg,,R5
+9-03,9,9(2)(h),subject to the conditions and safeguards referred to in paragraph 3,9-03,9(3),article9-3,internal,1,msg,,R5
+9-04,9,9(2)(j),in accordance with Article 89(1),9-04,89(1),article89-1,explicit,1,msg,,
+9-05,9,9(3),Personal data referred to in paragraph 1,9-05,9(1),article9-1,internal,1,msg,,R5
+9-06,9,9(3),for the purposes referred to in point (h) of paragraph 2,9-06,9(2)(h),article9-2-h,internal,1,msg,,R5; internal reference at point level
+10-01,10,10,based on Article 6(1),10-01,6(1),article6-1,explicit,1,msg,,article with no numbered paragraphs: node article10-1
+11-01,11,11(2),in cases referred to in paragraph 1 of this Article,11-01,11(1),article11-1,internal,1,msg,,"R5, canonical form con 'of this Article'"
+11-02,11,11(2),Articles 15 to 20 shall not apply,11-02,15,article15,explicit,6,msg,,range expanded correctly
+11-03,11,11(2),Articles 15 to 20,11-02,16,article16,explicit,6,msg,,
+11-04,11,11(2),Articles 15 to 20,11-02,17,article17,explicit,6,msg,,
+11-05,11,11(2),Articles 15 to 20,11-02,18,article18,explicit,6,msg,,
+11-06,11,11(2),Articles 15 to 20,11-02,19,article19,explicit,6,msg,,
+11-07,11,11(2),Articles 15 to 20,11-02,20,article20,explicit,6,msg,,
+89-02,89,89(2),"derogations from the rights referred to in Articles 15, 16, 18 and 21",89-02,15,article15,explicit,4,msg,,
+89-03,89,89(2),"derogations from the rights referred to in Articles 15, 16, 18 and 21",89-02,16,article16,explicit,4,msg,,
+89-04,89,89(2),"derogations from the rights referred to in Articles 15, 16, 18 and 21",89-02,18,article18,explicit,4,msg,,
+89-05,89,89(2),"derogations from the rights referred to in Articles 15, 16, 18 and 21",89-02,21,article21,explicit,4,msg,,
+89-06,89,89(2),subject to the conditions and safeguards referred to in paragraph 1 of this Article,89-06,89(1),article89-1,internal,1,msg,,R5
+89-07,89,89(3),"derogations from the rights referred to in Articles 15, 16, 18, 19, 20 and 21",89-07,15,article15,explicit,6,msg,,
+89-08,89,89(3),"derogations from the rights referred to in Articles 15, 16, 18, 19, 20 and 21",89-07,16,article16,explicit,6,msg,,
+89-09,89,89(3),"derogations from the rights referred to in Articles 15, 16, 18, 19, 20 and 21",89-07,18,article18,explicit,6,msg,,
+89-10,89,89(3),"derogations from the rights referred to in Articles 15, 16, 18, 19, 20 and 21",89-07,19,article19,explicit,6,msg,,
+89-11,89,89(3),"derogations from the rights referred to in Articles 15, 16, 18, 19, 20 and 21",89-07,20,article20,explicit,6,msg,,
+89-12,89,89(3),"derogations from the rights referred to in Articles 15, 16, 18, 19, 20 and 21",89-07,21,article21,explicit,6,msg,,
+89-13,89,89(3),subject to the conditions and safeguards referred to in paragraph 1 of this Article,89-13,89(1),article89-1,internal,1,msg,,R5
+89-14,89,89(4),processing referred to in paragraphs 2 and 3,89-14,89(2),article89-2,internal,2,msg,,R5
+89-15,89,89(4),processing referred to in paragraphs 2 and 3,89-14,89(3),article89-3,internal,2,msg,,R5
+12-01,12,12(1),the information referred to in Articles 13 and 14,12-01,13,article13,explicit,2,msg,,
+12-02,12,12(1),the information referred to in Articles 13 and 14,12-01,14,article14,explicit,2,msg,,
+12-03,12,12(1),any communication under Articles 15 to 22,12-03,15,article15,explicit,9,msg,,
+12-04,12,12(1),any communication under Articles 15 to 22,12-03,16,article16,explicit,9,msg,,
+12-05,12,12(1),any communication under Articles 15 to 22,12-03,17,article17,explicit,9,msg,,
+12-06,12,12(1),any communication under Articles 15 to 22,12-03,18,article18,explicit,9,msg,,
+12-07,12,12(1),any communication under Articles 15 to 22,12-03,19,article19,explicit,9,msg,,
+12-08,12,12(1),any communication under Articles 15 to 22,12-03,20,article20,explicit,9,msg,,
+12-09,12,12(1),any communication under Articles 15 to 22,12-03,21,article21,explicit,9,msg,,
+12-10,12,12(1),any communication under Articles 15 to 22,12-03,22,article22,explicit,9,msg,,
+12-11,12,12(1),and Article 34,12-03,34,article34,explicit,9,msg,,same sentence as the range 15-22: an enumeration of 9 targets
+12-12,12,12(2),facilitate the exercise of data subject rights under Articles 15 to 22,12-12,15,article15,explicit,8,msg,,the paragraph cites the range twice: single row by convention
+12-13,12,12(2),facilitate the exercise of data subject rights under Articles 15 to 22,12-12,16,article16,explicit,8,msg,,the paragraph cites the range twice: single row by convention
+12-14,12,12(2),facilitate the exercise of data subject rights under Articles 15 to 22,12-12,17,article17,explicit,8,msg,,the paragraph cites the range twice: single row by convention
+12-15,12,12(2),facilitate the exercise of data subject rights under Articles 15 to 22,12-12,18,article18,explicit,8,msg,,the paragraph cites the range twice: single row by convention
+12-16,12,12(2),facilitate the exercise of data subject rights under Articles 15 to 22,12-12,19,article19,explicit,8,msg,,the paragraph cites the range twice: single row by convention
+12-17,12,12(2),facilitate the exercise of data subject rights under Articles 15 to 22,12-12,20,article20,explicit,8,msg,,the paragraph cites the range twice: single row by convention
+12-18,12,12(2),facilitate the exercise of data subject rights under Articles 15 to 22,12-12,21,article21,explicit,8,msg,,the paragraph cites the range twice: single row by convention
+12-19,12,12(2),facilitate the exercise of data subject rights under Articles 15 to 22,12-12,22,article22,explicit,8,msg,,the paragraph cites the range twice: single row by convention
+12-20,12,12(2),In the cases referred to in Article 11(2),12-20,11(2),article11-2,explicit,1,msg,,R1
+12-21,12,12(3),information on action taken on a request under Articles 15 to 22,12-21,15,article15,explicit,8,msg,,
+12-22,12,12(3),information on action taken on a request under Articles 15 to 22,12-21,16,article16,explicit,8,msg,,
+12-23,12,12(3),information on action taken on a request under Articles 15 to 22,12-21,17,article17,explicit,8,msg,,
+12-24,12,12(3),information on action taken on a request under Articles 15 to 22,12-21,18,article18,explicit,8,msg,,
+12-25,12,12(3),information on action taken on a request under Articles 15 to 22,12-21,19,article19,explicit,8,msg,,
+12-26,12,12(3),information on action taken on a request under Articles 15 to 22,12-21,20,article20,explicit,8,msg,,
+12-27,12,12(3),information on action taken on a request under Articles 15 to 22,12-21,21,article21,explicit,8,msg,,
+12-28,12,12(3),information on action taken on a request under Articles 15 to 22,12-21,22,article22,explicit,8,msg,,
+12-29,12,12(5),Information provided under Articles 13 and 14,12-29,13,article13,explicit,2,msg,,
+12-30,12,12(5),Information provided under Articles 13 and 14,12-29,14,article14,explicit,2,msg,,
+12-31,12,12(5),any communication and any actions taken under Articles 15 to 22 and Article 34,12-31,15,article15,explicit,9,msg,,
+12-32,12,12(5),any communication and any actions taken under Articles 15 to 22 and Article 34,12-31,16,article16,explicit,9,msg,,
+12-33,12,12(5),any communication and any actions taken under Articles 15 to 22 and Article 34,12-31,17,article17,explicit,9,msg,,
+12-34,12,12(5),any communication and any actions taken under Articles 15 to 22 and Article 34,12-31,18,article18,explicit,9,msg,,
+12-35,12,12(5),any communication and any actions taken under Articles 15 to 22 and Article 34,12-31,19,article19,explicit,9,msg,,
+12-36,12,12(5),any communication and any actions taken under Articles 15 to 22 and Article 34,12-31,20,article20,explicit,9,msg,,
+12-37,12,12(5),any communication and any actions taken under Articles 15 to 22 and Article 34,12-31,21,article21,explicit,9,msg,,
+12-38,12,12(5),any communication and any actions taken under Articles 15 to 22 and Article 34,12-31,22,article22,explicit,9,msg,,
+12-39,12,12(5),and Article 34,12-31,34,article34,explicit,9,msg,,
+12-40,12,12(6),Without prejudice to Article 11,12-40,11,article11,explicit,1,msg,,here the text cites the whole article: no granularity to lose
+12-41,12,12(6),the request referred to in Articles 15 to 21,12-41,15,article15,explicit,7,msg,,
+12-42,12,12(6),the request referred to in Articles 15 to 21,12-41,16,article16,explicit,7,msg,,
+12-43,12,12(6),the request referred to in Articles 15 to 21,12-41,17,article17,explicit,7,msg,,
+12-44,12,12(6),the request referred to in Articles 15 to 21,12-41,18,article18,explicit,7,msg,,
+12-45,12,12(6),the request referred to in Articles 15 to 21,12-41,19,article19,explicit,7,msg,,
+12-46,12,12(6),the request referred to in Articles 15 to 21,12-41,20,article20,explicit,7,msg,,
+12-47,12,12(6),the request referred to in Articles 15 to 21,12-41,21,article21,explicit,7,msg,,
+12-48,12,12(7),The information to be provided to data subjects pursuant to Articles 13 and 14,12-48,13,article13,explicit,2,msg,,
+12-49,12,12(7),The information to be provided to data subjects pursuant to Articles 13 and 14,12-48,14,article14,explicit,2,msg,,
+12-50,12,12(8),adopting delegated acts in accordance with Article 92,12-50,92,article92,explicit,1,msg,,
+13-01,13,13(1)(d),where the processing is based on point (f) of Article 6(1),13-01,6(1)(f),article6-1-f,explicit,1,msg,,
+13-02,13,13(1)(f),"transfers referred to in Article 46 or 47, or the second subparagraph of Article 49(1)",13-02,46,article46,explicit,3,msg,,
+13-03,13,13(1)(f),"Article 46 or 47, or the second subparagraph of Article 49(1)",13-02,47,article47,explicit,3,msg,,R9
+13-04,13,13(1)(f),the second subparagraph of Article 49(1),13-02,49(1) second subpara,article49-1,explicit,3,msg,,the second subparagraph is not a node: resolved to the deepest existing article49-1
+13-05,13,13(2) chapeau,In addition to the information referred to in paragraph 1,13-05,13(1),article13-1,internal,1,msg,,R5
+13-06,13,13(2)(c),where the processing is based on point (a) of Article 6(1) or point (a) of Article 9(2),13-06,6(1)(a),article6-1-a,explicit,2,msg,,
+13-07,13,13(2)(c),point (a) of Article 9(2),13-06,9(2)(a),article9-2-a,explicit,2,msg,,
+13-08,13,13(2)(f),"automated decision-making, including profiling, referred to in Article 22(1) and (4)",13-08,22(1),article22-1,explicit,2,msg,,
+13-09,13,13(2)(f),Article 22(1) and (4),13-08,22(4),article22-4,explicit,2,msg,,R9
+13-10,13,13(3),any relevant further information as referred to in paragraph 2,13-10,13(2),article13-2,internal,1,msg,,R5
+13-11,13,13(4),"Paragraphs 1, 2 and 3 shall not apply",13-11,13(1),article13-1,internal,3,msg,,R5
+13-12,13,13(4),"Paragraphs 1, 2 and 3 shall not apply",13-11,13(2),article13-2,internal,3,msg,,R5
+13-13,13,13(4),"Paragraphs 1, 2 and 3 shall not apply",13-11,13(3),article13-3,internal,3,msg,,R5
+14-01,14,14(1)(f),"transfers referred to in Article 46 or 47, or the second subparagraph of Article 49(1)",14-01,46,article46,explicit,3,msg,,
+14-02,14,14(1)(f),"Article 46 or 47, or the second subparagraph of Article 49(1)",14-01,47,article47,explicit,3,msg,,R9 continuazione elliptical
+14-03,14,14(1)(f),the second subparagraph of Article 49(1),14-01,49(1) second subpara,article49-1,explicit,3,msg,,"R10: subparagraph not modelled, resolved to the deepest existing node"
+14-04,14,14(2) chapeau,In addition to the information referred to in paragraph 1,14-04,14(1),article14-1,internal,1,msg,,R5
+14-05,14,14(2)(b),where the processing is based on point (f) of Article 6(1),14-05,6(1)(f),article6-1-f,explicit,1,msg,,
+14-06,14,14(2)(d),where the processing is based on point (a) of Article 6(1) or point (a) of Article 9(2),14-06,6(1)(a),article6-1-a,explicit,2,msg,,
+14-07,14,14(2)(d),point (a) of Article 9(2),14-06,9(2)(a),article9-2-a,explicit,2,msg,,
+14-08,14,14(2)(g),"automated decision-making, including profiling, referred to in Article 22(1) and (4)",14-08,22(1),article22-1,explicit,2,msg,,
+14-09,14,14(2)(g),Article 22(1) and (4),14-08,22(4),article22-4,explicit,2,msg,,R9 continuazione elliptical
+14-10,14,14(3) chapeau,the information referred to in paragraphs 1 and 2,14-10,14(1),article14-1,internal,2,msg,,R5
+14-11,14,14(3) chapeau,the information referred to in paragraphs 1 and 2,14-10,14(2),article14-2,internal,2,msg,,R5
+14-12,14,14(4),any relevant further information as referred to in paragraph 2,14-12,14(2),article14-2,internal,1,msg,,R5
+14-13,14,14(5) chapeau,Paragraphs 1 to 4 shall not apply,14-13,14(1),article14-1,internal,4,msg,,"R5; internal range of paragraphs, first occurrence"
+14-14,14,14(5) chapeau,Paragraphs 1 to 4 shall not apply,14-13,14(2),article14-2,internal,4,msg,,R5
+14-15,14,14(5) chapeau,Paragraphs 1 to 4 shall not apply,14-13,14(3),article14-3,internal,4,msg,,R5
+14-16,14,14(5) chapeau,Paragraphs 1 to 4 shall not apply,14-13,14(4),article14-4,internal,4,msg,,R5
+14-17,14,14(5)(b),subject to the conditions and safeguards referred to in Article 89(1),14-17,89(1),article89-1,explicit,1,msg,,
+14-18,14,14(5)(b),the obligation referred to in paragraph 1 of this Article,14-18,14(1),article14-1,internal,1,msg,,R5 canonical form con 'of this Article'
+15-01,15,15(1)(h),"automated decision-making, including profiling, referred to in Article 22(1) and (4)",15-01,22(1),article22-1,explicit,2,msg,,
+15-02,15,15(1)(h),Article 22(1) and (4),15-01,22(4),article22-4,explicit,2,msg,,"R9 elliptical continuation: third occurrence of the same formula, after 13-09 and 14-09"
+15-03,15,15(2),the appropriate safeguards pursuant to Article 46 relating to the transfer,15-03,46,article46,explicit,1,msg,,
+15-04,15,15(4),The right to obtain a copy referred to in paragraph 3,15-04,15(3),article15-3,internal,1,msg,,R5
+7-00,7,—,(no reference in the text),7-00,,,none,0,msg,READ,article read and checked against the official text: no reference
+16-00,16,—,(no reference in the text),16-00,,,none,0,msg,READ,article read and checked against the official text: no reference
+18-01,18,18(1)(d),the data subject has objected to processing pursuant to Article 21(1),18-01,21(1),article21-1,explicit,1,msg,,R1
+18-02,18,18(2),Where processing has been restricted under paragraph 1,18-02,18(1),article18-1,internal,1,msg,,R5
+18-03,18,18(3),who has obtained restriction of processing pursuant to paragraph 1,18-03,18(1),article18-1,internal,1,msg,,R5
+19-01,19,19,"carried out in accordance with Article 16, Article 17(1) and Article 18",19-01,16,article16,explicit,3,msg,,enumeration without ellipsis: the head is repeated before every target
+19-02,19,19,"Article 16, Article 17(1) and Article 18",19-01,17(1),article17-1,explicit,3,msg,,R1
+19-03,19,19,"Article 16, Article 17(1) and Article 18",19-01,18,article18,explicit,3,msg,,
+20-01,20,20(1)(a),the processing is based on consent pursuant to point (a) of Article 6(1) or point (a) of Article 9(2) or on a contract pursuant to point (b) of Article 6(1),20-01,6(1)(a),article6-1-a,explicit,3,msg,,
+20-02,20,20(1)(a),point (a) of Article 9(2),20-01,9(2)(a),article9-2-a,explicit,3,msg,,
+20-03,20,20(1)(a),on a contract pursuant to point (b) of Article 6(1),20-01,6(1)(b),article6-1-b,explicit,3,msg,,R9: third target; the head is repeated but the parser emits one edge per target article
+20-04,20,20(2),In exercising his or her right to data portability pursuant to paragraph 1,20-04,20(1),article20-1,internal,1,msg,,R5
+20-05,20,20(3),The exercise of the right referred to in paragraph 1 of this Article,20-05,20(1),article20-1,internal,1,msg,,"R5, canonical form"
+20-06,20,20(3),shall be without prejudice to Article 17,20-06,17,article17,explicit,1,msg,,
+20-07,20,20(4),The right referred to in paragraph 1,20-07,20(1),article20-1,internal,1,msg,,R5
+22-01,22,22(2) chapeau,Paragraph 1 shall not apply if the decision,22-01,22(1),article22-1,internal,1,msg,,R5
+22-02,22,22(3),In the cases referred to in points (a) and (c) of paragraph 2,22-02,22(2)(a),article22-2-a,internal,2,msg,,R5
+22-03,22,22(3),points (a) and (c) of paragraph 2,22-02,22(2)(c),article22-2-c,internal,2,msg,,R5
+22-04,22,22(4),Decisions referred to in paragraph 2,22-04,22(2),article22-2,internal,1,msg,,R5
+22-05,22,22(4),special categories of personal data referred to in Article 9(1),22-05,9(1),article9-1,explicit,1,msg,,R1
+22-06,22,22(4),unless point (a) or (g) of Article 9(2) applies,22-06,9(2)(a),article9-2-a,explicit,2,msg,,"R9: the parser emits a single edge to article9, already consumed by 22-05"
+22-07,22,22(4),point (a) or (g) of Article 9(2),22-06,9(2)(g),article9-2-g,explicit,2,msg,,R9 elliptical continuation
+23-01,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,12,article12,explicit,13,msg,,"range regolare espanso correttamente; the paragraph cites 12-22 twice, single row by convention"
+23-02,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,13,article13,explicit,13,msg,,
+23-03,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,14,article14,explicit,13,msg,,
+23-04,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,15,article15,explicit,13,msg,,
+23-05,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,16,article16,explicit,13,msg,,
+23-06,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,17,article17,explicit,13,msg,,
+23-07,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,18,article18,explicit,13,msg,,
+23-08,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,19,article19,explicit,13,msg,,
+23-09,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,20,article20,explicit,13,msg,,
+23-10,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,21,article21,explicit,13,msg,,
+23-11,23,23(1),"the scope of the obligations and rights provided for in Articles 12 to 22 and Article 34, as well as Article 5",23-01,22,article22,explicit,13,msg,,
+23-12,23,23(1),and Article 34,23-01,34,article34,explicit,13,msg,,
+23-13,23,23(1),as well as Article 5,23-01,5,article5,explicit,13,msg,,
+23-14,23,23(1)(h),in the cases referred to in points (a) to (e) and (g),23-14,23(1)(a),article23-1-a,internal,6,msg,,R5; internal range of points with an elliptical continuation on (g)
+23-15,23,23(1)(h),in the cases referred to in points (a) to (e) and (g),23-14,23(1)(b),article23-1-b,internal,6,msg,,R5
+23-16,23,23(1)(h),in the cases referred to in points (a) to (e) and (g),23-14,23(1)(c),article23-1-c,internal,6,msg,,R5
+23-17,23,23(1)(h),in the cases referred to in points (a) to (e) and (g),23-14,23(1)(d),article23-1-d,internal,6,msg,,R5
+23-18,23,23(1)(h),in the cases referred to in points (a) to (e) and (g),23-14,23(1)(e),article23-1-e,internal,6,msg,,R5
+23-19,23,23(1)(h),in the cases referred to in points (a) to (e) and (g),23-14,23(1)(g),article23-1-g,internal,6,msg,,R5
+23-20,23,23(2),any legislative measure referred to in paragraph 1,23-20,23(1),article23-1,internal,1,msg,,R5
+5-01,5,5(1)(b),"shall, in accordance with Article 89(1), not be considered to be incompatible with the initial purposes",5-01,89(1),article89-1,explicit,1,msg,,R1
+5-02,5,5(1)(e),statistical purposes in accordance with Article 89(1) subject to implementation of the appropriate technical and organisational measures,5-02,89(1),article89-1,explicit,1,msg,,R1
+5-03,5,5(2),"The controller shall be responsible for, and be able to demonstrate compliance with, paragraph 1",5-03,5(1),article5-1,internal,1,msg,,R5
+8-01,8,8(1),Where point (a) of Article 6(1) applies,8-01,6(1)(a),article6-1-a,explicit,1,msg,,R1
+8-02,8,8(3),Paragraph 1 shall not affect the general contract law of Member States,8-02,8(1),article8-1,internal,1,msg,,R5
+34-01,34,34(2),The communication to the data subject referred to in paragraph 1 of this Article,34-01,34(1),article34-1,internal,1,msg,,"R5, canonical form"
+34-02,34,34(2),"the information and measures referred to in points (b), (c) and (d) of Article 33(3)",34-02,33(3)(b),article33-3-b,explicit,3,msg,,an enumeration of three points: first occurrence in the sample
+34-03,34,34(2),"the information and measures referred to in points (b), (c) and (d) of Article 33(3)",34-02,33(3)(c),article33-3-c,explicit,3,msg,,
+34-04,34,34(2),"the information and measures referred to in points (b), (c) and (d) of Article 33(3)",34-02,33(3)(d),article33-3-d,explicit,3,msg,,
+34-05,34,34(3) chapeau,The communication to the data subject referred to in paragraph 1 shall not be required,34-05,34(1),article34-1,internal,1,msg,,R5
+34-06,34,34(3)(b),the high risk to the rights and freedoms of data subjects referred to in paragraph 1,34-06,34(1),article34-1,internal,1,msg,,R5
+34-07,34,34(4),decide that any of the conditions referred to in paragraph 3 are met,34-07,34(3),article34-3,internal,1,msg,,R5
+46-01,46,46(1),In the absence of a decision pursuant to Article 45(3),46-01,45(3),article45-3,explicit,1,msg,,
+46-02,46,46(2) chapeau,The appropriate safeguards referred to in paragraph 1 may be provided for,46-02,46(1),article46-1,internal,1,msg,,R5
+46-03,46,46(2)(b),binding corporate rules in accordance with Article 47,46-03,47,article47,explicit,1,msg,,
+46-04,46,46(2)(c),standard data protection clauses adopted by the Commission in accordance with the examination procedure referred to in Article 93(2),46-04,93(2),article93-2,explicit,1,msg,,
+46-05,46,46(2)(d),standard data protection clauses adopted by a supervisory authority and approved by the Commission pursuant to the examination procedure referred to in Article 93(2),46-05,93(2),article93-2,explicit,1,msg,,
+46-06,46,46(2)(e),an approved code of conduct pursuant to Article 40,46-06,40,article40,explicit,1,msg,,
+46-07,46,46(2)(f),an approved certification mechanism pursuant to Article 42,46-07,42,article42,explicit,1,msg,,
+46-08,46,46(3) chapeau,the appropriate safeguards referred to in paragraph 1 may also be provided for,46-08,46(1),article46-1,internal,1,msg,,R5
+46-09,46,46(4),The supervisory authority shall apply the consistency mechanism referred to in Article 63,46-09,63,article63,explicit,1,msg,,
+46-10,46,46(4),in the cases referred to in paragraph 3 of this Article,46-10,46(3),article46-3,internal,1,msg,,"R5, canonical form"
+46-11,46,46(5),Authorisations by a Member State or supervisory authority on the basis of Article 26(2) of Directive 95/46/EC,46-11,Article 26(2) of Directive 95/46/EC,,external,1,msg,OUT,"R11: external instrument, masked before the other rules run"
+46-12,46,46(5),Decisions adopted by the Commission on the basis of Article 26(4) of Directive 95/46/EC,46-12,Article 26(4) of Directive 95/46/EC,,external,1,msg,OUT,R11
+46-13,46,46(5),a Commission Decision adopted in accordance with paragraph 2 of this Article,46-13,46(2),article46-2,internal,1,msg,,R5; internal reference in the same sentence as two external ones
+47-01,47,47(1) chapeau,The competent supervisory authority shall approve binding corporate rules in accordance with the consistency mechanism set out in Article 63,47-01,63,article63,explicit,1,msg,,
+47-02,47,47(1)(c),fulfil the requirements laid down in paragraph 2,47-02,47(2),article47-2,internal,1,msg,,R5
+47-03,47,47(2) chapeau,The binding corporate rules referred to in paragraph 1 shall specify at least,47-03,47(1),article47-1,internal,1,msg,,R5
+47-04,47,47(2)(e),"the right not to be subject to decisions based solely on automated processing, including profiling in accordance with Article 22",47-04,22,article22,explicit,1,msg,,
+47-05,47,47(2)(e),the right to lodge a complaint with the competent supervisory authority and before the competent courts of the Member States in accordance with Article 79,47-05,79,article79,explicit,1,msg,,
+47-06,47,47(2)(g),"the provisions referred to in points (d), (e) and (f) of this paragraph",47-06,47(2)(d),article47-2-d,internal,3,msg,,"R5; points of the same paragraph, with ""of this paragraph"""
+47-07,47,47(2)(g),"the provisions referred to in points (d), (e) and (f) of this paragraph",47-06,47(2)(e),article47-2-e,internal,3,msg,,R5
+47-08,47,47(2)(g),"the provisions referred to in points (d), (e) and (f) of this paragraph",47-06,47(2)(f),article47-2-f,internal,3,msg,,R5
+47-09,47,47(2)(g),in addition to the information referred to in Articles 13 and 14,47-09,13,article13,explicit,2,msg,,
+47-10,47,47(2)(g),in addition to the information referred to in Articles 13 and 14,47-09,14,article14,explicit,2,msg,,
+47-11,47,47(2)(h),the tasks of any data protection officer designated in accordance with Article 37,47-11,37,article37,explicit,1,msg,,an Italian compilation used in the first reading gave Art. 35 here; corrected against the EUR-Lex consolidated text and the English text
+47-12,47,47(2)(j),communicated to the person or entity referred to in point (h),47-12,47(2)(h),article47-2-h,internal,1,msg,,"R5; point of the same paragraph without ""of this paragraph"""
+47-13,47,47(2)(l),the results of verifications of the measures referred to in point (j),47-13,47(2)(j),article47-2-j,internal,1,msg,,R5; same
+47-14,47,47(3),binding corporate rules within the meaning of this Article,47-14,47,article47,internal,1,msg,OUT,"self-referential reference to the whole article (""within the meaning of this Article""), same form as 92(1): the target is the clause own container and would include the clause. Deliberately not produced; to be decided with R3"
+47-15,47,47(3),Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 93(2),47-15,93(2),article93-2,explicit,1,msg,,
+49-01,49,49(1),In the absence of an adequacy decision pursuant to Article 45(3),49-01,45(3),article45-3,explicit,2,msg,,
+49-02,49,49(1),or of appropriate safeguards pursuant to Article 46,49-01,46,article46,explicit,2,msg,,
+49-03,49,49(1) second subpara,Where a transfer could not be based on a provision in Article 45 or 46,49-03,45,article45,explicit,2,msg,,
+49-04,49,49(1) second subpara,a provision in Article 45 or 46,49-03,46,article46,explicit,2,msg,,"R9 elliptical continuation: ""or 46"" omits the head"
+49-05,49,49(1) second subpara,none of the derogations for a specific situation referred to in the first subparagraph of this paragraph is applicable,49-05,49(1) first subpara,article49-1,internal,1,msg,OUT,"self-reference: source and target are both article49-1 (the subparagraph is not modelled, R10). A self-loop carries no information: excluded by construction, not counted as a loss"
+49-06,49,49(1) second subpara,in addition to providing the information referred to in Articles 13 and 14,49-06,13,article13,explicit,2,msg,,
+49-07,49,49(1) second subpara,Articles 13 and 14,49-06,14,article14,explicit,2,msg,,
+49-08,49,49(2),A transfer pursuant to point (g) of the first subparagraph of paragraph 1,49-08,49(1)(g),article49-1-g,internal,1,msg,,NEW FORM: a point qualified by a subparagraph. The node exists; the rules resolve to the paragraph
+49-09,49,49(3),"Points (a), (b) and (c) of the first subparagraph of paragraph 1",49-09,49(1)(a),article49-1-a,internal,3,msg,,"NEW FORM, an enumeration of three points qualified by a subparagraph"
+49-10,49,49(3),"Points (a), (b) and (c) of the first subparagraph of paragraph 1",49-09,49(1)(b),article49-1-b,internal,3,msg,,
+49-11,49,49(3),"Points (a), (b) and (c) of the first subparagraph of paragraph 1",49-09,49(1)(c),article49-1-c,internal,3,msg,,
+49-12,49,49(3),and the second subparagraph thereof,49-12,49(1) second subpara,article49-1,internal,1,msg,,"R10: subparagraph not modelled, resolved to the paragraph"
+49-13,49,49(4),The public interest referred to in point (d) of the first subparagraph of paragraph 1,49-13,49(1)(d),article49-1-d,internal,1,msg,,NEW FORM
+49-14,49,49(6),the suitable safeguards referred to in the second subparagraph of paragraph 1 of this Article,49-14,49(1) second subpara,article49-1,internal,1,msg,,R10
+49-15,49,49(6),in the records referred to in Article 30,49-15,30,article30,explicit,1,msg,,
+92-01,92,92(1),The power to adopt delegated acts is conferred on the Commission subject to the conditions laid down in this Article,92-01,92,article92,internal,1,msg,OUT,"self-referential reference to the whole article, same form as 47(3): the target is the clause own container. Deliberately not produced, see the note on R3"
+92-02,92,92(2),The delegation of power referred to in Article 12(8) and Article 43(8),92-02,12(8),article12-8,explicit,2,msg,,enumeration with the head repeated before every target
+92-03,92,92(2),Article 12(8) and Article 43(8),92-02,43(8),article43-8,explicit,2,msg,,
+92-04,92,92(3),The delegation of power referred to in Article 12(8) and Article 43(8),92-04,12(8),article12-8,explicit,2,msg,,
+92-05,92,92(3),Article 12(8) and Article 43(8),92-04,43(8),article43-8,explicit,2,msg,,
+92-06,92,92(5),The delegation of power referred to in Article 12(8) and Article 43(8),92-06,12(8),article12-8,explicit,2,msg,,
+92-07,92,92(5),Article 12(8) and Article 43(8),92-06,43(8),article43-8,explicit,2,msg,,

@@ -1,0 +1,17 @@
+# Python libraries of the experimental pipeline on Colab (see README.md).
+# Versions installed on 15 October 2026; those recorded in the manifests of the runs
+# of 14 October (neo4j, sentence-transformers, transformers, torch) are the same.
+# torch is pinned without its local label (+cpu, +cu130), so the same line holds on
+# the CPU and on the GPU runtime. accelerate and bitsandbytes serve the generation
+# (4-bit loading of Gemma 4) and are unused on the CPU runtime.
+accelerate==1.15.0
+bitsandbytes==0.50.2
+huggingface_hub==1.33.0
+neo4j==6.4.0
+numpy==2.1.3
+PyYAML==6.0.3
+safetensors==0.8.0
+sentence-transformers==6.1.0
+tokenizers==0.23.2
+torch==2.11.0
+transformers==5.18.0

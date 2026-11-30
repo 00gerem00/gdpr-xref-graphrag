@@ -1,0 +1,103 @@
+id,article,source_clause,formula_en,formula_id,target_cited,target_node_expected,dep_type,enum_size,source_of_row,status,notes
+2-01,2,2(2)(b),in the course of an activity which falls outside the scope of Union law ... Chapter 2 of Title V of the TEU,2-01,Title V TEU,,external,1,msg,OUT,treaty: outside the Regulation
+2-02,2,2(3),Regulation (EC) No 45/2001 applies,2-02,Regulation (EC) No 45/2001,,external,1,msg,OUT,
+2-03,2,2(3),shall be adapted to the principles and rules of this Regulation in accordance with Article 98,2-03,98,article98,explicit,1,msg,,
+2-04,2,2(4),without prejudice to the application of Directive 2000/31/EC,2-04,Directive 2000/31/EC,,external,1,msg,OUT,
+2-05,2,2(4),the liability rules of intermediary service providers in Articles 12 to 15 of that Directive,2-05,Articles 12 to 15 of Directive 2000/31/EC,,external,1,msg,OUT,"a range of articles of ANOTHER instrument: R11 must exclude it, or it yields edges to Arts. 12-15 of the GDPR"
+31-01,31,—,(no reference in the text),31-01,,,none,0,msg,READ,article read and checked against the official text: no reference
+43-01,43,43(1),Without prejudice to the tasks and powers of the competent supervisory authority under Articles 57 and 58,43-01,57,article57,explicit,2,msg,,
+43-02,43,43(1),Articles 57 and 58,43-01,58,article58,explicit,2,msg,,
+43-03,43,43(1),to exercise its powers pursuant to point (h) of Article 58(2),43-03,58(2)(h),article58-2-h,explicit,1,msg,,
+43-04,43,43(1)(a),the supervisory authority which is competent pursuant to Article 55 or 56,43-04,55,article55,explicit,2,msg,,
+43-05,43,43(1)(a),Article 55 or 56,43-04,56,article56,explicit,2,msg,,R9 elliptical continuation
+43-06,43,43(1)(b),the national accreditation body named in accordance with Regulation (EC) No 765/2008,43-06,Regulation (EC) No 765/2008,,external,1,msg,OUT,
+43-07,43,43(1)(b),additional requirements established by the supervisory authority which is competent pursuant to Article 55 or 56,43-07,55,article55,explicit,2,msg,,
+43-08,43,43(1)(b),Article 55 or 56,43-07,56,article56,explicit,2,msg,,R9 elliptical continuation
+43-09,43,43(2),Certification bodies referred to in paragraph 1 shall be accredited in accordance with that paragraph,43-09,43(1),article43-1,internal,1,msg,,"the paragraph cites the target twice, the second anaphorically (""that paragraph""): single row by convention"
+43-10,43,43(2)(b),undertaken to respect the criteria referred to in Article 42(5),43-10,42(5),article42-5,explicit,1,msg,,
+43-11,43,43(2)(b),approved by the supervisory authority which is competent pursuant to Article 55 or 56,43-11,55,article55,explicit,2,msg,,
+43-12,43,43(2)(b),Article 55 or 56,43-11,56,article56,explicit,2,msg,,R9 elliptical continuation
+43-13,43,43(2)(b),or by the Board pursuant to Article 63,43-13,63,article63,explicit,1,msg,,
+43-14,43,43(3),The accreditation of certification bodies as referred to in paragraphs 1 and 2 of this Article,43-14,43(1),article43-1,internal,2,msg,,
+43-15,43,43(3),paragraphs 1 and 2 of this Article,43-14,43(2),article43-2,internal,2,msg,,
+43-16,43,43(3),approved by the supervisory authority which is competent pursuant to Article 55 or 56,43-16,55,article55,explicit,2,msg,,
+43-17,43,43(3),Article 55 or 56,43-16,56,article56,explicit,2,msg,,R9 elliptical continuation
+43-18,43,43(3),or by the Board pursuant to Article 63,43-18,63,article63,explicit,1,msg,,
+43-19,43,43(3),In the case of accreditation pursuant to point (b) of paragraph 1 of this Article,43-19,43(1)(b),article43-1-b,internal,1,msg,,form already seen in Art. 49: a point of a paragraph given by number
+43-20,43,43(3),those requirements shall complement those envisaged in Regulation (EC) No 765/2008,43-20,Regulation (EC) No 765/2008,,external,1,msg,OUT,
+43-21,43,43(4),Certification bodies referred to in paragraph 1 shall be responsible for the proper assessment,43-21,43(1),article43-1,internal,1,msg,,
+43-22,43,43(4),provided that the certification body meets the requirements set out in this Article,43-22,43,article43,internal,1,msg,OUT,"self-referential reference to the whole article (""requirements set out in this Article""), same form as 47(3) and 92(1) in the development sample (rows 47-14 and 92-01): the target is the clause own container. Deliberately not produced; to be decided with R3. Added on 5 October 2026, after the blind reading and the measurement, found while searching the whole Regulation for ""this Article""; outside the metrics, so the figure of record is unaffected"
+43-23,43,43(5),The certification body referred to in paragraph 1 shall provide the competent supervisory authority,43-23,43(1),article43-1,internal,1,msg,,
+43-24,43,43(6),The requirements referred to in paragraph 3 of this Article,43-24,43(3),article43-3,internal,1,msg,,"R5, canonical form"
+43-25,43,43(6),and the criteria referred to in Article 42(5),43-25,42(5),article42-5,explicit,1,msg,,
+43-26,43,43(7),Without prejudice to Chapter VIII,43-26,Chapter VIII,,chapter,1,msg,,"chapter reference, counted as one reference since 28 September 2026; expanded to Arts 77-84 (cites_chapter)"
+43-27,43,43(7),revoke an accreditation of a certification body pursuant to paragraph 1 of this Article,43-27,43(1),article43-1,internal,1,msg,,"R5, canonical form"
+43-28,43,43(8),the power to adopt delegated acts in accordance with Article 92,43-28,92,article92,explicit,1,msg,,
+43-29,43,43(8),the requirements to be taken into account for the data protection certification mechanisms referred to in Article 42(1),43-29,42(1),article42-1,explicit,1,msg,,
+43-30,43,43(9),adopted in accordance with the examination procedure set out in Article 93(2),43-30,93(2),article93-2,explicit,1,msg,,
+56-01,56,56(1),Without prejudice to Article 55,56-01,55,article55,explicit,1,msg,,
+56-02,56,56(1),in accordance with the procedure provided in Article 60,56-02,60,article60,explicit,1,msg,,
+56-03,56,56(2),By derogation from paragraph 1,56-03,56(1),article56-1,internal,1,msg,,
+56-04,56,56(3),In the cases referred to in paragraph 2 of this Article,56-04,56(2),article56-2,internal,1,msg,,"R5, canonical form"
+56-05,56,56(3),handle the case in accordance with the procedure provided in Article 60,56-05,60,article60,explicit,1,msg,,
+56-06,56,56(4),the procedure referred to in Article 60 shall apply,56-06,60,article60,explicit,1,msg,,
+56-07,56,56(4),when preparing the draft decision referred to in Article 60(3),56-07,60(3),article60-3,explicit,1,msg,,
+56-08,56,56(5),the supervisory authority which informed the lead supervisory authority shall handle it according to Articles 61 and 62,56-08,61,article61,explicit,2,msg,,
+56-09,56,56(5),Articles 61 and 62,56-08,62,article62,explicit,2,msg,,
+65-01,65,65(1)(a),"where, in a case referred to in Article 60(4)",65-01,60(4),article60-4,explicit,1,msg,,
+65-02,65,65(1)(c),where a competent supervisory authority does not request the opinion of the Board in the cases referred to in Article 64(1),65-02,64(1),article64-1,explicit,1,msg,,
+65-03,65,65(1)(c),or does not follow the opinion of the Board issued under Article 64,65-03,64,article64,explicit,1,msg,,
+65-04,65,65(2),The decision referred to in paragraph 1,65-04,65(1),article65-1,internal,1,msg,,the paragraph cites the target twice: single row by convention
+65-05,65,65(3),within the periods referred to in paragraph 2,65-05,65(2),article65-2,internal,1,msg,,"same, two occurrences"
+65-06,65,65(4),submitted to the Board under paragraph 1,65-06,65(1),article65-1,internal,1,msg,,
+65-07,65,65(4),during the periods referred to in paragraphs 2 and 3,65-07,65(2),article65-2,internal,2,msg,,
+65-08,65,65(4),paragraphs 2 and 3,65-07,65(3),article65-3,internal,2,msg,,
+65-09,65,65(5),the decision referred to in paragraph 1,65-09,65(1),article65-1,internal,1,msg,,
+65-10,65,65(5),after the supervisory authority has notified the final decision referred to in paragraph 6,65-10,65(6),article65-6,internal,1,msg,,
+65-11,65,65(6),on the basis of the decision referred to in paragraph 1 of this Article,65-11,65(1),article65-1,internal,1,msg,,"R5, canonical form; the paragraph cites 65(1) three times"
+65-12,65,65(6),shall be adopted pursuant to Article 60(7),65-12,60(7),article60-7,explicit,3,msg,,
+65-13,65,65(6),"Article 60(7), (8) and (9)",65-12,60(8),article60-8,explicit,3,msg,,R9 elliptical continuation
+65-14,65,65(6),"Article 60(7), (8) and (9)",65-12,60(9),article60-9,explicit,3,msg,,R9 elliptical continuation
+65-15,65,65(6),published on the website of the Board in accordance with paragraph 5 of this Article,65-15,65(5),article65-5,internal,1,msg,,"R5, canonical form"
+70-01,70,70(1)(a),in the cases provided for in Articles 64 and 65,70-01,64,article64,explicit,2,msg,,
+70-02,70,70(1)(a),Articles 64 and 65,70-01,65,article65,explicit,2,msg,,
+70-03,70,70(1)(d),"erasure of links, copies or replications of personal data referred to in Article 17(2)",70-03,17(2),article17-2,explicit,1,msg,,
+70-04,70,70(1)(f),in accordance with point (e) of this paragraph,70-04,70(1)(e),article70-1-e,internal,1,msg,,"reference to a point of the same paragraph, ""of this paragraph"": recurs in six points of 70(1)"
+70-05,70,70(1)(f),referred to in Article 22(2),70-05,22(2),article22-2,explicit,1,msg,,
+70-06,70,70(1)(g),in accordance with point (e) of this paragraph,70-06,70(1)(e),article70-1-e,internal,1,msg,,
+70-07,70,70(1)(g),referred to in Article 33(1),70-07,33(1),article33-1,explicit,2,msg,,
+70-08,70,70(1)(h),in accordance with point (e) of this paragraph,70-08,70(1)(e),article70-1-e,internal,1,msg,,
+70-09,70,70(1)(h),referred to in Article 34(1),70-09,34(1),article34-1,explicit,1,msg,,
+70-10,70,70(1)(i),in accordance with point (e) of this paragraph,70-10,70(1)(e),article70-1-e,internal,1,msg,,
+70-11,70,70(1)(i),referred to in Article 47,70-11,47,article47,explicit,1,msg,,
+70-12,70,70(1)(j),in accordance with point (e) of this paragraph,70-12,70(1)(e),article70-1-e,internal,1,msg,,
+70-13,70,70(1)(j),referred to in Article 49(1),70-13,49(1),article49-1,explicit,1,msg,,
+70-14,70,70(1)(m),in accordance with point (e) of this paragraph,70-14,70(1)(e),article70-1-e,internal,1,msg,,
+70-15,70,70(1)(m),referred to in Article 54(2),70-15,54(2),article54-2,explicit,1,msg,,
+70-16,70,70(1)(g),the undue delay referred to in Article 33(1) and (2),70-07,33(2),article33-2,explicit,2,msg,,R9 elliptical continuation
+70-17,70,70(1)(k),"concerning the application of measures referred to in Article 58(1), (2) and (3)",70-17,58(1),article58-1,explicit,3,msg,,
+70-18,70,70(1)(k),"Article 58(1), (2) and (3)",70-17,58(2),article58-2,explicit,3,msg,,R9 elliptical continuation
+70-19,70,70(1)(k),"Article 58(1), (2) and (3)",70-17,58(3),article58-3,explicit,3,msg,,R9 elliptical continuation
+70-20,70,70(1)(k),the setting of administrative fines pursuant to Article 83,70-20,83,article83,explicit,1,msg,,
+70-21,70,70(1)(l),"the guidelines, recommendations and best practices referred to in points (e) and    (f)",70-21,70(1)(e),article70-1-e,internal,2,msg,,"CLAUSE DIVERGENT from the consolidated text: corrigendum C1 removed this reference, and the consolidated text of this point cites nothing. Annotated against the corpus text, which is what the systems read. Points of the same paragraph, without ""of this paragraph"""
+70-22,70,70(1)(l),points (e) and (f),70-21,70(1)(f),article70-1-f,internal,2,msg,,"same, divergent clause"
+70-23,70,70(1)(n),data protection seals and marks pursuant to Articles 40 and 42,70-23,40,article40,explicit,2,msg,,
+70-24,70,70(1)(n),Articles 40 and 42,70-23,42,article42,explicit,2,msg,,
+70-25,70,70(1)(o),carry out the accreditation of certification bodies and its periodic review pursuant to Article 43,70-25,43,article43,explicit,3,msg,,"CLAUSE DIVERGENT from the consolidated text: corrigendum C1 rewrote this point. The consolidated text cites 42(5), 42(8), 42(7). Annotated against the corpus text, which is what the systems read"
+70-26,70,70(1)(o),maintain a public register of accredited bodies pursuant to Article 43(6),70-25,43(6),article43-6,explicit,3,msg,,"same, divergent clause"
+70-27,70,70(1)(o),of the accredited controllers or processors established in third countries pursuant to Article 42(7),70-25,42(7),article42-7,explicit,3,msg,,"same, divergent clause"
+70-28,70,70(1)(p),specify the requirements referred to in Article 43(3),70-28,43(3),article43-3,explicit,2,msg,,"CLAUSE DIVERGENT from the consolidated text: here the corpus reads ""under Article 42"", the consolidated text ""referred to in Article 43"""
+70-29,70,70(1)(p),with a view to the accreditation of certification bodies under Article 42,70-28,42,article42,explicit,2,msg,,"same, divergent clause"
+70-30,70,70(1)(q),an opinion on the certification requirements referred to in Article 43(8),70-30,43(8),article43-8,explicit,1,msg,,
+70-31,70,70(1)(r),an opinion on the icons referred to in Article 12(7),70-31,12(7),article12-7,explicit,1,msg,,
+70-32,70,70(1)(t),pursuant to the consistency mechanism referred to in Article 64(1),70-32,64(1),article64-1,explicit,1,msg,,
+70-33,70,70(1)(t),on matters submitted pursuant to Article 64(2),70-33,64(2),article64-2,explicit,1,msg,,
+70-34,70,70(1)(t),to issue binding decisions pursuant to Article 65,70-34,65,article65,explicit,1,msg,,
+70-35,70,70(1)(t),including in cases referred to in Article 66,70-35,66,article66,explicit,1,msg,,
+70-36,70,70(1)(x),codes of conduct drawn up at Union level pursuant to Article 40(9),70-36,40(9),article40-9,explicit,1,msg,,
+70-37,70,70(3),to the Commission and to the committee referred to in Article 93,70-37,93,article93,explicit,1,msg,,
+70-38,70,70(4),Without prejudice to Article 76,70-38,76,article76,explicit,1,msg,,
+76-01,76,76(2),"Access to documents submitted to members of the Board, experts and representatives of third parties shall be governed by Regulation (EC) No 1049/2001",76-01,Regulation (EC) No 1049/2001,,external,1,msg,OUT,external instrument: masked by R11
+81-01,81,—,(no reference in the text),81-01,,,none,0,msg,READ,article read and checked against the official text: no reference
+86-01,86,—,(no reference in the text),86-01,,,none,0,msg,READ,article read and checked against the official text: no reference to a unit (the Regulation as a whole is named but not recorded)
+88-01,88,88(3),Each Member State shall notify to the Commission those provisions of its law which it adopts pursuant to paragraph 1,88-01,88(1),article88-1,internal,1,msg,,

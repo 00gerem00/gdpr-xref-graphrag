@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-10-30T10:16:23+00:00",
+  "git_commit": "f2d33c177b059d9520be182bee7d9d0eafe66e3c",
+  "questions_sha256": "6c3a0172b141342a0c6a0463fa995da035ed73656034315ccf778f3d75136d99",
+  "chunks_dir": "/content/drive/MyDrive/tesi-graphrag/outputs/chunks_v1",
+  "source_retrieval": "outputs/retrieval_rr",
+  "rerank_scores": "outputs/rerank_scores_v1",
+  "depths": [
+    15
+  ],
+  "configs": {
+    "V-rr15": {
+      "kind": "V",
+      "ranking": "rerank",
+      "k": 15
+    },
+    "G-rr15": {
+      "kind": "G",
+      "ranking": "rerank",
+      "first": 10,
+      "added": 5,
+      "seeds": 5,
+      "per_reference": 1,
+      "candidates": "reranker score",
+      "chapters": true,
+      "directions": [
+        "out",
+        "in"
+      ],
+      "fill": "reranker ranking"
+    }
+  }
+}

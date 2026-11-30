@@ -1,0 +1,129 @@
+# Parts of C that express each link of the dependency chains.
+#
+# Rule. A part P expresses the link A-B when the truth of P, for the facts of the
+# question, depends on reading A and B together: P states an element, condition,
+# exception, limit, form or consequence that one provision brings into the other
+# through the citation (for an implicit link, through the relation the source states),
+# or a conclusion that the source draws from applying A and B jointly. P does not
+# express the link when it would be equally supported by one of the two provisions
+# read in isolation. Parts judged on contradiction are never mapped. The smallest set
+# of parts that expresses the link is mapped; a link with no such part has parts: null.
+# A link is counted as used by an answer, as an operational indicator, when every
+# part mapped to it is stated. The indicator records what the answer expresses, not
+# whether the generator combined the two provisions in producing it.
+# Strength. direct: the parts state what the link carries, so that a reader of the
+# parts alone can tell what each provision contributes; indirect: the parts state only
+# a conclusion whose correctness presupposes the link. Test: if, with one of the two
+# provisions removed, the parts would lose an element they state, direct; if they
+# would lose only the correctness of their outcome, indirect.
+# In the thesis (Section 4.6.4 and Appendix C), the direct links are the links
+# analysed; indirect links and links with parts: null are excluded.
+# Applications of the rule:
+# - what one provision brings is stated only in parts judged on contradiction, and the
+#   other parts hold on the other provision alone: null (Q005 link 2, Q007 link 1);
+# - a part states a rule that applies only under a condition supplied by the other
+#   provision, presupposing it without stating it: mapped, indirect (Q005 link 1,
+#   Q009 link 2);
+# - implicit link: a part stating the conclusion the source draws from reading the two
+#   provisions together is mapped, if it would not hold on one of them alone (Q006
+#   link 2);
+# - a generic expression covering several provisions of the same article does not show
+#   what any one of them contributes: indirect at most (Q012);
+# - when each part states one side only, the set of parts that together states both
+#   sides is mapped, direct (Q019, Q028, Q037); a part that states one side and leaves
+#   the other unstated is indirect (Q020 link 1, Q040 link 2); a verdict that would
+#   hold on either provision alone is not mapped.
+# Links are listed in the order of the dependency chain of questions.yaml; from and to
+# are checked against it by hand_results.py.
+
+Q001:
+  - {link: 1, from: "Art. 17(1)(c)", to: "Art. 21(1)", parts: [1], strength: indirect, note: "refusing erasure as well as stopping: erasure under 17(1)(c) depends on the outcome of the objection under 21(1)"}
+  - {link: 2, from: "Art. 21(1)", to: "Art. 6(1)(f)", parts: [2], strength: indirect, note: "the burden of compelling grounds arises because the processing rests on legitimate interest"}
+Q002:
+  - {link: 1, from: "Art. 89(2)", to: "Art. 89(1)", parts: [1, 3], strength: direct, note: "Part 1 gives the 89(2) national derogation and part 3 the 89(1) safeguards it is made subject to; part 3 alone would read as 89(1) on its own."}
+Q003:
+  - {link: 1, from: "Art. 12(1)", to: "Art. 13", parts: [3, 4, 5], strength: direct, note: "Parts 3-4 state the Art. 13(1)(c) content (purpose, legal basis), part 5 the Art. 12(1) form that applies to it; part 5 alone speaks of the information only generically."}
+Q005:
+  - {link: 1, from: "Art. 15(1)(h)", to: "Art. 22(1)", parts: [1], strength: indirect, note: "The duty to explain the logic (15(1)(h)) presupposes that the rating is a 22(1) decision, which part 1 does not state."}
+  - {link: 2, from: "Art. 15", to: "Art. 12(1)", parts: null, strength: null, note: "What 12(1) brings, the intelligible form of the explanation, is stated only in parts 2-3, judged on contradiction; part 1 is the content of 15(1)(h) alone."}
+Q006:
+  - {link: 1, from: "Art. 17(3)(c)", to: "Art. 9(2)(h)", parts: [2, 3, 4], strength: direct, note: "Part 2 states the Art. 17(3)(c) exception, parts 3-4 the Art. 9(2)(h) conditions (necessity for managing health care services, basis in law) it imports by citation."}
+  - {link: 2, from: "Art. 9(2)(h)", to: "Art. 6(1)(f)", parts: [1], strength: indirect, note: "No part mentions an Art. 6 basis; the refusal is correct only if retention is lawful under 6(1)(f) together with 9(2)(h), as the source holds."}
+Q007:
+  - {link: 1, from: "Art. 12(1)", to: "Art. 13", parts: null, strength: null, note: "What 12(1) brings, the form of the information (oral information), is stated only in part 5, judged on contradiction; parts 1-4 hold on Art. 13 alone."}
+Q008:
+  - {link: 1, from: "Art. 34(2)", to: "Art. 33(3)(b)", parts: [2], strength: direct, note: "element of 33(3)(b) required in the communication by 34(2)"}
+  - {link: 2, from: "Art. 34(2)", to: "Art. 33(3)(c)", parts: [3], strength: direct, note: "element of 33(3)(c) required by 34(2)"}
+  - {link: 3, from: "Art. 34(2)", to: "Art. 33(3)(d)", parts: [4], strength: direct, note: "element of 33(3)(d) required by 34(2)"}
+Q009:
+  - {link: 1, from: "Art. 12(2)", to: "Art. 11(2)", parts: [1, 2], strength: direct, note: "Part 1 gives the 12(2) rule that it may refuse only on showing it cannot identify; part 2 gives the 11(2) additional information it may not reject."}
+  - {link: 2, from: "Art. 11(2)", to: "Art. 11(1)", parts: [1], strength: indirect, note: "The rule of part 1 (12(2) with 11(2)) applies only in the cases of 11(1), which part 1 presupposes without stating."}
+Q010:
+  - {link: 1, from: "Art. 13(2)(f)", to: "Art. 22(1)", parts: [1, 2, 3, 4], strength: direct, note: "Parts 1-3 state the Art. 13(2)(f) information duties, part 4 states the Art. 22(1) qualification that triggers them and the relation (this is because)."}
+Q011:
+  - {link: 1, from: "Art. 15", to: "Art. 12(5)", parts: [4], strength: direct, note: "12(5) applied to the request under 15(1)(c)"}
+Q012:
+  - {link: 1, from: "Art. 13(4)", to: "Art. 13(1)", parts: [3], strength: indirect, note: "Supplementing only what she lacks is the 13(4) insofar limit applied to Art. 13 information, but the 13(1) items are not named."}
+  - {link: 2, from: "Art. 13(4)", to: "Art. 13(2)", parts: [3], strength: indirect, note: "Same outcome as link 1; nothing distinguishes the 13(2)(a) element."}
+Q013:
+  - {link: 1, from: "Art. 14(5)(b)", to: "Art. 89(1)", parts: [2, 3], strength: direct, note: "Part 2 states the Art. 14(5)(b) disproportionate-effort exemption, part 3 the Art. 89(1) conditions and safeguards that still apply on top of it."}
+Q014:
+  - {link: 1, from: "Art. 9(2)(f)", to: "Art. 6(1)(f)", parts: [2], strength: direct, note: "C states the joint application: legitimate interest in conjunction with the exception for legal claims"}
+Q015:
+  - {link: 1, from: "Art. 15(3)", to: "Art. 15(4)", parts: [2], strength: direct, note: "Part 2 applies the 15(4) limit to the 15(3) copy by anonymising others; part 3 also expresses it."}
+Q016:
+  - {link: 1, from: "Art. 9(1)", to: "Art. 9(2)(a)", parts: [4], strength: direct, note: "Part 4 states the 9(1) unlawfulness unless every guest meets the 9(2)(a) explicit-consent exception."}
+Q017:
+  - {link: 1, from: "Art. 22(1)", to: "Art. 22(2)", parts: [1, 3], strength: direct, note: "prohibited unless an exception applies; the exception of 22(2)(a) applied"}
+Q018:
+  - {link: 1, from: "Art. 48", to: "Chapter V", parts: [1], strength: indirect, note: "Part 1 (another ground needed) presupposes the Art. 48 rule that the foreign request is not itself a ground, which is stated only in contradiction part 2; part 3 holds on Art. 46(2)(a) alone and adds no Art. 48 side."}
+Q019:
+  - {link: 1, from: "Art. 14(1)", to: "Art. 14(2)", parts: [3, 4, 5], strength: direct, note: "joint application: the information of 14(1) (purposes, legal basis) and, in addition, of 14(2) (source)"}
+Q020:
+  - {link: 1, from: "Art. 7(3)", to: "Art. 17(1)(b)", parts: [2], strength: indirect, note: "Part 2 states the 17(1)(b) erasure and its exception; the withdrawal under 7(3) that triggers it is not stated."}
+  - {link: 2, from: "Art. 17(1)(b)", to: "Art. 6(1)(b)", parts: [4], strength: indirect, note: "the contract data: the shop must assess continued processing; part 3 is judged on contradiction"}
+Q021:
+  - {link: 1, from: "Art. 33(2)", to: "Art. 33(1)", parts: [3], strength: direct, note: "the controller becomes aware, for 33(1), once the processor has informed it under 33(2)"}
+Q022:
+  - {link: 1, from: "Art. 21(1)", to: "Art. 12(4)", parts: [1], strength: direct, note: "treated as an objection, so the reply must give the reasons for not acting"}
+Q023:
+  - {link: 1, from: "Art. 15(3)", to: "Art. 15(4)", parts: [2, 3], strength: direct, note: "Part 2 states the Art. 15(3) right to a copy, part 3 the Art. 15(4) limitation and why it does not restrict that copy here."}
+  - {link: 2, from: "Art. 15", to: "Art. 12(1)", parts: null, strength: null, note: "No part states an Art. 12(1) element (form or means of communication); part 1 holds on the Art. 15(3) right to a copy alone, since listening at the premises is not a copy."}
+Q024:
+  - {link: 1, from: "Art. 21(2)", to: "Art. 17(1)(c)", parts: [2], strength: direct, note: "objection to direct marketing leads to the obligation to erase"}
+Q025:
+  - {link: 1, from: "Art. 12(6)", to: "Art. 5(1)(c)", parts: [2, 4], strength: direct, note: "Part 2 states the Art. 12(6) power to request identity information, part 4 the conclusion the source draws from reading it with Art. 5(1)(c) (ID copy for verification infringes minimisation)."}
+Q026:
+  - {link: 1, from: "Art. 17(1)(a)", to: "Art. 5(1)(c)", parts: [3], strength: indirect, note: "Part 3 states the Art. 5(1)(c) side and that it cannot justify not complying; the erasure ground of Art. 17(1)(a) appears only as a generic 'not complying'."}
+  - {link: 2, from: "Art. 17(1)(a)", to: "Art. 6(1)(b)", parts: [2], strength: indirect, note: "Part 2 states the conclusion drawn jointly (deletion request ends the contract, so the Art. 6(1)(b) basis ceases), but the Art. 17(1)(a) ground (data no longer necessary for the purpose) is not itself stated."}
+Q027:
+  - {link: 1, from: "Art. 6(1)(c)", to: "Art. 6(3)", parts: [2], strength: direct, note: "the law imposing the obligation must be proportionate"}
+Q028:
+  - {link: 1, from: "Art. 10", to: "Art. 6(1)", parts: [3, 4], strength: direct, note: "joint application: the safeguards of Art. 10 and the necessity of 6(1)(e)"}
+Q029:
+  - {link: 1, from: "Art. 3(2)", to: "Art. 27(1)", parts: [1, 2], strength: direct, note: "the representative of 27(1) is required because 3(2)(b) applies"}
+Q030:
+  - {link: 1, from: "Art. 49(1)(d)", to: "Art. 49(4)", parts: [2, 3], strength: direct, note: "Part 2 states the Art. 49(4) recognition requirement for the public interest, part 3 ties it to transfers for important public-interest purposes of Art. 49(1)(d)."}
+Q031:
+  - {link: 1, from: "Art. 58(2)(g)", to: "Art. 17", parts: [1, 2], strength: direct, note: "Part 1 states the Art. 17(1)(d) standalone obligation to erase unlawfully processed data, part 2 the Art. 58(2)(g) power to order erasure of its own motion that rests on it."}
+Q032:
+  - {link: 1, from: "Art. 6(1)(f)", to: "Art. 13(1)(d)", parts: [1, 2], strength: direct, note: "Part 1 states the Art. 6(1)(f) basis, part 2 the Art. 13(1)(d) duty to inform of that interest at collection, which applies only where that basis is relied on."}
+Q033:
+  - {link: 1, from: "Art. 20(2)", to: "Art. 20(1)", parts: [2, 3], strength: direct, note: "direct transmission only in exercising 20(1), which covers only data provided by him"}
+Q034:
+  - {link: 1, from: "Art. 9(2)(h)", to: "Art. 9(3)", parts: [2, 3], strength: direct, note: "Cumulation: part 2 states the Art. 9(2)(h) working-capacity exception, part 3 the Art. 9(3) secrecy condition that applies on top of it."}
+Q035:
+  - {link: 1, from: "Art. 3(2)", to: "Art. 27(1)", parts: [1, 2], strength: direct, note: "the representative of 27(1) is required because 3(2)(a) applies"}
+  - {link: 2, from: "Art. 27(1)", to: "Art. 27(2)", parts: [1, 3], strength: direct, note: "Part 1 states the Art. 27(1) duty, part 3 that the Art. 27(2)(a) exemption from it does not apply because the processing is not occasional."}
+Q036:
+  - {link: 1, from: "Art. 82(2)", to: "Art. 82(3)", parts: [1, 2], strength: direct, note: "Part 2 states the Art. 82(3) exemption but leaves the liability unstated; part 1 supplies the Art. 82(2) liability that cannot be avoided."}
+  - {link: 2, from: "Art. 82(3)", to: "Art. 29", parts: [1], strength: direct, note: "Part 1 states that a breach of the Art. 29 instructions by an employee does not meet the 82(3) exemption."}
+Q037:
+  - {link: 1, from: "Art. 34(1)", to: "Art. 34(3)", parts: [1, 4], strength: direct, note: "Part 1 states the Art. 34(1) duty to inform each customer, part 4 that the Art. 34(3)(c) disproportionate-effort exception to it does not apply."}
+Q038:
+  - {link: 1, from: "Art. 34(1)", to: "Art. 34(3)", parts: [3], strength: direct, note: "Part 3 relieves the 34(1) direct communication through the 34(3)(c) disproportionate-effort exception; part 4 adds its public-communication alternative."}
+Q039:
+  - {link: 1, from: "Art. 30(1)", to: "Art. 30(5)", parts: [1, 2], strength: direct, note: "Part 1 states the Art. 30(1) record duty, part 2 that the Art. 30(5) exemption from it does not apply to non-occasional processing."}
+Q040:
+  - {link: 1, from: "Art. 33(1)", to: "Art. 55", parts: [2], strength: indirect, note: "the competent authority of 33(1), determined with Art. 55 and 56(1): the lead authority"}
+  - {link: 2, from: "Art. 55", to: "Art. 56(1)", parts: [2], strength: indirect, note: "Part 2 states the 56(1) lead-authority rule; the Art. 55 general competence it displaces is not stated."}

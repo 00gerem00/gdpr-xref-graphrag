@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-10-30T11:18:17+00:00",
+  "git_commit": "d68f096bfd7d01141db59c736aa3f68fa5412b83",
+  "questions_file": "questions.yaml",
+  "settings": {
+    "model": "google/gemma-4-E4B-it",
+    "thinking": true,
+    "k": 15,
+    "max_new_tokens": 4096,
+    "decoding": "greedy",
+    "quantization": "4-bit nf4, float16 compute",
+    "conditions": [
+      "closed",
+      "V-rr15",
+      "G-rr15"
+    ],
+    "questions_sha256": "6c3a0172b141342a0c6a0463fa995da035ed73656034315ccf778f3d75136d99",
+    "prompt_context_sha256": "54c5c99fec8d8b64d50bb5472d63f3ee986cacc1e73c996491f9fa511465d59a",
+    "prompt_closed_sha256": "a8ec2e59eff8fb2a0502ddda492aa31aed74731c64f8c8b20a4cdadc966cd055",
+    "retrieval_dir": "/content/drive/MyDrive/tesi-graphrag/outputs/retrieval_final",
+    "retrieval_commit": "f2d33c177b059d9520be182bee7d9d0eafe66e3c"
+  },
+  "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+  "prompt_context": "You answer questions on the EU General Data Protection Regulation (GDPR).\nEach question describes a situation. Apply the provisions given below to the facts\nof that situation and answer exactly what is asked.\n\nRules:\n- Use only the provisions given below; do not rely on anything else you know about the GDPR.\n- Before answering, go through every provision given below: decide whether it applies\n  to the facts, and set aside those that do not.\n- When a provision given refers to another provision given, read them together and\n  apply them together.\n- Reach a conclusion on every point the provisions given allow you to settle.\n- State the conclusion and the conditions on which it depends, and nothing else:\n  no background, no general explanations, no advice beyond the question.\n- List only the provisions you actually applied, by their label in square brackets,\n  not every provision given.\n\nProvisions:\n{provisions}\n\nQuestion: {question}\n\nReply in exactly this format:\nANSWER: <the answer, at most six sentences>\nPROVISIONS USED: <the labels in square brackets of the provisions you applied, separated by semicolons; \"none\" if none>\nOTHER PROVISIONS: <any provision of the GDPR not given above that you relied on, cited by article number with paragraph and point in brackets, separated by semicolons; \"none\" if none>\nSUFFICIENT: <yes, partly or no: whether the provisions given were enough to settle every point asked; if partly or no, name in a few words the point they do not cover>\nSOURCE: <\"provisions only\" or \"provisions and own knowledge\">",
+  "prompt_closed": "You answer questions on the EU General Data Protection Regulation (GDPR).\nEach question describes a situation. Apply the GDPR to the facts of that situation\nand answer exactly what is asked.\n\nRules:\n- Answer from your knowledge of the GDPR.\n- State the conclusion and the conditions on which it depends, and nothing else:\n  no background, no general explanations, no advice beyond the question.\n- List only the provisions you actually applied.\n\nQuestion: {question}\n\nReply in exactly this format:\nANSWER: <the answer, at most six sentences>\nPROVISIONS USED: <the provisions of the GDPR you applied, each cited by article number with paragraph and point in brackets, separated by semicolons; \"none\" if none>",
+  "gpu": "NVIDIA L4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.18.0"
+  }
+}
